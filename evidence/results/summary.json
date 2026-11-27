@@ -1,0 +1,352 @@
+{
+  "generatedAt": "2026-11-27T23:40:20.261Z",
+  "context": "https://cdf.example/mission-analysis/bundle",
+  "queries": {
+    "coverage": [
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      }
+    ],
+    "gap-activities": [
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "Gap": "Input has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "Gap": "Input has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+        "Gap": "Input has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "Gap": "Input has no modeled producer"
+      }
+    ],
+    "gap-decisions": [],
+    "gap-exchanges": [
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#ThermalToPower",
+        "Gap": "Recipient does not declare needing data"
+      }
+    ],
+    "gap-requirements": [],
+    "q1-allocation": [
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#CoverageRequirement",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Orbit",
+        "Activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#GroundStation",
+        "Activity": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#ImagingRequirement",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Payload",
+        "Activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      }
+    ],
+    "q2-input-gaps": [
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MissionNeeds",
+        "Expert": "https://cdf.example/mission-analysis/context#OrbitExpert",
+        "Gap": "Required data has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MissionNeeds",
+        "Expert": "https://cdf.example/mission-analysis/context#PayloadExpert",
+        "Gap": "Required data has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MassEnvelope",
+        "Expert": "https://cdf.example/mission-analysis/context#StructuresExpert",
+        "Gap": "Required data has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MissionNeeds",
+        "Expert": "https://cdf.example/mission-analysis/context#SystemsExpert",
+        "Gap": "Required data has no modeled producer"
+      }
+    ],
+    "q3-impact": [
+      {
+        "ChangedData": "https://cdf.example/mission-analysis/context#OrbitProfile",
+        "DirectConsumer": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+        "AffectedActivity": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+        "Discipline": "https://cdf.example/mission-analysis/context#Environment"
+      },
+      {
+        "ChangedData": "https://cdf.example/mission-analysis/context#OrbitProfile",
+        "DirectConsumer": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "AffectedActivity": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "Discipline": "https://cdf.example/mission-analysis/context#Power"
+      },
+      {
+        "ChangedData": "https://cdf.example/mission-analysis/context#OrbitProfile",
+        "DirectConsumer": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "AffectedActivity": "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+        "Discipline": "https://cdf.example/mission-analysis/context#Thermal"
+      }
+    ],
+    "q4-dependencies": [
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#ThermalReviewActivity"
+      }
+    ],
+    "q5-decisions": []
+  },
+  "computed": {
+    "groups": [
+      [
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#ThermalReviewActivity"
+      ]
+    ],
+    "cycles": [
+      [
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+      ]
+    ],
+    "stages": [
+      [
+        [
+          "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#ThermalReviewActivity"
+        ]
+      ],
+      [
+        [
+          "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+        ]
+      ],
+      [
+        [
+          "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+        ]
+      ],
+      [
+        [
+          "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+        ]
+      ]
+    ]
+  }
+}

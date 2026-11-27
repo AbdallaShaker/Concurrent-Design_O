@@ -1,0 +1,49 @@
+﻿@dc:title "Mission Requirements and Allocation"
+@dc:description "Reference mission-analysis study for the agricultural Earth observation satellite. Replace or extend these records with your own mission data."
+description <https://cdf.example/mission-analysis/requirements#> as requirements {
+ uses <http://purl.org/dc/elements/1.1/> as dc
+ uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+ uses <https://www.modelware.io/sierra/base#> as base
+ uses <https://www.modelware.io/sierra/cdf#> as cdf
+ uses <https://www.modelware.io/sierra/stakeholder#> as stakeholder
+ extends <https://cdf.example/mission-analysis/context#> as ctx
+ extends <https://cdf.example/mission-analysis/activities#> as act
+ uses <https://www.modelware.io/sierra/requirements#> as req
+ @rdfs:label "Coverage requirement"
+ @dc:description "Coverage requirement stated by the customer."
+ instance CoverageRequirement : cdf:MissionRequirement [
+  base:description "Coverage requirement"
+  cdf:provenance "Reference study value; replace with your mission data"
+  base:expression "Provide a documented orbit concept addressing customer coverage needs."
+  base:priority "High"
+  stakeholder:isStatedBy ctx:Customer
+  req:satisfies ctx:CoverageConcern
+  cdf:allocatedTo ctx:Orbit
+  cdf:addressedBy act:OrbitAnalysis
+ ]
+ @rdfs:label "Imaging requirement"
+ @dc:description "Imaging requirement stated by the customer."
+ instance ImagingRequirement : cdf:MissionRequirement [
+  base:description "Imaging requirement"
+  cdf:provenance "Reference study value; replace with your mission data"
+  base:expression "Provide a documented payload imaging concept addressing customer needs."
+  base:priority "High"
+  stakeholder:isStatedBy ctx:Customer
+  req:satisfies ctx:CoverageConcern
+  cdf:allocatedTo ctx:Payload
+  cdf:addressedBy act:PayloadAnalysis
+ ]
+ @rdfs:label "Delivery requirement"
+ @dc:description "Delivery requirement stated by the customer."
+ instance DeliveryRequirement : cdf:MissionRequirement [
+  base:description "Delivery requirement"
+  cdf:provenance "Reference study value; replace with your mission data"
+  base:expression "Provide a documented ground contact concept for mission data delivery."
+  base:priority "High"
+  stakeholder:isStatedBy ctx:Customer
+  req:satisfies ctx:CoverageConcern
+  cdf:allocatedTo ctx:GroundStation
+  cdf:addressedBy act:GroundStationAnalysis
+ ]
+}
+

@@ -1,0 +1,124 @@
+﻿@dc:title "Discipline Activities"
+@dc:description "Reference mission-analysis study for the agricultural Earth observation satellite. Replace or extend these records with your own mission data."
+description <https://cdf.example/mission-analysis/activities#> as activities {
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+    uses <https://www.modelware.io/sierra/base#> as base
+    uses <https://www.modelware.io/sierra/cdf#> as cdf
+    extends <https://cdf.example/mission-analysis/context#> as ctx
+
+    @rdfs:label "Systems analysis"
+    @dc:description "Systems analysis carried out in the mission analysis session."
+    instance SystemsAnalysis : cdf:DesignActivity [
+        base:description "Systems analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:SystemsExpert
+        cdf:inDiscipline ctx:Systems
+        cdf:needsInput ctx:MissionNeeds
+        cdf:hasSubactivity OrbitAnalysis
+        cdf:hasSubactivity PayloadAnalysis
+        cdf:hasSubactivity StructuresAnalysis
+    ]
+
+    @rdfs:label "Orbit analysis"
+    @dc:description "Orbit analysis carried out in the mission analysis session."
+    instance OrbitAnalysis : cdf:DesignActivity [
+        base:description "Orbit analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:OrbitExpert
+        cdf:inDiscipline ctx:Orbit
+        cdf:needsInput ctx:MissionNeeds
+        cdf:producesData ctx:OrbitProfile
+        cdf:prerequisite SystemsAnalysis
+        cdf:hasSubactivity EnvironmentAnalysis
+    ]
+
+    @rdfs:label "Environment analysis"
+    @dc:description "Environment analysis carried out in the mission analysis session."
+    instance EnvironmentAnalysis : cdf:DesignActivity [
+        base:description "Environment analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:EnvironmentExpert
+        cdf:inDiscipline ctx:Environment
+        cdf:needsInput ctx:OrbitProfile
+        cdf:producesData ctx:RadiationCase
+        cdf:prerequisite OrbitAnalysis
+    ]
+
+    @rdfs:label "Power analysis"
+    @dc:description "Power analysis carried out in the mission analysis session."
+    instance PowerAnalysis : cdf:DesignActivity [
+        base:description "Power analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:PowerExpert
+        cdf:inDiscipline ctx:Power
+        cdf:needsInput ctx:OrbitProfile
+        cdf:producesData ctx:PowerBudget
+        cdf:prerequisite ThermalAnalysis
+    ]
+
+    @rdfs:label "Communications analysis"
+    @dc:description "Communications analysis carried out in the mission analysis session."
+    instance CommunicationsAnalysis : cdf:DesignActivity [
+        base:description "Communications analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:CommunicationsExpert
+        cdf:inDiscipline ctx:Communications
+        cdf:needsInput ctx:DataVolume
+        cdf:prerequisite PayloadAnalysis
+    ]
+
+    @rdfs:label "Payload analysis"
+    @dc:description "Payload analysis carried out in the mission analysis session."
+    instance PayloadAnalysis : cdf:DesignActivity [
+        base:description "Payload analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:PayloadExpert
+        cdf:inDiscipline ctx:Payload
+        cdf:needsInput ctx:MissionNeeds
+        cdf:producesData ctx:DataVolume
+        cdf:prerequisite SystemsAnalysis
+    ]
+
+    @rdfs:label "GroundStation analysis"
+    @dc:description "Ground station analysis carried out in the mission analysis session."
+    instance GroundStationAnalysis : cdf:DesignActivity [
+        base:description "GroundStation analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:GroundStationExpert
+        cdf:inDiscipline ctx:GroundStation
+        cdf:needsInput ctx:DataVolume
+        cdf:producesData ctx:ContactPlan
+        cdf:prerequisite CommunicationsAnalysis
+    ]
+
+    @rdfs:label "Structures analysis"
+    @dc:description "Structures analysis carried out in the mission analysis session."
+    instance StructuresAnalysis : cdf:DesignActivity [
+        base:description "Structures analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:StructuresExpert
+        cdf:inDiscipline ctx:Structures
+        cdf:needsInput ctx:MassEnvelope
+        cdf:prerequisite SystemsAnalysis
+    ]
+
+    @rdfs:label "Thermal analysis"
+    @dc:description "Thermal analysis carried out in the mission analysis session."
+    instance ThermalAnalysis : cdf:DesignActivity [
+        base:description "Thermal analysis"
+        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:performedBy ctx:ThermalExpert
+        cdf:inDiscipline ctx:Thermal
+        cdf:needsInput ctx:PowerBudget
+        cdf:producesData ctx:ThermalCase
+        cdf:prerequisite PowerAnalysis
+    ]
+
+    instance ThermalReviewActivity : cdf:DesignActivity [
+        base:description "Thermal review activity"
+        cdf:performedBy ctx:ThermalExpert
+        cdf:inDiscipline ctx:Thermal
+        cdf:needsInput ctx:PowerBudget
+    ]
+}

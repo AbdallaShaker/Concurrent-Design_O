@@ -1,0 +1,14 @@
+build/
+*.log
+.DS_Store
+.claude/settings.local.json
+node_modules
+
+# Working notes kept locally, not part of the published method
+docs/superpowers/
+THIRD_EYE_REVIEW.md
+EDITOR_EXERCISE.md
+DELIVERABLE_CHECKLIST.md
+CDF_PROJECT_MEMORY.json
+# Superseded satellite model (replaced by src/model/oml/cdf.example/system-analysis)
+src/model/oml/context-analysis/

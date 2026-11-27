@@ -1,0 +1,104 @@
+{
+  "head": {
+    "vars": [
+      "activity",
+      "prerequisite"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+        },
+        "prerequisite": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+        },
+        "prerequisite": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+        },
+        "prerequisite": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+        },
+        "prerequisite": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+        },
+        "prerequisite": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+        },
+        "prerequisite": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+        },
+        "prerequisite": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+        },
+        "prerequisite": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+        }
+      },
+      {
+        "activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#ThermalReviewActivity"
+        }
+      }
+    ]
+  }
+}

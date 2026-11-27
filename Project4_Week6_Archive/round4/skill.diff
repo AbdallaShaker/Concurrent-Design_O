@@ -1,0 +1,24 @@
+diff --git a/.claude/skills/oml-mcp/SKILL.md b/.claude/skills/oml-mcp/SKILL.md
+index 6b92ef6..9cdaff7 100644
+--- a/.claude/skills/oml-mcp/SKILL.md
++++ b/.claude/skills/oml-mcp/SKILL.md
+@@ -58,10 +58,17 @@ Hint: Only if a query you *expected* to return data comes back empty, run one di
+ 
+    Before adding any operations, double check that its predicate IRI matches a `sh:path` from the shape. If a predicate IRI has no matching `sh:path`, do not assert it.
+ 
++   Classify every selected predicate before building the update. If the
++   predicate is an OWL annotation property (for example
++   `dc:description`, `rdfs:label`, or `rdfs:comment`), use
++   `addAnnotation`. Use `addAssertion` only for object and scalar
++   properties. Passing an annotation property to `addAssertion` causes the
++   atomic update to roll back.
++
+ 3. Build **all** `oml_update` operations in a single call using the predicate IRIs from step 2:
+    - `oml_update` is atomic: all operations succeed or all fail — plan the full set before calling.
+    - Order: `createInstance` → `addAssertion`/`addAnnotation` for required facts → cross-links to other instances.
+-   - Whenever you add a `create*` operation, also add `addAssertion` to asser the instance's type.
++   - Whenever you add a `create*` operation, also add `addAssertion` to assert the instance's type.
+    - Apply directly for routine changes built from a shape (single-instance creates, simple assertions) — `oml_update` is atomic and reports lint problems on apply, so a mistake is caught and fixable without a separate preview. Reserve `preview: true` (then a second call to apply) for removals, bulk edits, or unfamiliar patterns where seeing the generated text first is worth the extra round-trip.
+    - When removing data, remove dependent links before deleting members.
+    - When using `createOntology`, specify the `targetFolder` as the relative workspace path to an `oml` folder that should nest the new ontology.
+

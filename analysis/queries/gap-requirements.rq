@@ -1,0 +1,14 @@
+PREFIX cdf: <https://www.modelware.io/sierra/cdf#>
+PREFIX base: <https://www.modelware.io/sierra/base#>
+PREFIX entity: <https://www.modelware.io/sierra/entity#>
+PREFIX process: <https://www.modelware.io/sierra/process#>
+PREFIX stakeholder: <https://www.modelware.io/sierra/stakeholder#>
+PREFIX req: <https://www.modelware.io/sierra/requirements#>
+SELECT ?Requirement ?Gap WHERE {
+ ?Requirement a cdf:MissionRequirement .
+ VALUES (?property ?Gap) {
+ (cdf:allocatedTo "No responsible discipline") (cdf:addressedBy "No addressing activity")
+ (stakeholder:isStatedBy "No stakeholder") (req:satisfies "No concern trace")
+ }
+ FILTER NOT EXISTS {?Requirement ?property ?value}
+} ORDER BY ?Requirement ?Gap

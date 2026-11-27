@@ -1,0 +1,10 @@
+@prefix activities: <https://cdf.example/mission-analysis/activities#>.
+
+activities:PowerAnalysis <https://cdf.example/views#prerequisiteFor> activities:ThermalAnalysis.
+activities:SystemsAnalysis <https://cdf.example/views#prerequisiteFor> activities:StructuresAnalysis.
+activities:CommunicationsAnalysis <https://cdf.example/views#prerequisiteFor> activities:GroundStationAnalysis.
+activities:SystemsAnalysis <https://cdf.example/views#prerequisiteFor> activities:PayloadAnalysis.
+activities:PayloadAnalysis <https://cdf.example/views#prerequisiteFor> activities:CommunicationsAnalysis.
+activities:ThermalAnalysis <https://cdf.example/views#prerequisiteFor> activities:PowerAnalysis.
+activities:OrbitAnalysis <https://cdf.example/views#prerequisiteFor> activities:EnvironmentAnalysis.
+activities:SystemsAnalysis <https://cdf.example/views#prerequisiteFor> activities:OrbitAnalysis.

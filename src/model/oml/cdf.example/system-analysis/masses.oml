@@ -1,0 +1,11 @@
+@dc:title "CDF Mass Budget"
+@dc:description "Mass values of the physical parts, entered by the responsible disciplines on the Mass budget page."
+description <https://cdf.example/system-analysis/masses#> as masses {
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <https://www.modelware.io/sierra/component#> as component
+    uses <http://opencaesar.io/si/> as si
+    extends <https://cdf.example/system-analysis/components#> as components
+
+    // Values are added here by the Mass budget editor, one entry per part, e.g.
+    // ref instance components:BatteryUnit [ component:mass 4.5^^si:kg ]
+}

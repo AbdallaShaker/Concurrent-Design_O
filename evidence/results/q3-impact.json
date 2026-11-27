@@ -1,0 +1,68 @@
+{
+  "head": {
+    "vars": [
+      "ChangedData",
+      "DirectConsumer",
+      "AffectedActivity",
+      "Discipline"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "ChangedData": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitProfile"
+        },
+        "DirectConsumer": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+        },
+        "AffectedActivity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+        },
+        "Discipline": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Environment"
+        }
+      },
+      {
+        "ChangedData": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitProfile"
+        },
+        "DirectConsumer": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+        },
+        "AffectedActivity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+        },
+        "Discipline": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Power"
+        }
+      },
+      {
+        "ChangedData": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitProfile"
+        },
+        "DirectConsumer": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+        },
+        "AffectedActivity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+        },
+        "Discipline": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal"
+        }
+      }
+    ]
+  }
+}

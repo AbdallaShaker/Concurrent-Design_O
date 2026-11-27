@@ -1,0 +1,49 @@
+{
+  "method": "In-memory validation of actual shape and query using existing OML libraries; live model untouched",
+  "checks": [
+    {
+      "name": "valid rationale",
+      "conforms": true,
+      "expected": true
+    },
+    {
+      "name": "empty rationale",
+      "conforms": false,
+      "expected": false
+    },
+    {
+      "name": "whitespace rationale",
+      "conforms": false,
+      "expected": false
+    },
+    {
+      "name": "whitespace query",
+      "gaps": [
+        "No rationale"
+      ],
+      "expectedGap": "No rationale"
+    },
+    {
+      "name": "unreviewed assumptions",
+      "gaps": [
+        "Assumptions not reviewed"
+      ],
+      "expectedGap": "Assumptions not reviewed"
+    },
+    {
+      "name": "missing linked assumption",
+      "gaps": [
+        "Recorded assumptions not linked"
+      ],
+      "expectedGap": "Recorded assumptions not linked"
+    },
+    {
+      "name": "contradictory disposition",
+      "gaps": [
+        "NoneRequired conflicts with linked assumptions"
+      ],
+      "expectedGap": "NoneRequired conflicts with linked assumptions"
+    }
+  ],
+  "passed": true
+}

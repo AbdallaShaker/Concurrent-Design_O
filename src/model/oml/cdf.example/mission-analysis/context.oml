@@ -1,0 +1,224 @@
+﻿@dc:title "CDF People and Information"
+@dc:description "Reference mission-analysis study for the agricultural Earth observation satellite. Replace or extend these records with your own mission data."
+description <https://cdf.example/mission-analysis/context#> as context {
+ uses <http://purl.org/dc/elements/1.1/> as dc
+ uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+ uses <https://www.modelware.io/sierra/base#> as base
+ uses <https://www.modelware.io/sierra/cdf#> as cdf
+ uses <https://www.modelware.io/sierra/entity#> as ^entity
+ uses <https://www.modelware.io/sierra/process#> as process
+ uses <https://www.modelware.io/sierra/stakeholder#> as stakeholder
+ uses <https://www.modelware.io/sierra/session#> as session
+ @rdfs:label "Systems discipline"
+ @dc:description "Systems discipline of the CDF team."
+ instance Systems : entity:Discipline [
+  base:description "Systems discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Systems discipline expert"
+ @dc:description "Systems discipline expert, who leads this discipline's work in CDF sessions."
+ instance SystemsExpert : entity:DomainExpert [
+  base:description "Systems discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn Systems
+ ]
+ @rdfs:label "Orbit discipline"
+ @dc:description "Orbit discipline of the CDF team."
+ instance Orbit : entity:Discipline [
+  base:description "Orbit discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Orbit discipline expert"
+ @dc:description "Orbit discipline expert, who leads this discipline's work in CDF sessions."
+ instance OrbitExpert : entity:DomainExpert [
+  base:description "Orbit discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn Orbit
+ ]
+ @rdfs:label "Environment discipline"
+ @dc:description "Environment discipline of the CDF team."
+ instance Environment : entity:Discipline [
+  base:description "Environment discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Environment discipline expert"
+ @dc:description "Environment discipline expert, who leads this discipline's work in CDF sessions."
+ instance EnvironmentExpert : entity:DomainExpert [
+  base:description "Environment discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn Environment
+ ]
+ @rdfs:label "Power discipline"
+ @dc:description "Power discipline of the CDF team."
+ instance Power : entity:Discipline [
+  base:description "Power discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Power discipline expert"
+ @dc:description "Power discipline expert, who leads this discipline's work in CDF sessions."
+ instance PowerExpert : entity:DomainExpert [
+  base:description "Power discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn Power
+ ]
+ @rdfs:label "Communications discipline"
+ @dc:description "Communications discipline of the CDF team."
+ instance Communications : entity:Discipline [
+  base:description "Communications discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Communications discipline expert"
+ @dc:description "Communications discipline expert, who leads this discipline's work in CDF sessions."
+ instance CommunicationsExpert : entity:DomainExpert [
+  base:description "Communications discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn Communications
+ ]
+ @rdfs:label "Payload discipline"
+ @dc:description "Payload discipline of the CDF team."
+ instance Payload : entity:Discipline [
+  base:description "Payload discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Payload discipline expert"
+ @dc:description "Payload discipline expert, who leads this discipline's work in CDF sessions."
+ instance PayloadExpert : entity:DomainExpert [
+  base:description "Payload discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn Payload
+ ]
+ @rdfs:label "GroundStation discipline"
+ @dc:description "Ground station discipline of the CDF team."
+ instance GroundStation : entity:Discipline [
+  base:description "GroundStation discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "GroundStation discipline expert"
+ @dc:description "Ground station discipline expert, who leads this discipline's work in CDF sessions."
+ instance GroundStationExpert : entity:DomainExpert [
+  base:description "GroundStation discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn GroundStation
+ ]
+ @rdfs:label "Structures discipline"
+ @dc:description "Structures discipline of the CDF team."
+ instance Structures : entity:Discipline [
+  base:description "Structures discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Structures discipline expert"
+ @dc:description "Structures discipline expert, who leads this discipline's work in CDF sessions."
+ instance StructuresExpert : entity:DomainExpert [
+  base:description "Structures discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn Structures
+ ]
+ @rdfs:label "Thermal discipline"
+ @dc:description "Thermal discipline of the CDF team."
+ instance Thermal : entity:Discipline [
+  base:description "Thermal discipline"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Thermal discipline expert"
+ @dc:description "Thermal discipline expert, who leads this discipline's work in CDF sessions."
+ instance ThermalExpert : entity:DomainExpert [
+  base:description "Thermal discipline expert"
+  cdf:provenance "Reference study value; replace with your mission data"
+  entity:hasExpertiseIn Thermal
+ ]
+ @rdfs:label "MissionNeeds data product"
+ @dc:description "Mission needs: an engineering result shared between disciplines."
+ instance MissionNeeds : process:DataProduct [
+  base:description "MissionNeeds data product"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "OrbitProfile data product"
+ @dc:description "Orbit profile: an engineering result shared between disciplines."
+ instance OrbitProfile : process:DataProduct [
+  base:description "OrbitProfile data product"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "RadiationCase data product"
+ @dc:description "Radiation case: an engineering result shared between disciplines."
+ instance RadiationCase : process:DataProduct [
+  base:description "RadiationCase data product"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "PowerBudget data product"
+ @dc:description "Power budget: an engineering result shared between disciplines."
+ instance PowerBudget : process:DataProduct [
+  base:description "PowerBudget data product"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "DataVolume data product"
+ @dc:description "Data volume: an engineering result shared between disciplines."
+ instance DataVolume : process:DataProduct [
+  base:description "DataVolume data product"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "ContactPlan data product"
+ @dc:description "Contact plan: an engineering result shared between disciplines."
+ instance ContactPlan : process:DataProduct [
+  base:description "ContactPlan data product"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "MassEnvelope data product"
+ @dc:description "Mass envelope: an engineering result shared between disciplines."
+ instance MassEnvelope : process:DataProduct [
+  base:description "MassEnvelope data product"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "ThermalCase data product"
+ @dc:description "Thermal case: an engineering result shared between disciplines."
+ instance ThermalCase : process:DataProduct [
+  base:description "ThermalCase data product"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Mission customer"
+ @dc:description "Mission customer."
+ instance Customer : stakeholder:Stakeholder [
+  base:description "Mission customer"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Coverage and timely delivery"
+ @dc:description "Coverage and timely delivery."
+ instance CoverageConcern : stakeholder:Concern [
+  base:description "Coverage and timely delivery"
+  cdf:provenance "Reference study value; replace with your mission data"
+  stakeholder:isExpressedBy Customer
+  base:priority "High"
+ ]
+ @rdfs:label "Mission analysis coordination review"
+ @dc:description "Mission analysis coordination review."
+ instance ReviewSession : session:Session [
+  base:description "Mission analysis coordination review"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+ @rdfs:label "Orbit profile is provisional"
+ @dc:description "Assumption: the orbit profile is still provisional."
+ instance OrbitAssumption : session:Assumption [
+  base:description "Orbit profile is provisional"
+  cdf:provenance "Reference study value; replace with your mission data"
+  
+ ]
+}
+

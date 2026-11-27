@@ -1,0 +1,13 @@
+PREFIX cdf: <https://www.modelware.io/sierra/cdf#>
+PREFIX base: <https://www.modelware.io/sierra/base#>
+PREFIX entity: <https://www.modelware.io/sierra/entity#>
+PREFIX process: <https://www.modelware.io/sierra/process#>
+PREFIX stakeholder: <https://www.modelware.io/sierra/stakeholder#>
+PREFIX req: <https://www.modelware.io/sierra/requirements#>
+SELECT ?Decision ?Gap WHERE {
+{ ?Decision a cdf:DesignDecision . VALUES (?property ?Gap) {(cdf:accountableTo "No accountable expert") (cdf:decidedIn "No originating session") (cdf:affects "No affected element")} FILTER NOT EXISTS {?Decision ?property ?value} }
+ UNION { ?Decision a cdf:DesignDecision . FILTER NOT EXISTS {?Decision cdf:rationale ?r FILTER(REGEX(STR(?r), "\\S"))} BIND("No rationale" AS ?Gap) }
+ UNION { ?Decision a cdf:DesignDecision . FILTER NOT EXISTS {?Decision cdf:assumptionDisposition ?d FILTER(?d IN ("Recorded","NoneRequired"))} BIND("Assumptions not reviewed" AS ?Gap) }
+ UNION { ?Decision a cdf:DesignDecision; cdf:assumptionDisposition "Recorded" . FILTER NOT EXISTS {?Decision cdf:basedOn ?a} BIND("Recorded assumptions not linked" AS ?Gap) }
+ UNION { ?Decision a cdf:DesignDecision; cdf:assumptionDisposition "NoneRequired"; cdf:basedOn ?a . BIND("NoneRequired conflicts with linked assumptions" AS ?Gap) }
+} ORDER BY ?Decision ?Gap

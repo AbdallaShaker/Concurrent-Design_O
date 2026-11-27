@@ -1,0 +1,11 @@
+System-analysis business rule test (2026-11-28)
+Seeded mutation: StarTracker base:contains ReactionWheel (ReactionWheel already contained by AOCSSubsystem)
+oml validate result:
+  element: ReactionWheel
+  message: A component has at most one container (checked across base:contains, base:isContainedBy and component:belongsToSubsystem).
+  element: StarTracker
+  message: A physical part is a leaf of the breakdown and must not contain other components.
+validate: 5 SHACL target(s) scanned; 1 failing block(s), 2 error(s), 0 warning(s)
+Source restored; oml lint 33 files clean; oml validate 5 targets, no errors.
+Diagnosis: the original maxCount on base:isContainedBy did not fire because the model asserts base:contains
+and validation reads asserted triples only. Repair: a SPARQL constraint that checks all three containment forms.

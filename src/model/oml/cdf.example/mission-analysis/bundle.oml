@@ -1,0 +1,14 @@
+﻿@dc:title "CDF Mission Analysis Bundle"
+description bundle <https://cdf.example/mission-analysis/bundle#> as cdfbundle {
+ uses <http://purl.org/dc/elements/1.1/> as dc
+ uses <https://www.modelware.io/sierra/bundle#>
+ includes <https://cdf.example/mission-analysis/context#>
+ includes <https://cdf.example/mission-analysis/activities#>
+ includes <https://cdf.example/mission-analysis/requirements#>
+ includes <https://cdf.example/mission-analysis/exchanges#>
+ includes <https://cdf.example/mission-analysis/decisions#>
+ includes <https://cdf.example/system-analysis/components#>
+ includes <https://cdf.example/system-analysis/connections#>
+ includes <https://cdf.example/system-analysis/masses#>
+}
+

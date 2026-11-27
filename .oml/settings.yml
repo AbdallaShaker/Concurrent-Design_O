@@ -1,0 +1,30 @@
+﻿# oml-code settings
+oml-code:
+  schemaVersion: 1
+
+# project npm settings
+project:
+  name: "cdf-mission-method"
+  version: 0.1.0
+  title: Space Concurrent Design Method
+  description: Mission analysis and multidisciplinary coordination
+
+# source folders
+sources:
+  - src
+
+# oml server settings
+#server:
+#  port: 8080
+
+# packing settings
+pack:
+  - include: [src/method]
+
+# oml-cli parameter defaults
+defaults:
+  export: -o build/owl
+  reason: -o build/owl -t
+  render: -m src/model/md -b build/web -c src/model/oml/cdf.example/mission-analysis/bundle.oml
+  pack: -o build/dist
+

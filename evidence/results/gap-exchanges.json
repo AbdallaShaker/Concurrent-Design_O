@@ -1,0 +1,23 @@
+{
+  "head": {
+    "vars": [
+      "Exchange",
+      "Gap"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ThermalToPower"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      }
+    ]
+  }
+}

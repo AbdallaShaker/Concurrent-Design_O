@@ -1,0 +1,418 @@
+{
+  "head": {
+    "vars": [
+      "row",
+      "column",
+      "value"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Communications"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Environment"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit"
+        },
+        "value": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Payload"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Power"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Structures"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Systems"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Communications"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Environment"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation"
+        },
+        "value": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Payload"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Power"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Structures"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Systems"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Communications"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Environment"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Payload"
+        },
+        "value": {
+          "type": "literal",
+          "value": "1",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Power"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Structures"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Systems"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      },
+      {
+        "row": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "column": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal"
+        },
+        "value": {
+          "type": "literal",
+          "value": "0",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer"
+        }
+      }
+    ]
+  }
+}

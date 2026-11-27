@@ -1,0 +1,9 @@
+{
+  "status": "pending",
+  "requiredMinimum": 10,
+  "plannedCount": 12,
+  "verifiedEditorCreatedCount": 0,
+  "records": [],
+  "reason": "No UI creation observed; source-generated examples do not qualify.",
+  "instructions": "Editor pages under src/model/md/cdf"
+}

@@ -1,0 +1,90 @@
+{
+  "head": {
+    "vars": [
+      "Activity",
+      "Input",
+      "Expert",
+      "Gap"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+        },
+        "Input": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#MissionNeeds"
+        },
+        "Expert": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitExpert"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Required data has no modeled producer",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+        },
+        "Input": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#MissionNeeds"
+        },
+        "Expert": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#PayloadExpert"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Required data has no modeled producer",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+        },
+        "Input": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#MassEnvelope"
+        },
+        "Expert": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#StructuresExpert"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Required data has no modeled producer",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+        },
+        "Input": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#MissionNeeds"
+        },
+        "Expert": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#SystemsExpert"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Required data has no modeled producer",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      }
+    ]
+  }
+}

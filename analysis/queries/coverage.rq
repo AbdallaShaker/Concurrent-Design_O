@@ -1,0 +1,10 @@
+PREFIX cdf: <https://www.modelware.io/sierra/cdf#>
+PREFIX base: <https://www.modelware.io/sierra/base#>
+PREFIX entity: <https://www.modelware.io/sierra/entity#>
+PREFIX process: <https://www.modelware.io/sierra/process#>
+PREFIX stakeholder: <https://www.modelware.io/sierra/stakeholder#>
+PREFIX req: <https://www.modelware.io/sierra/requirements#>
+SELECT ?row ?column (COUNT(DISTINCT ?a) AS ?value) WHERE {
+ ?row a cdf:MissionRequirement . ?column a entity:Discipline .
+ OPTIONAL {?row cdf:addressedBy ?a . ?a cdf:inDiscipline ?column}
+} GROUP BY ?row ?column ORDER BY ?row ?column

@@ -1,0 +1,126 @@
+@dc:title "CDF Satellite Components"
+@dc:description "Product breakdown of the agricultural Earth observation satellite: system, subsystems and physical parts, each with the discipline that designs it."
+
+description <https://cdf.example/system-analysis/components#> as components {
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+    uses <https://www.modelware.io/sierra/base#> as base
+    uses <https://www.modelware.io/sierra/component#> as component
+    uses <https://www.modelware.io/sierra/cdf#> as cdf
+    extends <https://cdf.example/mission-analysis/context#> as context
+
+    // ---------------- System ----------------
+
+    @rdfs:label "Egypt Agricultural Earth Observation Satellite"
+    instance AgriculturalSatellite : component:Component [
+        base:description "Complete satellite system studied in the CDF mission-analysis session."
+        base:contains PayloadSubsystem
+        base:contains OBDHSubsystem
+        base:contains PowerSubsystem
+        base:contains CommunicationSubsystem
+        base:contains AOCSSubsystem
+        cdf:responsibleDiscipline context:Systems
+        cdf:provenance "Reference study value; replace with your mission data"
+    ]
+
+    // ---------------- Subsystems ----------------
+
+    @rdfs:label "Payload Subsystem"
+    instance PayloadSubsystem : component:Subsystem [
+        base:description "Acquires and pre-processes multispectral crop imagery."
+        base:contains MultispectralCamera
+        base:contains PayloadDataProcessor
+        cdf:responsibleDiscipline context:Payload
+        cdf:provenance "Reference study value; replace with your mission data"
+    ]
+
+    @rdfs:label "On Board Data Handling Subsystem"
+    instance OBDHSubsystem : component:Subsystem [
+        base:description "Stores mission data and runs on-board command and data handling."
+        base:contains OnBoardComputer
+        cdf:responsibleDiscipline context:Systems
+        cdf:provenance "Reference study value; replace with your mission data"
+    ]
+
+    @rdfs:label "Electrical Power Subsystem"
+    instance PowerSubsystem : component:Subsystem [
+        base:description "Generates, stores and distributes electrical power."
+        base:contains BatteryUnit
+        base:contains SolarArray
+        cdf:responsibleDiscipline context:Power
+        cdf:provenance "Reference study value; replace with your mission data"
+    ]
+
+    @rdfs:label "Communication Subsystem"
+    instance CommunicationSubsystem : component:Subsystem [
+        base:description "Downlinks payload data and telemetry to the ground station."
+        base:contains CommunicationAntenna
+        base:contains Transceiver
+        cdf:responsibleDiscipline context:Communications
+        cdf:provenance "Reference study value; replace with your mission data"
+    ]
+
+    // Deliberately no responsible discipline: the CDF roster has no AOCS discipline.
+    // The system dashboard reports this as an allocation gap to resolve in session.
+    @rdfs:label "Attitude and Orbit Control Subsystem"
+    instance AOCSSubsystem : component:Subsystem [
+        base:description "Determines and controls attitude for nadir-pointing imaging."
+        base:contains StarTracker
+        base:contains ReactionWheel
+        cdf:provenance "Reference study value; replace with your mission data"
+    ]
+
+    // ---------------- Physical parts ----------------
+
+    @rdfs:label "Multispectral Camera"
+    instance MultispectralCamera : component:PhysicalPart [
+        base:description "Multispectral imager for crop and vegetation monitoring."
+        cdf:responsibleDiscipline context:Payload
+    ]
+
+    @rdfs:label "Payload Data Processor"
+    instance PayloadDataProcessor : component:PhysicalPart [
+        base:description "Compresses and formats raw image lines."
+        cdf:responsibleDiscipline context:Payload
+    ]
+
+    @rdfs:label "On Board Computer"
+    instance OnBoardComputer : component:PhysicalPart [
+        base:description "Mass memory and command/data handling computer."
+        cdf:responsibleDiscipline context:Systems
+    ]
+
+    @rdfs:label "Battery Unit"
+    instance BatteryUnit : component:PhysicalPart [
+        base:description "Secondary battery for eclipse operation."
+        cdf:responsibleDiscipline context:Power
+    ]
+
+    @rdfs:label "Solar Array"
+    instance SolarArray : component:PhysicalPart [
+        base:description "Body-mounted and deployable solar panels."
+        cdf:responsibleDiscipline context:Power
+    ]
+
+    @rdfs:label "Communication Antenna"
+    instance CommunicationAntenna : component:PhysicalPart [
+        base:description "Downlink antenna."
+        cdf:responsibleDiscipline context:Communications
+    ]
+
+    @rdfs:label "Transceiver"
+    instance Transceiver : component:PhysicalPart [
+        base:description "Modulates payload data for downlink."
+        cdf:responsibleDiscipline context:Communications
+    ]
+
+    @rdfs:label "Star Tracker"
+    instance StarTracker : component:PhysicalPart [
+        base:description "Attitude determination sensor."
+    ]
+
+    @rdfs:label "Reaction Wheel"
+    instance ReactionWheel : component:PhysicalPart [
+        base:description "Attitude control actuator."
+    ]
+}

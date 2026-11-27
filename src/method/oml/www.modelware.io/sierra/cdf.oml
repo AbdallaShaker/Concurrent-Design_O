@@ -1,0 +1,43 @@
+﻿@dc:title "Space Concurrent Design Method"
+@dc:description "Coordination of mission analysis and discipline work; dependency assertions do not calculate physical performance."
+vocabulary <https://www.modelware.io/sierra/cdf#> as cdf {
+ extends <http://purl.org/dc/elements/1.1/> as dc
+ extends <http://www.w3.org/2001/XMLSchema#> as xsd
+ extends <https://www.modelware.io/sierra/base#> as base
+ extends <https://www.modelware.io/sierra/stakeholder#> as stakeholder
+ extends <https://www.modelware.io/sierra/process#> as process
+ extends <https://www.modelware.io/sierra/entity#> as ^entity
+ extends <https://www.modelware.io/sierra/session#> as session
+ extends <https://www.modelware.io/sierra/component#> as component
+ @dc:description "A stakeholder requirement with discipline responsibility and an addressing mission-analysis activity."
+ concept MissionRequirement < stakeholder:Requirement
+ @dc:description "An engineering activity with an accountable discipline and expert."
+ concept DesignActivity < process:Activity
+ @dc:description "An explicitly documented delivery of engineering information between activities."
+ concept Exchange < base:Element
+ @dc:description "A session decision with accountable ownership, rationale and an explicit assumption disposition."
+ concept DesignDecision < session:Decision
+ scalar AssumptionDisposition [oneOf "Recorded", "NoneRequired", "Unreviewed"] = xsd:string
+ scalar property rationale [domain DesignDecision range xsd:string functional]
+ scalar property assumptionDisposition [domain DesignDecision range AssumptionDisposition functional]
+ scalar property provenance [domain base:Element range xsd:string functional]
+ relation allocatedTo [from MissionRequirement to entity:Discipline reverse ownsRequirement]
+ relation addressedBy [from MissionRequirement to DesignActivity reverse addressesRequirement]
+ relation performedBy [from DesignActivity to entity:DomainExpert reverse performsActivity]
+ relation inDiscipline [from DesignActivity to entity:Discipline reverse hasActivity]
+ relation needsInput [from DesignActivity to process:DataProduct reverse requiredByActivity]
+ relation producesData [from DesignActivity to process:DataProduct reverse producedByActivity]
+ @dc:description "The source activity needs the target activity result before it can finalize its own output; cycles mean iteration."
+ relation prerequisite [from DesignActivity to DesignActivity reverse prerequisiteFor irreflexive]
+ relation hasSubactivity [from DesignActivity to DesignActivity reverse subactivityOf irreflexive]
+ relation sourceActivity [from Exchange to DesignActivity reverse sendsExchange functional]
+ relation targetActivity [from Exchange to DesignActivity reverse receivesExchange functional]
+ relation sharedData [from Exchange to process:DataProduct reverse exchangedBy functional]
+ relation decidedIn [from DesignDecision to session:Session reverse recordsDecision functional]
+ relation accountableTo [from DesignDecision to entity:DomainExpert reverse ownsDecision functional]
+ relation basedOn [from DesignDecision to session:Assumption reverse supportsDecision]
+ relation affects [from DesignDecision to base:Element reverse affectedByDecision]
+ @dc:description "The discipline accountable for designing a satellite component; contributing disciplines are recorded through activities and exchanges."
+ relation responsibleDiscipline [from component:Component to entity:Discipline reverse designsComponent]
+}
+

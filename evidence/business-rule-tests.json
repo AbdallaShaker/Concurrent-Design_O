@@ -1,0 +1,124 @@
+{
+  "method": "Temporary source mutation and server validation; not UI interaction",
+  "checks": [
+    {
+      "test": "requirements.oml",
+      "removedAssertion": "cdf:allocatedTo ctx:Orbit",
+      "expectedMessage": "BR1:",
+      "validation": {
+        "ok": true,
+        "method": "oml/rest/validate",
+        "result": {
+          "success": false,
+          "filesChecked": 6,
+          "errors": 1,
+          "warnings": 0,
+          "failingItems": 1,
+          "details": [
+            "Violation: D:\\System_Engineering_OML\\Concurrent-Design_O-main\\src\\model\\md\\cdf\\requirements.md:8 element=CoverageRequirement property=Responsible discipline: BR1: Allocate each mission requirement to at least one responsible discipline."
+          ],
+          "validationProblems": [
+            {
+              "modelUri": "file:///d%3A/System_Engineering_OML/Concurrent-Design_O-main/src/model/oml/cdf.example/mission-analysis/requirements.oml",
+              "element": "CoverageRequirement",
+              "property": "Responsible discipline",
+              "message": "BR1: Allocate each mission requirement to at least one responsible discipline."
+            }
+          ],
+          "elapsedMs": 287,
+          "problems": [
+            {
+              "uri": "file:///d%3A/System_Engineering_OML/Concurrent-Design_O-main/src/model/oml/cdf.example/system-analysis/masses.oml",
+              "line": 5,
+              "column": 5,
+              "kind": "warning",
+              "severity": 2,
+              "message": "Prefix 'component' is declared but not used",
+              "source": "oml"
+            },
+            {
+              "uri": "file:///d%3A/System_Engineering_OML/Concurrent-Design_O-main/src/model/oml/cdf.example/system-analysis/masses.oml",
+              "line": 7,
+              "column": 5,
+              "kind": "warning",
+              "severity": 2,
+              "message": "Prefix 'components' is declared but not used",
+              "source": "oml"
+            },
+            {
+              "uri": "file:///d%3A/System_Engineering_OML/Concurrent-Design_O-main/src/model/oml/cdf.example/system-analysis/masses.oml",
+              "line": 6,
+              "column": 5,
+              "kind": "warning",
+              "severity": 2,
+              "message": "Prefix 'si' is declared but not used",
+              "source": "oml"
+            }
+          ]
+        },
+        "requestId": "bd625ad9-5575-4884-8baf-4d4bab67709f"
+      },
+      "passed": true
+    },
+    {
+      "test": "activities.oml",
+      "removedAssertion": "cdf:performedBy ctx:SystemsExpert",
+      "expectedMessage": "BR2:",
+      "validation": {
+        "ok": true,
+        "method": "oml/rest/validate",
+        "result": {
+          "success": false,
+          "filesChecked": 6,
+          "errors": 1,
+          "warnings": 0,
+          "failingItems": 1,
+          "details": [
+            "Violation: D:\\System_Engineering_OML\\Concurrent-Design_O-main\\src\\model\\md\\cdf\\activities.md:8 element=SystemsAnalysis property=Accountable expert: BR2: Every design activity needs an accountable domain expert."
+          ],
+          "validationProblems": [
+            {
+              "modelUri": "file:///d%3A/System_Engineering_OML/Concurrent-Design_O-main/src/model/oml/cdf.example/mission-analysis/activities.oml",
+              "element": "SystemsAnalysis",
+              "property": "Accountable expert",
+              "message": "BR2: Every design activity needs an accountable domain expert."
+            }
+          ],
+          "elapsedMs": 58,
+          "problems": [
+            {
+              "uri": "file:///d%3A/System_Engineering_OML/Concurrent-Design_O-main/src/model/oml/cdf.example/system-analysis/masses.oml",
+              "line": 5,
+              "column": 5,
+              "kind": "warning",
+              "severity": 2,
+              "message": "Prefix 'component' is declared but not used",
+              "source": "oml"
+            },
+            {
+              "uri": "file:///d%3A/System_Engineering_OML/Concurrent-Design_O-main/src/model/oml/cdf.example/system-analysis/masses.oml",
+              "line": 7,
+              "column": 5,
+              "kind": "warning",
+              "severity": 2,
+              "message": "Prefix 'components' is declared but not used",
+              "source": "oml"
+            },
+            {
+              "uri": "file:///d%3A/System_Engineering_OML/Concurrent-Design_O-main/src/model/oml/cdf.example/system-analysis/masses.oml",
+              "line": 6,
+              "column": 5,
+              "kind": "warning",
+              "severity": 2,
+              "message": "Prefix 'si' is declared but not used",
+              "source": "oml"
+            }
+          ]
+        },
+        "requestId": "4838962d-ed80-4f48-a63d-3a7e7b417043"
+      },
+      "passed": true
+    }
+  ],
+  "restored": true
+}

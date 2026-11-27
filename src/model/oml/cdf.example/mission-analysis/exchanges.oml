@@ -1,0 +1,65 @@
+﻿@dc:title "Engineering Data Exchanges"
+@dc:description "Reference mission-analysis study for the agricultural Earth observation satellite. Replace or extend these records with your own mission data."
+description <https://cdf.example/mission-analysis/exchanges#> as exchanges {
+ uses <http://purl.org/dc/elements/1.1/> as dc
+ uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+ uses <https://www.modelware.io/sierra/base#> as base
+ uses <https://www.modelware.io/sierra/cdf#> as cdf
+ extends <https://cdf.example/mission-analysis/context#> as ctx
+ extends <https://cdf.example/mission-analysis/activities#> as act
+ @rdfs:label "OrbitToEnvironment exchange"
+ @dc:description "Orbit to environment: hand-over of engineering data between the two disciplines."
+ instance OrbitToEnvironment : cdf:Exchange [
+  base:description "OrbitToEnvironment exchange"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:sourceActivity act:OrbitAnalysis
+  cdf:targetActivity act:EnvironmentAnalysis
+  cdf:sharedData ctx:OrbitProfile
+ ]
+ @rdfs:label "OrbitToPower exchange"
+ @dc:description "Orbit to power: hand-over of engineering data between the two disciplines."
+ instance OrbitToPower : cdf:Exchange [
+  base:description "OrbitToPower exchange"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:sourceActivity act:OrbitAnalysis
+  cdf:targetActivity act:PowerAnalysis
+  cdf:sharedData ctx:OrbitProfile
+ ]
+ @rdfs:label "PayloadToCommunications exchange"
+ @dc:description "Payload to communications: hand-over of engineering data between the two disciplines."
+ instance PayloadToCommunications : cdf:Exchange [
+  base:description "PayloadToCommunications exchange"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:sourceActivity act:PayloadAnalysis
+  cdf:targetActivity act:CommunicationsAnalysis
+  cdf:sharedData ctx:DataVolume
+ ]
+ @rdfs:label "PayloadToGround exchange"
+ @dc:description "Payload to ground: hand-over of engineering data between the two disciplines."
+ instance PayloadToGround : cdf:Exchange [
+  base:description "PayloadToGround exchange"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:sourceActivity act:PayloadAnalysis
+  cdf:targetActivity act:GroundStationAnalysis
+  cdf:sharedData ctx:DataVolume
+ ]
+ @rdfs:label "PowerToThermal exchange"
+ @dc:description "Power to thermal: hand-over of engineering data between the two disciplines."
+ instance PowerToThermal : cdf:Exchange [
+  base:description "PowerToThermal exchange"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:sourceActivity act:PowerAnalysis
+  cdf:targetActivity act:ThermalAnalysis
+  cdf:sharedData ctx:PowerBudget
+ ]
+ @rdfs:label "ThermalToPower exchange"
+ @dc:description "Thermal to power: hand-over of engineering data between the two disciplines."
+ instance ThermalToPower : cdf:Exchange [
+  base:description "ThermalToPower exchange"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:sourceActivity act:ThermalAnalysis
+  cdf:targetActivity act:PowerAnalysis
+  cdf:sharedData ctx:ThermalCase
+ ]
+}
+

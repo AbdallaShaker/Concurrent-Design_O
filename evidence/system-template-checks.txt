@@ -1,0 +1,85 @@
+
+## component-pair.md [Processor vs OBC]
+table 0 rows
+table 1 rows
+graph 2 triples
+table 2 rows
+table 0 rows
+javascript 1 interface(s) between Payload and Systems, but no data exchange between the two teams is on record. Put it on the agenda for the next session.
+PASS Processor and OBC have no structural relation
+PASS one interface Processor_to_OBC (first to second)
+PASS verdict names both disciplines: 1 interface(s) between Payload and Systems, but no data exchange between the two teams is on record. Put it on the agenda for the next session.
+
+## component-pair.md [Payload subsystem vs camera]
+table 2 rows
+table 0 rows
+graph 2 triples
+table 2 rows
+table 0 rows
+javascript These two are not wired to each other (Payload / Payload), so there is no interface to agree on.
+PASS subsystem directly contains camera
+PASS same responsible discipline (Payload)
+PASS no crossing interface between a subsystem and its own part
+
+## component-pair.md [Comms vs OBDH]
+table 1 rows
+table 1 rows
+graph 3 triples
+table 2 rows
+table 0 rows
+javascript 1 interface(s) between Communications and Systems, but no data exchange between the two teams is on record. Put it on the agenda for the next session.
+PASS OBC_to_Transceiver reported second to first
+
+## component-pair.md [StarTracker vs OBC]
+table 0 rows
+table 0 rows
+graph 2 triples
+table 2 rows
+table 0 rows
+javascript Nobody is responsible for the first element yet, so it is not clear who should agree on its interfaces. Assign a discipline first.
+PASS star tracker allocation gap detected
+
+## component-pair.md [Satellite vs wheel]
+table 1 rows
+table 0 rows
+graph 2 triples
+table 2 rows
+table 0 rows
+javascript Nobody is responsible for the second element yet, so it is not clear who should agree on its interfaces. Assign a discipline first.
+PASS satellite indirectly contains wheel via AOCS
+
+## component.md [navigate PayloadSubsystem]
+table 1 rows
+tree 4 triples
+table 4 rows
+PASS component overview identifies a subsystem
+PASS payload subsystem shows 4 ports of its parts
+
+## discipline.md [navigate Payload discipline]
+table 3 rows
+table 1 rows
+table 2 rows
+PASS Payload discipline designs 3 components
+PASS Payload interfaces leave to other disciplines
+
+## dashboard.md [system dashboard]
+tree 28 triples
+table 15 rows
+diagram 30 triples
+matrix 45 rows
+table 6 rows
+chart 2 rows
+table 15 rows
+table 3 rows
+PASS component table lists 15 components
+PASS matrix has 5 subsystems x 9 disciplines
+PASS mass budget counts 9 parts under the satellite
+PASS mass chart covers all 9 parts
+Mass budget: AgriculturalSatellite=not entered yet (0%); AOCSSubsystem=not entered yet (0%); CommunicationSubsystem=not entered yet (0%); PayloadSubsystem=not entered yet (0%); PowerSubsystem=not entered yet (0%); OBDHSubsystem=not entered yet (0%)
+PASS AOCS allocation gap reported
+PASS unconnected star tracker port reported
+
+System gaps: AgriculturalSatellite: undefined; AOCSSubsystem: undefined; CommunicationSubsystem: undefined; PayloadSubsystem: undefined; PowerSubsystem: undefined; OBDHSubsystem: undefined
+Cross-discipline interfaces: Battery_to_Camera Power->Payload No recorded exchange; OBC_to_Transceiver Systems->Communications No recorded exchange; Processor_to_OBC Payload->Systems No recorded exchange
+
+All template checks passed

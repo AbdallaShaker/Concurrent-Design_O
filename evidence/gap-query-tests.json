@@ -1,0 +1,86 @@
+{
+  "method": "Actual queries executed on mixed valid/incomplete in-memory RDF fixtures",
+  "results": [
+    {
+      "name": "requirements",
+      "output": [
+        {
+          "Requirement": "urn:test:bad",
+          "Gap": "No addressing activity"
+        },
+        {
+          "Requirement": "urn:test:bad",
+          "Gap": "No concern trace"
+        },
+        {
+          "Requirement": "urn:test:bad",
+          "Gap": "No responsible discipline"
+        },
+        {
+          "Requirement": "urn:test:bad",
+          "Gap": "No stakeholder"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "activities",
+      "output": [
+        {
+          "Activity": "urn:test:bad",
+          "Gap": "No accountable expert"
+        },
+        {
+          "Activity": "urn:test:bad",
+          "Gap": "No discipline"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "exchanges",
+      "output": [
+        {
+          "Exchange": "urn:test:bad",
+          "Gap": "No exchanged data"
+        },
+        {
+          "Exchange": "urn:test:bad",
+          "Gap": "No recipient"
+        },
+        {
+          "Exchange": "urn:test:bad",
+          "Gap": "No source"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "decisions",
+      "output": [
+        {
+          "Decision": "urn:test:bad",
+          "Gap": "Assumptions not reviewed"
+        },
+        {
+          "Decision": "urn:test:bad",
+          "Gap": "No accountable expert"
+        },
+        {
+          "Decision": "urn:test:bad",
+          "Gap": "No affected element"
+        },
+        {
+          "Decision": "urn:test:bad",
+          "Gap": "No originating session"
+        },
+        {
+          "Decision": "urn:test:bad",
+          "Gap": "No rationale"
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

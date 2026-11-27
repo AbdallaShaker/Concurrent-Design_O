@@ -1,0 +1,11 @@
+PREFIX cdf: <https://www.modelware.io/sierra/cdf#>
+PREFIX base: <https://www.modelware.io/sierra/base#>
+PREFIX entity: <https://www.modelware.io/sierra/entity#>
+PREFIX process: <https://www.modelware.io/sierra/process#>
+PREFIX stakeholder: <https://www.modelware.io/sierra/stakeholder#>
+PREFIX req: <https://www.modelware.io/sierra/requirements#>
+SELECT ?Exchange ?Gap WHERE {
+{ ?Exchange a cdf:Exchange . VALUES (?property ?Gap) {(cdf:sourceActivity "No source") (cdf:targetActivity "No recipient") (cdf:sharedData "No exchanged data")} FILTER NOT EXISTS {?Exchange ?property ?value} }
+ UNION { ?Exchange a cdf:Exchange; cdf:sourceActivity ?s; cdf:sharedData ?d . FILTER NOT EXISTS {?s cdf:producesData ?d} BIND("Source does not declare producing data" AS ?Gap) }
+ UNION { ?Exchange a cdf:Exchange; cdf:targetActivity ?t; cdf:sharedData ?d . FILTER NOT EXISTS {?t cdf:needsInput ?d} BIND("Recipient does not declare needing data" AS ?Gap) }
+} ORDER BY ?Exchange ?Gap

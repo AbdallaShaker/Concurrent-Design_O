@@ -1,0 +1,56 @@
+{
+  "head": {
+    "vars": [
+      "Activity",
+      "Gap"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Input has no modeled producer",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Input has no modeled producer",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Input has no modeled producer",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Input has no modeled producer",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      }
+    ]
+  }
+}

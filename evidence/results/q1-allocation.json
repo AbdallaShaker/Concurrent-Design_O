@@ -1,0 +1,68 @@
+{
+  "head": {
+    "vars": [
+      "Requirement",
+      "Stakeholder",
+      "Discipline",
+      "Activity"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "Requirement": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#CoverageRequirement"
+        },
+        "Stakeholder": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Customer"
+        },
+        "Discipline": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit"
+        },
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+        }
+      },
+      {
+        "Requirement": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#DeliveryRequirement"
+        },
+        "Stakeholder": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Customer"
+        },
+        "Discipline": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation"
+        },
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+        }
+      },
+      {
+        "Requirement": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/requirements#ImagingRequirement"
+        },
+        "Stakeholder": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Customer"
+        },
+        "Discipline": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/context#Payload"
+        },
+        "Activity": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+        }
+      }
+    ]
+  }
+}

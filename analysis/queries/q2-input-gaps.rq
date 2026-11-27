@@ -1,0 +1,11 @@
+PREFIX cdf: <https://www.modelware.io/sierra/cdf#>
+PREFIX base: <https://www.modelware.io/sierra/base#>
+PREFIX entity: <https://www.modelware.io/sierra/entity#>
+PREFIX process: <https://www.modelware.io/sierra/process#>
+PREFIX stakeholder: <https://www.modelware.io/sierra/stakeholder#>
+PREFIX req: <https://www.modelware.io/sierra/requirements#>
+SELECT ?Activity ?Input ?Expert ?Gap WHERE { {
+{ ?Activity a cdf:DesignActivity; cdf:needsInput ?Input . FILTER NOT EXISTS {?producer cdf:producesData ?Input} BIND("Required data has no modeled producer" AS ?Gap) }
+ UNION { ?Activity a cdf:DesignActivity . FILTER NOT EXISTS {?Activity cdf:performedBy ?e} BIND("No accountable expert" AS ?Gap) }
+} OPTIONAL {?Activity cdf:performedBy ?Expert}
+} ORDER BY ?Activity ?Input

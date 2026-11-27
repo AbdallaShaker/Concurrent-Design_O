@@ -1,0 +1,47 @@
+﻿@dc:title "Mission Analysis Decisions"
+@dc:description "Reference mission-analysis study for the agricultural Earth observation satellite. Replace or extend these records with your own mission data."
+description <https://cdf.example/mission-analysis/decisions#> as decisions {
+ uses <http://purl.org/dc/elements/1.1/> as dc
+ uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+ uses <https://www.modelware.io/sierra/base#> as base
+ uses <https://www.modelware.io/sierra/cdf#> as cdf
+ extends <https://cdf.example/mission-analysis/context#> as ctx
+ extends <https://cdf.example/mission-analysis/requirements#> as reqs
+ @rdfs:label "ReviewOrbit decision"
+ @dc:description "Review orbit decision taken during the review session."
+ instance ReviewOrbit : cdf:DesignDecision [
+  base:description "ReviewOrbit decision"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:decidedIn ctx:ReviewSession
+  cdf:accountableTo ctx:OrbitExpert
+  cdf:rationale "Retain this concept for the next study iteration; performance remains unverified."
+  cdf:assumptionDisposition "Recorded"
+  cdf:basedOn ctx:OrbitAssumption
+  cdf:affects reqs:CoverageRequirement
+ ]
+ @rdfs:label "ReviewPayload decision"
+ @dc:description "Review payload decision taken during the review session."
+ instance ReviewPayload : cdf:DesignDecision [
+  base:description "ReviewPayload decision"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:decidedIn ctx:ReviewSession
+  cdf:accountableTo ctx:PayloadExpert
+  cdf:rationale "Retain this concept for the next study iteration; performance remains unverified."
+  cdf:assumptionDisposition "Recorded"
+  cdf:basedOn ctx:OrbitAssumption
+  cdf:affects reqs:ImagingRequirement
+ ]
+ @rdfs:label "ReviewGround decision"
+ @dc:description "Review ground decision taken during the review session."
+ instance ReviewGround : cdf:DesignDecision [
+  base:description "ReviewGround decision"
+  cdf:provenance "Reference study value; replace with your mission data"
+  cdf:decidedIn ctx:ReviewSession
+  cdf:accountableTo ctx:GroundStationExpert
+  cdf:rationale "Retain this concept for the next study iteration; performance remains unverified."
+  cdf:assumptionDisposition "Recorded"
+  cdf:basedOn ctx:OrbitAssumption
+  cdf:affects reqs:DeliveryRequirement
+ ]
+}
+
