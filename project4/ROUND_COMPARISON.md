@@ -46,7 +46,7 @@ All three model diffs add the same facts (22–24 lines in `components.oml` and 
 
 **Round 1** read the OML source, edited the files as text and verified with the `oml` command line. It was accurate, but it relied on text manipulation alone.
 
-**Round 2** had the MCP tools but hardly used them. It ran four SPARQL queries and wrote everything as text edits; the OML server was not running, so it fell back to files.
+**Round 2** had the MCP tools but hardly used them. It ran four SPARQL queries and wrote everything as text edits; the OML server was not running, so it fell back to files. Round 2 never called `oml_workspace`. Its first `oml_sparql` call failed with "No OML server lock file found" because no server was running, and later `oml_sparql` calls returned results, which confirms the OML MCP was connected and working in that round.
 
 **Round 3** read both skills and called `oml_workspace`, `oml_search` and `oml_shapes`, so it followed the skill when it could. Where it drifted:
 
