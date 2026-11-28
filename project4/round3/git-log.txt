@@ -1,0 +1,2 @@
+ab6339a Add PowerControlUnit physical part to the power subsystem
+8d34016 Connect star tracker attitude output to the on-board computer

@@ -1,0 +1,161 @@
+diff --git a/ANALYSIS.md b/ANALYSIS.md
+index fa64ec2..f7b715a 100644
+--- a/ANALYSIS.md
++++ b/ANALYSIS.md
+@@ -57,7 +57,7 @@ Lint, SHACL checks, OWL consistency, query execution and graph unit tests have o
+ | --- | --- | --- | --- |
+ | Which interfaces cross discipline boundaries, and are they coordinated? | System dashboard "Cross-discipline interfaces" table; pair analysis verdict | Battery_to_Camera (Power to Payload), Processor_to_OBC (Payload to Systems), OBC_to_Transceiver (Systems to Communications): none has a recorded exchange | Pattern: add exchanges between the owning disciplines' activities |
+ | Which components have no owner? | System-pattern gaps | AOCSSubsystem, StarTracker, ReactionWheel | Process: the CDF roster has no AOCS discipline |
+-| Which ports are unconnected? | System-pattern gaps | StarTracker.Attitude_Out | Pattern: the attitude consumer is not modeled |
+-| Can the mass be rolled up? | "No mass recorded" gaps for all 9 parts | No | Outside the model until a verified mass budget exists |
++| Which ports are unconnected? | System-pattern gaps | None: StarTracker.Attitude_Out now feeds OBC.Attitude_In through StarTracker_to_OBC (AttitudeData) | Pattern: the attitude consumer is modeled; the star tracker still has no responsible discipline |
++| Can the mass be rolled up? | "No mass recorded" gaps for all 10 parts | No | Outside the model until a verified mass budget exists |
+ 
+ Template reuse: `component-pair` is a call template (selection of exactly two components), `component` and `discipline` are navigation templates, and `dashboard` is a compose template reused by `cdf/system.md` and `cdf/dashboard.md`.
+diff --git a/evidence/system-template-checks.txt b/evidence/system-template-checks.txt
+index 18b73ed..47e80af 100644
+--- a/evidence/system-template-checks.txt
++++ b/evidence/system-template-checks.txt
+@@ -32,7 +32,7 @@ PASS OBC_to_Transceiver reported second to first
+ 
+ ## component-pair.md [StarTracker vs OBC]
+ table 0 rows
+-table 0 rows
++table 1 rows
+ graph 2 triples
+ table 2 rows
+ table 0 rows
+@@ -63,23 +63,23 @@ PASS Payload discipline designs 3 components
+ PASS Payload interfaces leave to other disciplines
+ 
+ ## dashboard.md [system dashboard]
+-tree 28 triples
+-table 15 rows
+-diagram 30 triples
++tree 30 triples
++table 16 rows
++diagram 33 triples
+ matrix 45 rows
+ table 6 rows
+ chart 2 rows
+-table 15 rows
++table 16 rows
+ table 3 rows
+-PASS component table lists 15 components
++PASS component table lists 16 components
+ PASS matrix has 5 subsystems x 9 disciplines
+-PASS mass budget counts 9 parts under the satellite
+-PASS mass chart covers all 9 parts
+-Mass budget: AgriculturalSatellite=not entered yet (0%); AOCSSubsystem=not entered yet (0%); CommunicationSubsystem=not entered yet (0%); PayloadSubsystem=not entered yet (0%); PowerSubsystem=not entered yet (0%); OBDHSubsystem=not entered yet (0%)
++PASS mass budget counts 10 parts under the satellite
++PASS mass chart covers all 10 parts
++Mass budget: AgriculturalSatellite=not entered yet (0%); PowerSubsystem=not entered yet (0%); AOCSSubsystem=not entered yet (0%); CommunicationSubsystem=not entered yet (0%); PayloadSubsystem=not entered yet (0%); OBDHSubsystem=not entered yet (0%)
+ PASS AOCS allocation gap reported
+-PASS unconnected star tracker port reported
++PASS no unconnected ports (star tracker feeds OBC)
+ 
+-System gaps: AgriculturalSatellite: undefined; AOCSSubsystem: undefined; CommunicationSubsystem: undefined; PayloadSubsystem: undefined; PowerSubsystem: undefined; OBDHSubsystem: undefined
++System gaps: AgriculturalSatellite: undefined; PowerSubsystem: undefined; AOCSSubsystem: undefined; CommunicationSubsystem: undefined; PayloadSubsystem: undefined; OBDHSubsystem: undefined
+ Cross-discipline interfaces: Battery_to_Camera Power->Payload No recorded exchange; OBC_to_Transceiver Systems->Communications No recorded exchange; Processor_to_OBC Payload->Systems No recorded exchange
+ 
+ All template checks passed
+diff --git a/scripts/check-templates.mjs b/scripts/check-templates.mjs
+index 57c2465..4e198a8 100644
+--- a/scripts/check-templates.mjs
++++ b/scripts/check-templates.mjs
+@@ -95,16 +95,16 @@ expect(n2[2].rows.length >= 2, 'Payload interfaces leave to other disciplines');
+ 
+ // Dashboard (compose).
+ const s = await run('dashboard.md', {}, 'system dashboard');
+-expect(s[1].rows.length === 15, 'component table lists 15 components');
++expect(s[1].rows.length === 16, 'component table lists 16 components');
+ expect(s[3].rows.length === 45, 'matrix has 5 subsystems x 9 disciplines');
+ const sat = s[4].rows.find(r => short(r.Element) === 'AgriculturalSatellite');
+-expect(sat && sat.Parts === '9', 'mass budget counts 9 parts under the satellite');
++expect(sat && sat.Parts === '10', 'mass budget counts 10 parts under the satellite');
+ const weighed = s[5].rows.reduce((t, r) => t + Number(r.Parts), 0);
+-expect(weighed === 9, 'mass chart covers all 9 parts');
++expect(weighed === 10, 'mass chart covers all 10 parts');
+ const massRows = s[4].rows.map(r => short(r.Element) + '=' + r.TotalMass + ' (' + r.Completeness + ')').join('; ');
+ console.log('Mass budget:', massRows);
+ expect(s[6].rows.some(r => r.Gap === 'No responsible discipline' && short(r.Element) === 'AOCSSubsystem'), 'AOCS allocation gap reported');
+-expect(s[6].rows.some(r => r.Gap === 'Port not connected' && short(r.Element) === 'StarTracker.Attitude_Out'), 'unconnected star tracker port reported');
++expect(!s[6].rows.some(r => r.Gap === 'Port not connected'), 'no unconnected ports (star tracker feeds OBC)');
+ console.log('\nSystem gaps:', s[4].rows.map(r => `${short(r.Element)}: ${r.Gap}`).join('; '));
+ console.log('Cross-discipline interfaces:', s[7].rows.map(r => `${short(r.Connection)} ${short(r.FromDiscipline)}->${short(r.ToDiscipline)} ${r.Status}`).join('; '));
+ 
+diff --git a/src/model/oml/cdf.example/system-analysis/components.oml b/src/model/oml/cdf.example/system-analysis/components.oml
+index 5b3a7f9..a73740f 100644
+--- a/src/model/oml/cdf.example/system-analysis/components.oml
++++ b/src/model/oml/cdf.example/system-analysis/components.oml
+@@ -47,6 +47,7 @@ description <https://cdf.example/system-analysis/components#> as components {
+         base:description "Generates, stores and distributes electrical power."
+         base:contains BatteryUnit
+         base:contains SolarArray
++        base:contains PowerControlUnit
+         cdf:responsibleDiscipline context:Power
+         cdf:provenance "Reference study value; replace with your mission data"
+     ]
+@@ -102,6 +103,12 @@ description <https://cdf.example/system-analysis/components#> as components {
+         cdf:responsibleDiscipline context:Power
+     ]
+ 
++    @rdfs:label "Power Control Unit"
++    instance PowerControlUnit : component:PhysicalPart [
++        base:description "Regulates and distributes bus power."
++        cdf:responsibleDiscipline context:Power
++    ]
++
+     @rdfs:label "Communication Antenna"
+     instance CommunicationAntenna : component:PhysicalPart [
+         base:description "Downlink antenna."
+diff --git a/src/model/oml/cdf.example/system-analysis/connections.oml b/src/model/oml/cdf.example/system-analysis/connections.oml
+index 968e251..ea3367f 100644
+--- a/src/model/oml/cdf.example/system-analysis/connections.oml
++++ b/src/model/oml/cdf.example/system-analysis/connections.oml
+@@ -27,9 +27,11 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+     ref instance components:OnBoardComputer [
+         component:hasPort OBC.Data_In
+         component:hasPort OBC.Data_Out
++        component:hasPort OBC.Attitude_In
+     ]
+     instance OBC.Data_In : component:Port [ component:direction "In" ]
+     instance OBC.Data_Out : component:Port [ component:direction "Out" ]
++    instance OBC.Attitude_In : component:Port [ component:direction "In" ]
+ 
+     ref instance components:Transceiver [
+         component:hasPort Transceiver.Data_In
+@@ -48,8 +50,8 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+     ]
+     instance Battery.Power_Out : component:Port [ component:direction "Out" ]
+ 
+-    // Star tracker output exists but no consumer is modeled yet (AOCS has no
+-    // responsible discipline). The dashboard reports it as an unconnected port.
++    // Star tracker attitude output feeds the on-board computer (StarTracker_to_OBC).
++    // AOCS still has no responsible discipline; the dashboard reports that gap.
+     ref instance components:StarTracker [
+         component:hasPort StarTracker.Attitude_Out
+     ]
+@@ -72,6 +74,11 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+         base:description "Stored payload data packaged for downlink."
+     ]
+ 
++    @rdfs:label "Attitude data"
++    instance AttitudeData : component:Signal [
++        base:description "Estimated spacecraft attitude"
++    ]
++
+     @rdfs:label "RF signal"
+     instance RFSignal : component:Energy [
+         base:description "Modulated radio-frequency signal."
+@@ -113,4 +120,10 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+         to Camera.Power_In
+         component:transfers RegulatedPower
+     ]
++
++    relation instance StarTracker_to_OBC : component:Connection [
++        from StarTracker.Attitude_Out
++        to OBC.Attitude_In
++        component:transfers AttitudeData
++    ]
+ }

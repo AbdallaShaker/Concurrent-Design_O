@@ -1,0 +1,75 @@
+diff --git a/src/model/oml/cdf.example/system-analysis/components.oml b/src/model/oml/cdf.example/system-analysis/components.oml
+index 5b3a7f9..a73740f 100644
+--- a/src/model/oml/cdf.example/system-analysis/components.oml
++++ b/src/model/oml/cdf.example/system-analysis/components.oml
+@@ -47,6 +47,7 @@ description <https://cdf.example/system-analysis/components#> as components {
+         base:description "Generates, stores and distributes electrical power."
+         base:contains BatteryUnit
+         base:contains SolarArray
++        base:contains PowerControlUnit
+         cdf:responsibleDiscipline context:Power
+         cdf:provenance "Reference study value; replace with your mission data"
+     ]
+@@ -102,6 +103,12 @@ description <https://cdf.example/system-analysis/components#> as components {
+         cdf:responsibleDiscipline context:Power
+     ]
+ 
++    @rdfs:label "Power Control Unit"
++    instance PowerControlUnit : component:PhysicalPart [
++        base:description "Regulates and distributes bus power."
++        cdf:responsibleDiscipline context:Power
++    ]
++
+     @rdfs:label "Communication Antenna"
+     instance CommunicationAntenna : component:PhysicalPart [
+         base:description "Downlink antenna."
+diff --git a/src/model/oml/cdf.example/system-analysis/connections.oml b/src/model/oml/cdf.example/system-analysis/connections.oml
+index 968e251..97cc761 100644
+--- a/src/model/oml/cdf.example/system-analysis/connections.oml
++++ b/src/model/oml/cdf.example/system-analysis/connections.oml
+@@ -27,9 +27,11 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+     ref instance components:OnBoardComputer [
+         component:hasPort OBC.Data_In
+         component:hasPort OBC.Data_Out
++        component:hasPort OBC.Attitude_In
+     ]
+     instance OBC.Data_In : component:Port [ component:direction "In" ]
+     instance OBC.Data_Out : component:Port [ component:direction "Out" ]
++    instance OBC.Attitude_In : component:Port [ component:direction "In" ]
+ 
+     ref instance components:Transceiver [
+         component:hasPort Transceiver.Data_In
+@@ -48,8 +50,8 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+     ]
+     instance Battery.Power_Out : component:Port [ component:direction "Out" ]
+ 
+-    // Star tracker output exists but no consumer is modeled yet (AOCS has no
+-    // responsible discipline). The dashboard reports it as an unconnected port.
++    // Star tracker attitude estimate feeds the on-board computer (StarTracker_to_OBC).
++    // AOCS still has no responsible discipline.
+     ref instance components:StarTracker [
+         component:hasPort StarTracker.Attitude_Out
+     ]
+@@ -72,6 +74,11 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+         base:description "Stored payload data packaged for downlink."
+     ]
+ 
++    @rdfs:label "Attitude data"
++    instance AttitudeData : component:Signal [
++        base:description "Estimated spacecraft attitude"
++    ]
++
+     @rdfs:label "RF signal"
+     instance RFSignal : component:Energy [
+         base:description "Modulated radio-frequency signal."
+@@ -113,4 +120,10 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+         to Camera.Power_In
+         component:transfers RegulatedPower
+     ]
++
++    relation instance StarTracker_to_OBC : component:Connection [
++        from StarTracker.Attitude_Out
++        to OBC.Attitude_In
++        component:transfers AttitudeData
++    ]
+ }

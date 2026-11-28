@@ -1,0 +1,6 @@
+ ANALYSIS.md                                        |  4 ++--
+ evidence/system-template-checks.txt                | 22 +++++++++++-----------
+ scripts/check-templates.mjs                        |  8 ++++----
+ .../oml/cdf.example/system-analysis/components.oml |  7 +++++++
+ .../cdf.example/system-analysis/connections.oml    | 17 +++++++++++++++--
+ 5 files changed, 39 insertions(+), 19 deletions(-)

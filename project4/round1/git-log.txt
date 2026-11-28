@@ -1,0 +1,2 @@
+497251c Add PowerControlUnit to the power subsystem
+ca7fc7d Connect star tracker attitude output to the on-board computer

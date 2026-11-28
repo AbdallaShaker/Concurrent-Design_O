@@ -11,6 +11,16 @@ If OML MCP tool schemas are not yet loaded, batch-load "all" of them in a single
 ToolSearch("select:oml_workspace,oml_ontologies,oml_search,oml_about,oml_members,oml_paths,oml_sparql,oml_shapes,oml_update,oml_validate,oml_reason")
 ```
 
+## Make sure the OML server is running
+
+The OML MCP tools talk to an OML server for the workspace. If a tool fails with a message such as "No OML server lock file found" or "Ensure OML server is running":
+
+1. Do not call the same tool again, and do not switch to text search or text edits as a substitute.
+2. Start the server once from the workspace root with `oml start`, run in the background, and wait until `oml status` reports it is running. If startup times out, retry `oml start` once.
+3. Repeat the call that failed, then continue with the workflow below.
+
+If the server still cannot be started, stop and tell the user. For a read question you may answer from the source files, but say that the OML tools were unavailable. Never make a write without `oml_update`.
+
 ## Planning discipline
 
 Determine if the user question is about retrieving information from ontologies, updating ontologies, or verifying ontologies. Follow the corresponding workflow below.
@@ -61,7 +71,7 @@ Hint: Only if a query you *expected* to return data comes back empty, run one di
 3. Build **all** `oml_update` operations in a single call using the predicate IRIs from step 2:
    - `oml_update` is atomic: all operations succeed or all fail — plan the full set before calling.
    - Order: `createInstance` → `addAssertion`/`addAnnotation` for required facts → cross-links to other instances.
-   - Whenever you add a `create*` operation, also add `addAssertion` to asser the instance's type.
+   - Whenever you add a `create*` operation, also add `addAssertion` to assert the instance's type.
    - Apply directly for routine changes built from a shape (single-instance creates, simple assertions) — `oml_update` is atomic and reports lint problems on apply, so a mistake is caught and fixable without a separate preview. Reserve `preview: true` (then a second call to apply) for removals, bulk edits, or unfamiliar patterns where seeing the generated text first is worth the extra round-trip.
    - When removing data, remove dependent links before deleting members.
    - When using `createOntology`, specify the `targetFolder` as the relative workspace path to an `oml` folder that should nest the new ontology.
@@ -69,7 +79,7 @@ Hint: Only if a query you *expected* to return data comes back empty, run one di
 4. Avoid these pitfalls:
    - Do not issue multiple sequential `oml_update` calls to fix up a previous one — plan from the shape and do it in one call.
    - Do not create instances without asserting their type and all required (`sh:minCount >= 1`) facts in the same call.
-   - Do not edit ontology files directly. Always use `oml_update`.
+   - Do not edit ontology files directly. Always use `oml_update`. This also applies to deliberate negative tests: apply the invalid change with `oml_update`, verify it, then remove it with a second `oml_update` (use `preview: true` for the removal).
    - Never call `addImport` on a description ontology; only on a description bundle.
 
 5. If `oml_update` reports lint problems, call a new `oml_update` to address the reported problems.

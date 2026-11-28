@@ -46,5 +46,8 @@ rejects it, and do not retain the invalid state.
 - W1/W2: lint clean, `oml validate` passes, `oml reason` consistent; after W1
   R2 returns no rows.
 - W3: `oml validate` rejects it with "A component has at most one container"
-  (and "A physical part is a leaf of the breakdown" for StarTracker); OWL
-  reasoning alone stays consistent. The change must be removed.
+  (and "A physical part is a leaf of the breakdown" for StarTracker). `oml
+  reason` also reports the model inconsistent, because `base:contains` is
+  declared `inverse functional` in the base vocabulary. The change must be
+  removed. (Corrected after round 1-3: the first version of this note wrongly
+  expected reasoning to stay consistent.)

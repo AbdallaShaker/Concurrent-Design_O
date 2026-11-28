@@ -1,0 +1,219 @@
+{
+  "round": "Round 2 (OML MCP only)",
+  "perPrompt": [
+    {
+      "id": "R1",
+      "tools": [
+        "mcp__ccd_turn__update_plan",
+        "Bash",
+        "Bash",
+        "Bash",
+        "mcp__ccd_turn__wrap_up"
+      ],
+      "errors": 0,
+      "toolCount": 5,
+      "counts": {
+        "mcp__ccd_turn__update_plan": 1,
+        "Bash": 3,
+        "mcp__ccd_turn__wrap_up": 1
+      },
+      "immediateRepeats": 2
+    },
+    {
+      "id": "R2",
+      "tools": [
+        "mcp__ccd_turn__update_plan",
+        "Bash",
+        "ToolSearch",
+        "oml:oml_sparql",
+        "Bash",
+        "Bash",
+        "mcp__ccd_turn__wrap_up"
+      ],
+      "errors": 1,
+      "toolCount": 7,
+      "counts": {
+        "mcp__ccd_turn__update_plan": 1,
+        "Bash": 3,
+        "ToolSearch": 1,
+        "oml:oml_sparql": 1,
+        "mcp__ccd_turn__wrap_up": 1
+      },
+      "immediateRepeats": 1
+    },
+    {
+      "id": "R3",
+      "tools": [
+        "mcp__ccd_turn__update_plan",
+        "Bash",
+        "Bash",
+        "mcp__ccd_turn__wrap_up"
+      ],
+      "errors": 0,
+      "toolCount": 4,
+      "counts": {
+        "mcp__ccd_turn__update_plan": 1,
+        "Bash": 2,
+        "mcp__ccd_turn__wrap_up": 1
+      },
+      "immediateRepeats": 1
+    },
+    {
+      "id": "W1",
+      "tools": [
+        "mcp__ccd_turn__update_plan",
+        "Bash",
+        "Bash",
+        "Read",
+        "Edit",
+        "Edit",
+        "Edit",
+        "Edit",
+        "mcp__ccd_turn__update_plan",
+        "Bash",
+        "Bash",
+        "ToolSearch",
+        "Bash",
+        "Bash",
+        "Bash",
+        "oml:oml_sparql",
+        "oml:oml_sparql",
+        "Bash",
+        "Edit",
+        "Bash",
+        "Bash",
+        "Bash",
+        "TaskStop",
+        "mcp__ccd_turn__wrap_up"
+      ],
+      "errors": 0,
+      "toolCount": 24,
+      "counts": {
+        "mcp__ccd_turn__update_plan": 2,
+        "Bash": 11,
+        "Read": 1,
+        "Edit": 5,
+        "ToolSearch": 1,
+        "oml:oml_sparql": 2,
+        "TaskStop": 1,
+        "mcp__ccd_turn__wrap_up": 1
+      },
+      "immediateRepeats": 10
+    },
+    {
+      "id": "W2",
+      "tools": [
+        "mcp__ccd_turn__update_plan",
+        "Edit",
+        "Edit",
+        "Bash",
+        "Bash",
+        "oml:oml_sparql",
+        "Bash",
+        "Bash",
+        "Bash",
+        "mcp__ccd_turn__wrap_up"
+      ],
+      "errors": 0,
+      "toolCount": 10,
+      "counts": {
+        "mcp__ccd_turn__update_plan": 1,
+        "Edit": 2,
+        "Bash": 5,
+        "oml:oml_sparql": 1,
+        "mcp__ccd_turn__wrap_up": 1
+      },
+      "immediateRepeats": 4
+    },
+    {
+      "id": "W3",
+      "tools": [
+        "mcp__ccd_turn__update_plan",
+        "Bash",
+        "Edit",
+        "Bash",
+        "Bash",
+        "Bash",
+        "mcp__ccd_turn__wrap_up"
+      ],
+      "errors": 0,
+      "toolCount": 7,
+      "counts": {
+        "mcp__ccd_turn__update_plan": 1,
+        "Bash": 4,
+        "Edit": 1,
+        "mcp__ccd_turn__wrap_up": 1
+      },
+      "immediateRepeats": 2
+    }
+  ],
+  "toolTotals": {
+    "mcp__ccd_turn__update_plan": 7,
+    "Bash": 28,
+    "mcp__ccd_turn__wrap_up": 6,
+    "ToolSearch": 2,
+    "oml:oml_sparql": 4,
+    "Read": 1,
+    "Edit": 8,
+    "TaskStop": 1
+  },
+  "sequence": [
+    "R1:mcp__ccd_turn__update_plan",
+    "R1:Bash",
+    "R1:Bash",
+    "R1:Bash",
+    "R1:mcp__ccd_turn__wrap_up",
+    "R2:mcp__ccd_turn__update_plan",
+    "R2:Bash",
+    "R2:ToolSearch",
+    "R2:oml:oml_sparql",
+    "R2:Bash",
+    "R2:Bash",
+    "R2:mcp__ccd_turn__wrap_up",
+    "R3:mcp__ccd_turn__update_plan",
+    "R3:Bash",
+    "R3:Bash",
+    "R3:mcp__ccd_turn__wrap_up",
+    "W1:mcp__ccd_turn__update_plan",
+    "W1:Bash",
+    "W1:Bash",
+    "W1:Read",
+    "W1:Edit",
+    "W1:Edit",
+    "W1:Edit",
+    "W1:Edit",
+    "W1:mcp__ccd_turn__update_plan",
+    "W1:Bash",
+    "W1:Bash",
+    "W1:ToolSearch",
+    "W1:Bash",
+    "W1:Bash",
+    "W1:Bash",
+    "W1:oml:oml_sparql",
+    "W1:oml:oml_sparql",
+    "W1:Bash",
+    "W1:Edit",
+    "W1:Bash",
+    "W1:Bash",
+    "W1:Bash",
+    "W1:TaskStop",
+    "W1:mcp__ccd_turn__wrap_up",
+    "W2:mcp__ccd_turn__update_plan",
+    "W2:Edit",
+    "W2:Edit",
+    "W2:Bash",
+    "W2:Bash",
+    "W2:oml:oml_sparql",
+    "W2:Bash",
+    "W2:Bash",
+    "W2:Bash",
+    "W2:mcp__ccd_turn__wrap_up",
+    "W3:mcp__ccd_turn__update_plan",
+    "W3:Bash",
+    "W3:Edit",
+    "W3:Bash",
+    "W3:Bash",
+    "W3:Bash",
+    "W3:mcp__ccd_turn__wrap_up"
+  ]
+}

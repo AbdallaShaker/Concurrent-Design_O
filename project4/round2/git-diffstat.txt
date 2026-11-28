@@ -1,0 +1,4 @@
+ scripts/check-templates.mjs                             |  8 ++++----
+ .../oml/cdf.example/system-analysis/components.oml      |  7 +++++++
+ .../oml/cdf.example/system-analysis/connections.oml     | 17 +++++++++++++++--
+ 3 files changed, 26 insertions(+), 6 deletions(-)
