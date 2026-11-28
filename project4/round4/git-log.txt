@@ -1,0 +1,2 @@
+16c7d06 Add StarTracker_to_OBC attitude connection
+bdc9881 Round 4 baseline: patched oml-mcp skill

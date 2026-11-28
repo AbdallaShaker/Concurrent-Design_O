@@ -1,0 +1,3 @@
+ .claude/skills/oml-mcp/SKILL.md                    | 14 +++-
+ .../cdf.example/system-analysis/connections.oml    | 80 ++++++++++++++++------
+ 2 files changed, 71 insertions(+), 23 deletions(-)

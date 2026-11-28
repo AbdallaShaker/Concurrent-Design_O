@@ -1,0 +1,178 @@
+diff --git a/.claude/skills/oml-mcp/SKILL.md b/.claude/skills/oml-mcp/SKILL.md
+index e35b0cc..41d0f06 100644
+--- a/.claude/skills/oml-mcp/SKILL.md
++++ b/.claude/skills/oml-mcp/SKILL.md
+@@ -11,6 +11,16 @@ If OML MCP tool schemas are not yet loaded, batch-load "all" of them in a single
+ ToolSearch("select:oml_workspace,oml_ontologies,oml_search,oml_about,oml_members,oml_paths,oml_sparql,oml_shapes,oml_update,oml_validate,oml_reason")
+ ```
+ 
++## Make sure the OML server is running
++
++The OML MCP tools talk to an OML server for the workspace. If a tool fails with a message such as "No OML server lock file found" or "Ensure OML server is running":
++
++1. Do not call the same tool again, and do not switch to text search or text edits as a substitute.
++2. Start the server once from the workspace root with `oml start`, run in the background, and wait until `oml status` reports it is running. If startup times out, retry `oml start` once.
++3. Repeat the call that failed, then continue with the workflow below.
++
++If the server still cannot be started, stop and tell the user. For a read question you may answer from the source files, but say that the OML tools were unavailable. Never make a write without `oml_update`.
++
+ ## Planning discipline
+ 
+ Determine if the user question is about retrieving information from ontologies, updating ontologies, or verifying ontologies. Follow the corresponding workflow below.
+@@ -61,7 +71,7 @@ Hint: Only if a query you *expected* to return data comes back empty, run one di
+ 3. Build **all** `oml_update` operations in a single call using the predicate IRIs from step 2:
+    - `oml_update` is atomic: all operations succeed or all fail — plan the full set before calling.
+    - Order: `createInstance` → `addAssertion`/`addAnnotation` for required facts → cross-links to other instances.
+-   - Whenever you add a `create*` operation, also add `addAssertion` to asser the instance's type.
++   - Whenever you add a `create*` operation, also add `addAssertion` to assert the instance's type.
+    - Apply directly for routine changes built from a shape (single-instance creates, simple assertions) — `oml_update` is atomic and reports lint problems on apply, so a mistake is caught and fixable without a separate preview. Reserve `preview: true` (then a second call to apply) for removals, bulk edits, or unfamiliar patterns where seeing the generated text first is worth the extra round-trip.
+    - When removing data, remove dependent links before deleting members.
+    - When using `createOntology`, specify the `targetFolder` as the relative workspace path to an `oml` folder that should nest the new ontology.
+@@ -69,7 +79,7 @@ Hint: Only if a query you *expected* to return data comes back empty, run one di
+ 4. Avoid these pitfalls:
+    - Do not issue multiple sequential `oml_update` calls to fix up a previous one — plan from the shape and do it in one call.
+    - Do not create instances without asserting their type and all required (`sh:minCount >= 1`) facts in the same call.
+-   - Do not edit ontology files directly. Always use `oml_update`.
++   - Do not edit ontology files directly. Always use `oml_update`. This also applies to deliberate negative tests: apply the invalid change with `oml_update`, verify it, then remove it with a second `oml_update` (use `preview: true` for the removal).
+    - Never call `addImport` on a description ontology; only on a description bundle.
+ 
+ 5. If `oml_update` reports lint problems, call a new `oml_update` to address the reported problems.
+diff --git a/src/model/oml/cdf.example/system-analysis/connections.oml b/src/model/oml/cdf.example/system-analysis/connections.oml
+index 968e251..f098dba 100644
+--- a/src/model/oml/cdf.example/system-analysis/connections.oml
++++ b/src/model/oml/cdf.example/system-analysis/connections.oml
+@@ -1,6 +1,5 @@
+ @dc:title "CDF Satellite Connections"
+ @dc:description "Ports of the physical parts and the connections between them. The reference study starts with the payload data chain and the camera power feed; add the rest of the interfaces as the design matures."
+-
+ description <https://cdf.example/system-analysis/connections#> as connections {
+     uses <http://purl.org/dc/elements/1.1/> as dc
+     uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+@@ -8,54 +7,80 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+     uses <https://www.modelware.io/sierra/component#> as component
+     extends <https://cdf.example/system-analysis/components#> as components
+ 
+-    // ---------------- Ports ----------------
+-
+     ref instance components:MultispectralCamera [
+         component:hasPort Camera.Data_Out
+         component:hasPort Camera.Power_In
+     ]
+-    instance Camera.Data_Out : component:Port [ component:direction "Out" ]
+-    instance Camera.Power_In : component:Port [ component:direction "In" ]
++
++    instance Camera.Data_Out : component:Port [
++        component:direction "Out"
++    ]
++
++    instance Camera.Power_In : component:Port [
++        component:direction "In"
++    ]
+ 
+     ref instance components:PayloadDataProcessor [
+         component:hasPort Processor.Data_In
+         component:hasPort Processor.Data_Out
+     ]
+-    instance Processor.Data_In : component:Port [ component:direction "In" ]
+-    instance Processor.Data_Out : component:Port [ component:direction "Out" ]
++
++    instance Processor.Data_In : component:Port [
++        component:direction "In"
++    ]
++
++    instance Processor.Data_Out : component:Port [
++        component:direction "Out"
++    ]
+ 
+     ref instance components:OnBoardComputer [
+-        component:hasPort OBC.Data_In
+-        component:hasPort OBC.Data_Out
++        component:hasPort OBC.Data_In, OBC.Data_Out, OBC.Attitude_In
++    ]
++
++    instance OBC.Data_In : component:Port [
++        component:direction "In"
++    ]
++
++    instance OBC.Data_Out : component:Port [
++        component:direction "Out"
+     ]
+-    instance OBC.Data_In : component:Port [ component:direction "In" ]
+-    instance OBC.Data_Out : component:Port [ component:direction "Out" ]
+ 
+     ref instance components:Transceiver [
+         component:hasPort Transceiver.Data_In
+         component:hasPort Transceiver.RF_Out
+     ]
+-    instance Transceiver.Data_In : component:Port [ component:direction "In" ]
+-    instance Transceiver.RF_Out : component:Port [ component:direction "Out" ]
++
++    instance Transceiver.Data_In : component:Port [
++        component:direction "In"
++    ]
++
++    instance Transceiver.RF_Out : component:Port [
++        component:direction "Out"
++    ]
+ 
+     ref instance components:CommunicationAntenna [
+         component:hasPort Antenna.RF_In
+     ]
+-    instance Antenna.RF_In : component:Port [ component:direction "In" ]
++
++    instance Antenna.RF_In : component:Port [
++        component:direction "In"
++    ]
+ 
+     ref instance components:BatteryUnit [
+         component:hasPort Battery.Power_Out
+     ]
+-    instance Battery.Power_Out : component:Port [ component:direction "Out" ]
+ 
+-    // Star tracker output exists but no consumer is modeled yet (AOCS has no
+-    // responsible discipline). The dashboard reports it as an unconnected port.
++    instance Battery.Power_Out : component:Port [
++        component:direction "Out"
++    ]
++
+     ref instance components:StarTracker [
+         component:hasPort StarTracker.Attitude_Out
+     ]
+-    instance StarTracker.Attitude_Out : component:Port [ component:direction "Out" ]
+ 
+-    // ---------------- Transferred items ----------------
++    instance StarTracker.Attitude_Out : component:Port [
++        component:direction "Out"
++    ]
+ 
+     @rdfs:label "Raw image data"
+     instance RawImageData : component:Signal [
+@@ -82,8 +107,6 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+         base:description "Regulated bus power."
+     ]
+ 
+-    // ---------------- Connections ----------------
+-
+     relation instance Camera_to_Processor : component:Connection [
+         from Camera.Data_Out
+         to Processor.Data_In
+@@ -113,4 +136,19 @@ description <https://cdf.example/system-analysis/connections#> as connections {
+         to Camera.Power_In
+         component:transfers RegulatedPower
+     ]
++
++    instance OBC.Attitude_In : component:Port [
++        component:direction "In"
++    ]
++
++    @rdfs:label "Attitude data"
++    instance AttitudeData : component:Signal [
++        base:description "Estimated spacecraft attitude"
++    ]
++
++    relation instance StarTracker_to_OBC : component:Connection [
++        from StarTracker.Attitude_Out
++        to OBC.Attitude_In
++        component:transfers AttitudeData
++    ]
+ }
