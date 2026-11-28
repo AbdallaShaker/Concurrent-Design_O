@@ -12,3 +12,5 @@ DELIVERABLE_CHECKLIST.md
 CDF_PROJECT_MEMORY.json
 # Superseded satellite model (replaced by src/model/oml/cdf.example/system-analysis)
 src/model/oml/context-analysis/
+# Fire Force Project 4 archive, kept locally only
+Project4_Week6_Archive/

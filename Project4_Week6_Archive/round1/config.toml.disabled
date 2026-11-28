@@ -1,3 +1,0 @@
-[mcp_servers.oml]
-command = "npx"
-args = ["-y", "@oml/mcp"]

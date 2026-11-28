@@ -1,5 +1,0 @@
-## project4-week6
- M .claude/skills/oml-mcp/SKILL.md
- M .codex/config.toml
- M src/model/oml/fireforce6.github.io/mission-control/system-analysis/connections.oml
-

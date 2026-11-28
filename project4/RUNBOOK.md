@@ -28,16 +28,9 @@ Run in VS Code's integrated terminal inside your fork clone of this repository.
   update (context -> `oml_shapes` -> one atomic `oml_update`), verify
   (`oml_validate` and `oml_reason` with `only: true` in one message), no repeated calls.
 - Cite the log lines where the agent drifted, change the skill minimally, rerun the drifting prompt in a fresh chat, and save `project4/round4/CHAT_LOG.md` and `REPORT.md`.
-- Candidate change already proven on Fire Force (see `Project4_Week6_Archive/round4/skill.diff`):
-  classify annotation vs. assertion predicates before `oml_update`. Apply it only if your round 3 log shows the same drift.
 
 ## Commit
 - Only the round 4 skill change (plus the round 4 report) is committed:
   `git add .claude/skills/oml-mcp/SKILL.md project4/round4 && git commit -m "Adjust oml-mcp skill from Project 4 round analysis"`.
 - Push and submit: repository URL + commit hash, round 1-3 logs and screenshots, round 4 report and log.
 
-## Note on the existing archive
-`Project4_Week6_Archive/` was produced on the Fire Force model in the
-sierra-method-Assignments fork, not on this CDF method. Keep it as reference
-(it shows the procedure and a validated skill patch), but the Project 4
-submission must use this repository and `project4/PROMPT_SET.md`.

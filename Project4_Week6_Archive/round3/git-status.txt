@@ -1,4 +1,0 @@
-## project4-week6
- M .codex/config.toml
- M src/model/oml/fireforce6.github.io/mission-control/system-analysis/connections.oml
-
