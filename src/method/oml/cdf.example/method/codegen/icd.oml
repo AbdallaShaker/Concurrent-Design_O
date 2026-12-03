@@ -1,0 +1,247 @@
+@dc:title "Interface Control Document generator"
+@dc:description "Generates an Interface Control Document (ICD) in Markdown for every top-level system: product breakdown by subsystem, part ownership and mass, ports, the interface table with discipline coordination status, and open interface points."
+description <https://cdf.example/method/codegen/icd#> as icd {
+
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <http://opencaesar.io/codegen#> as codegen
+
+    instance IcdSpec : codegen:Spec [
+        codegen:construct """
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+            PREFIX oml: <http://opencaesar.io/oml#>
+            PREFIX codegen: <http://opencaesar.io/codegen#>
+            PREFIX base: <https://www.modelware.io/sierra/base#>
+            PREFIX component: <https://www.modelware.io/sierra/component#>
+            PREFIX cdf: <https://www.modelware.io/sierra/cdf#>
+            PREFIX icd: <https://cdf.example/method/codegen/icd#>
+
+            CONSTRUCT {
+                ?file a codegen:File ;
+                    codegen:path ?filePath ;
+                    codegen:template icd:IcdTemplate ;
+                    codegen:root ?system .
+
+                ?system icd:name ?systemName ;
+                    icd:description ?systemDesc ;
+                    icd:discipline ?systemDiscipline ;
+                    icd:subsystem ?sub ;
+                    icd:connection ?conn ;
+                    icd:openPort ?openPort ;
+                    icd:unowned ?unowned ;
+                    icd:anyPart ?part ;
+                    icd:totalMass ?sysTotal ;
+                    icd:weighedParts ?sysWeighed .
+
+                ?sub icd:totalMass ?subTotal ;
+                    icd:weighedParts ?subWeighed .
+
+                ?sub icd:name ?subName ;
+                    icd:description ?subDesc ;
+                    icd:discipline ?subDiscipline ;
+                    icd:part ?part .
+
+                ?part icd:name ?partName ;
+                    icd:description ?partDesc ;
+                    icd:discipline ?partDiscipline ;
+                    icd:mass ?partMass ;
+                    icd:port ?port .
+
+                ?port icd:name ?portName ;
+                    icd:direction ?portDir .
+
+                ?conn icd:name ?connName ;
+                    icd:fromPort ?srcName ;
+                    icd:toPort ?tgtName ;
+                    icd:fromPart ?srcPartName ;
+                    icd:toPart ?tgtPartName ;
+                    icd:fromDiscipline ?srcDiscName ;
+                    icd:toDiscipline ?tgtDiscName ;
+                    icd:item ?itemName ;
+                    icd:status ?status .
+
+                ?openPort icd:name ?openPortName ;
+                    icd:owner ?openOwnerName ;
+                    icd:direction ?openDir .
+
+                ?unowned icd:name ?unownedName .
+            }
+            WHERE {
+                # One document per top-level system (a component with no container)
+                ?system a component:Component .
+                FILTER NOT EXISTS { ?anyParent base:contains ?system }
+                FILTER EXISTS { ?system base:contains ?anyChild }
+                BIND(REPLACE(STR(?system), "^.*[#/]", "") AS ?systemId)
+                BIND(IRI(CONCAT("urn:icd:", ?systemId)) AS ?file)
+                BIND(CONCAT("${path}/", ?systemId, "-ICD.md") AS ?filePath)
+                OPTIONAL { ?system rdfs:label ?systemLabel }
+                BIND(COALESCE(?systemLabel, ?systemId) AS ?systemName)
+                OPTIONAL { ?system base:description ?systemDesc }
+                OPTIONAL { ?system cdf:responsibleDiscipline/rdfs:label ?systemDiscipline }
+
+                {
+                    # Breakdown: subsystems, parts and their ports
+                    ?system base:contains ?sub .
+                    OPTIONAL { ?sub rdfs:label ?subLabel }
+                    BIND(COALESCE(?subLabel, REPLACE(STR(?sub), "^.*[#/]", "")) AS ?subName)
+                    OPTIONAL { ?sub base:description ?subDesc }
+                    OPTIONAL { ?sub cdf:responsibleDiscipline/rdfs:label ?subDiscipline }
+                    OPTIONAL {
+                        ?sub base:contains ?part .
+                        OPTIONAL { ?part rdfs:label ?partLabel }
+                        BIND(COALESCE(?partLabel, REPLACE(STR(?part), "^.*[#/]", "")) AS ?partName)
+                        OPTIONAL { ?part base:description ?partDesc }
+                        OPTIONAL { ?part cdf:responsibleDiscipline/rdfs:label ?partDiscipline }
+                        OPTIONAL {
+                            ?part component:mass ?q . ?q oml:value ?v .
+                            OPTIONAL { ?q oml:unit/oml:multiplier ?k }
+                            BIND(CONCAT(STR(xsd:decimal(?v) * COALESCE(xsd:decimal(?k), 1)), " kg") AS ?partMass)
+                        }
+                        OPTIONAL {
+                            ?part component:hasPort ?port .
+                            BIND(REPLACE(STR(?port), "^.*[#/]", "") AS ?portName)
+                            OPTIONAL { ?port component:direction ?portDir }
+                        }
+                    }
+                } UNION {
+                    # Interfaces: every connection between parts of this system
+                    ?conn a component:Connection ; oml:hasSource ?src ; oml:hasTarget ?tgt .
+                    ?srcPart component:hasPort ?src . ?tgtPart component:hasPort ?tgt .
+                    ?system base:contains+ ?srcPart .
+                    BIND(REPLACE(STR(?conn), "^.*[#/]", "") AS ?connName)
+                    BIND(REPLACE(STR(?src), "^.*[#/]", "") AS ?srcName)
+                    BIND(REPLACE(STR(?tgt), "^.*[#/]", "") AS ?tgtName)
+                    OPTIONAL { ?srcPart rdfs:label ?srcPartLabel }
+                    OPTIONAL { ?tgtPart rdfs:label ?tgtPartLabel }
+                    BIND(COALESCE(?srcPartLabel, REPLACE(STR(?srcPart), "^.*[#/]", "")) AS ?srcPartName)
+                    BIND(COALESCE(?tgtPartLabel, REPLACE(STR(?tgtPart), "^.*[#/]", "")) AS ?tgtPartName)
+                    OPTIONAL { ?conn component:transfers ?item . OPTIONAL { ?item rdfs:label ?itemLabel } }
+                    BIND(COALESCE(?itemLabel, REPLACE(STR(?item), "^.*[#/]", ""), "(unspecified)") AS ?itemName)
+                    OPTIONAL { ?srcPart cdf:responsibleDiscipline ?sd . OPTIONAL { ?sd rdfs:label ?sdl } }
+                    OPTIONAL { ?tgtPart cdf:responsibleDiscipline ?td . OPTIONAL { ?td rdfs:label ?tdl } }
+                    BIND(COALESCE(?sdl, "unassigned") AS ?srcDiscName)
+                    BIND(COALESCE(?tdl, "unassigned") AS ?tgtDiscName)
+                    BIND(
+                        IF(!BOUND(?sd) || !BOUND(?td), "Owner missing",
+                        IF(?sd = ?td, "Same discipline",
+                        IF(EXISTS {
+                            ?e a cdf:Exchange ; cdf:sourceActivity ?fa ; cdf:targetActivity ?ta .
+                            ?fa cdf:inDiscipline ?fd . ?ta cdf:inDiscipline ?td2 .
+                            FILTER((?fd = ?sd && ?td2 = ?td) || (?fd = ?td && ?td2 = ?sd))
+                        }, "Coordinated", "No recorded exchange"))) AS ?status)
+                } UNION {
+                    # Open points: ports without a connection
+                    ?system base:contains+ ?openOwner .
+                    ?openOwner component:hasPort ?openPort .
+                    FILTER NOT EXISTS { ?c a component:Connection . { ?c oml:hasSource ?openPort } UNION { ?c oml:hasTarget ?openPort } }
+                    BIND(REPLACE(STR(?openPort), "^.*[#/]", "") AS ?openPortName)
+                    OPTIONAL { ?openOwner rdfs:label ?openOwnerLabel }
+                    BIND(COALESCE(?openOwnerLabel, REPLACE(STR(?openOwner), "^.*[#/]", "")) AS ?openOwnerName)
+                    OPTIONAL { ?openPort component:direction ?openDir }
+                } UNION {
+                    # Mass totals per subsystem (only parts with an entered mass count)
+                    {
+                        SELECT ?system ?sub (SUM(?kg) AS ?subKg) (COUNT(DISTINCT ?wp) AS ?subWeighed)
+                        WHERE {
+                            ?system base:contains ?sub .
+                            ?sub base:contains ?wp .
+                            ?wp component:mass ?q . ?q oml:value ?v .
+                            OPTIONAL { ?q oml:unit/oml:multiplier ?k }
+                            BIND(xsd:decimal(?v) * COALESCE(xsd:decimal(?k), 1) AS ?kg)
+                        }
+                        GROUP BY ?system ?sub
+                    }
+                    BIND(CONCAT(STR(?subKg), " kg") AS ?subTotal)
+                } UNION {
+                    # Mass total of the whole system
+                    {
+                        SELECT ?system (SUM(?kg) AS ?sysKg) (COUNT(DISTINCT ?wp) AS ?sysWeighed)
+                        WHERE {
+                            ?system base:contains+ ?wp .
+                            ?wp component:mass ?q . ?q oml:value ?v .
+                            OPTIONAL { ?q oml:unit/oml:multiplier ?k }
+                            BIND(xsd:decimal(?v) * COALESCE(xsd:decimal(?k), 1) AS ?kg)
+                        }
+                        GROUP BY ?system
+                    }
+                    BIND(CONCAT(STR(?sysKg), " kg") AS ?sysTotal)
+                } UNION {
+                    # Open points: elements nobody is responsible for
+                    ?system base:contains+ ?unowned .
+                    FILTER NOT EXISTS { ?unowned cdf:responsibleDiscipline ?any }
+                    OPTIONAL { ?unowned rdfs:label ?unownedLabel }
+                    BIND(COALESCE(?unownedLabel, REPLACE(STR(?unowned), "^.*[#/]", "")) AS ?unownedName)
+                }
+            }
+        """
+        codegen:parameter "path"
+    ]
+
+    instance IcdTemplate : codegen:Template [
+        codegen:body """
+            {%- set sys = object(file, "codegen:root") -%}
+            {%- set subsystems = objects(sys, "icd:subsystem") -%}
+            {%- set connections = objects(sys, "icd:connection") -%}
+            {%- set openPorts = objects(sys, "icd:openPort") -%}
+            {%- set unowned = objects(sys, "icd:unowned") -%}
+            # Interface Control Document: {{ object(sys, "icd:name") }}
+
+            {{ object(sys, "icd:description") or "" }}
+
+            System owner: **{{ object(sys, "icd:discipline") or "unassigned" }}**. This document is generated from the CDF model; edit the model, not this file.
+
+            | Subsystems | Parts | Total mass | Interfaces | Open ports | Elements without an owner |
+            | --- | --- | --- | --- | --- | --- |
+            | {{ subsystems | length }} | {{ objects(sys, "icd:anyPart") | length }} | {{ object(sys, "icd:totalMass") or "not entered" }} ({{ object(sys, "icd:weighedParts") or 0 }} of {{ objects(sys, "icd:anyPart") | length }} parts weighed) | {{ connections | length }} | {{ openPorts | length }} | {{ unowned | length }} |
+
+            ## 1. Product breakdown
+
+            {%- for sub in subsystems %}
+
+            ### {{ object(sub, "icd:name") }}
+
+            {%- if object(sub, "icd:description") %}
+
+            {{ object(sub, "icd:description") }}
+            {%- endif %}
+
+            Responsible discipline: **{{ object(sub, "icd:discipline") or "unassigned" }}**. Subsystem mass: **{{ object(sub, "icd:totalMass") or "not entered" }}** ({{ object(sub, "icd:weighedParts") or 0 }} of {{ objects(sub, "icd:part") | length }} parts weighed).
+
+            | Part | Responsible discipline | Mass | Ports |
+            | --- | --- | --- | --- |
+            {%- for part in objects(sub, "icd:part") %}
+            | {{ object(part, "icd:name") }} | {{ object(part, "icd:discipline") or "unassigned" }} | {{ object(part, "icd:mass") or "not entered" }} | {% for port in objects(part, "icd:port") %}{{ object(port, "icd:name") }} ({{ object(port, "icd:direction") or "?" }}){% if not loop.last %}, {% endif %}{% else %}none{% endfor %} |
+            {%- else %}
+            | (no parts yet) | | | |
+            {%- endfor %}
+            {%- endfor %}
+
+            ## 2. Interfaces
+
+            | Interface | From (port, part, discipline) | To (port, part, discipline) | Carries | Coordination |
+            | --- | --- | --- | --- | --- |
+            {%- for c in connections %}
+            | {{ object(c, "icd:name") }} | {{ object(c, "icd:fromPort") }}, {{ object(c, "icd:fromPart") }}, {{ object(c, "icd:fromDiscipline") }} | {{ object(c, "icd:toPort") }}, {{ object(c, "icd:toPart") }}, {{ object(c, "icd:toDiscipline") }} | {{ object(c, "icd:item") }} | {{ object(c, "icd:status") }} |
+            {%- else %}
+            | (no interfaces yet) | | | | |
+            {%- endfor %}
+
+            "No recorded exchange" means the two disciplines are connected in hardware but no data exchange between their activities is on record yet.
+
+            ## 3. Open points
+
+            {%- for p in openPorts %}
+            - Port **{{ object(p, "icd:name") }}** ({{ object(p, "icd:direction") or "?" }}) on {{ object(p, "icd:owner") }} is not connected.
+            {%- endfor %}
+            {%- for u in unowned %}
+            - **{{ object(u, "icd:name") }}** has no responsible discipline.
+            {%- endfor %}
+            {%- for c in connections %}{% if object(c, "icd:status") == "No recorded exchange" or object(c, "icd:status") == "Owner missing" %}
+            - Interface **{{ object(c, "icd:name") }}**: {{ object(c, "icd:status") | lower }}.
+            {%- endif %}{% endfor %}
+            {%- if not (openPorts | length) and not (unowned | length) %}
+            - No open ports and no unowned elements.
+            {%- endif %}
+        """
+    ]
+}

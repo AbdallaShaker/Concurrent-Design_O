@@ -68,3 +68,10 @@ Open `src/model/md/cdf/system.md`. The same view is also added at the end of `cd
 - **Mass budget.** Disciplines enter part masses on `cdf/masses.md`. Subsystem and system totals and a completeness percentage update automatically. No masses are entered in the reference study, so `oml lint` shows three "prefix declared but not used" warnings for `masses.oml` until the first value is saved.
 - **Colours.** Red means something needs attention, green means it is in place, and amber is worth a look. In the Q4 graph each activity has its own colour, and the dashed red arrows mark an iteration loop.
 - `scripts/check-templates.mjs` runs every query and script on these pages against a running server; the latest output is in `evidence/system-template-checks.txt`.
+
+## Generator and package (Project 4, Week 7)
+
+- **Generator.** `src/method/oml/cdf.example/method/codegen/icd.oml` turns the model into an Interface Control Document. `oml codegen -c icdReference` writes `build/docs/AgriculturalSatellite-ICD.md`.
+- **Package.** The method is packaged as `@abdallashaker/cdf-mission-method` (`oml pack`, `oml publish -r http://localhost:4873`).
+- **Consumer.** The separate example project `CDF-Example` installs the package and generates its own ICD.
+- **Details.** See `project4/week7/README.md`.

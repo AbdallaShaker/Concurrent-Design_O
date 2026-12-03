@@ -1,0 +1,15 @@
+@dc:title "CDF Generator Configurations"
+@dc:description "Runs the method's generators on the reference mission-analysis study."
+description <https://cdf.example/codegen/configs#> as configs {
+
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <http://opencaesar.io/codegen#> as codegen
+
+    extends <https://cdf.example/method/codegen/icd#> as icd
+
+    instance icdReference : codegen:Config [
+        codegen:spec icd:IcdSpec
+        codegen:context "https://cdf.example/mission-analysis/bundle"
+        codegen:binding [ codegen:key "path" codegen:value "build/docs" ]
+    ]
+}

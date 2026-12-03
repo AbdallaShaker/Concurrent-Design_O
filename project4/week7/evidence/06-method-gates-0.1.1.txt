@@ -1,0 +1,10 @@
+$ oml validate
+src\model\oml\cdf.example\system-analysis\masses.oml:5:5 warning Prefix 'component' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:7:5 warning Prefix 'components' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:6:5 warning Prefix 'si' is declared but not used
+validate: 6 SHACL target(s) scanned [569ms]
+$ oml reason
+src\model\oml\cdf.example\system-analysis\masses.oml:5:5 warning Prefix 'component' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:7:5 warning Prefix 'components' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:6:5 warning Prefix 'si' is declared but not used
+reason: 31 ontology file(s) reasoned in build\owl (31 entailment artifact file(s) written) [2.6s]

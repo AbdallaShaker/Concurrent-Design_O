@@ -1,0 +1,45 @@
+$ oml publish -r http://localhost:4873
+npm notice
+npm notice package: @abdallashaker/cdf-mission-method@0.1.0
+npm notice Tarball Contents
+npm notice 5.2kB README.md
+npm notice 2.5kB md/cdf/activities.md
+npm notice 18.4kB md/cdf/analysis.md
+npm notice 2.5kB md/cdf/decisions.md
+npm notice 2.1kB md/cdf/exchanges.md
+npm notice 2.3kB md/cdf/requirements.md
+npm notice 9.2kB md/cdf/system-analysis/component-pair.md
+npm notice 3.8kB md/cdf/system-analysis/component.md
+npm notice 2.9kB md/cdf/system-analysis/components.md
+npm notice 13.5kB md/cdf/system-analysis/dashboard.md
+npm notice 2.8kB md/cdf/system-analysis/discipline.md
+npm notice 3.9kB md/cdf/system-analysis/masses.md
+npm notice 11.7kB oml/cdf.example/method/codegen/icd.oml
+npm notice 1.3kB oml/opencaesar.io/isq.oml
+npm notice 4.1kB oml/opencaesar.io/si.oml
+npm notice 2.2kB oml/www.modelware.io/sierra/base.oml
+npm notice 851B oml/www.modelware.io/sierra/bundle.oml
+npm notice 3.5kB oml/www.modelware.io/sierra/cdf.oml
+npm notice 2.3kB oml/www.modelware.io/sierra/component.oml
+npm notice 1.3kB oml/www.modelware.io/sierra/entity.oml
+npm notice 1.3kB oml/www.modelware.io/sierra/mission.oml
+npm notice 2.0kB oml/www.modelware.io/sierra/process.oml
+npm notice 1.0kB oml/www.modelware.io/sierra/requirements.oml
+npm notice 2.1kB oml/www.modelware.io/sierra/session.oml
+npm notice 1.5kB oml/www.modelware.io/sierra/stakeholder.oml
+npm notice 2.2kB oml/www.modelware.io/sierra/state.oml
+npm notice 169B package.json
+npm notice Tarball Details
+npm notice name: @abdallashaker/cdf-mission-method
+npm notice version: 0.1.0
+npm notice filename: abdallashaker-cdf-mission-method-0.1.0.tgz
+npm notice package size: 22.9 kB
+npm notice unpacked size: 106.6 kB
+npm notice shasum: a13c2ca940e76d5ed3b801e8b32e3c584beb40dd
+npm notice integrity: sha512-0V6Ah993dvpnF[...]owBcj29f3P/Gg==
+npm notice total files: 27
+npm notice
+npm notice Publishing to http://localhost:4873 with tag latest and public access
++ @abdallashaker/cdf-mission-method@0.1.0
+
+✓ Published @abdallashaker/cdf-mission-method@0.1.0 to http://localhost:4873

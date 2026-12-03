@@ -1,0 +1,4 @@
+$ oml pack -o build/dist
+
+✓ Packed @abdallashaker/cdf-mission-method@0.1.1 → build\dist\abdallashaker-cdf-mission-method-0.1.1.tgz
+  contents: src/method (hoisted to the package root)

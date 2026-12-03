@@ -4,8 +4,8 @@ oml-code:
 
 # project npm settings
 project:
-  name: "cdf-mission-method"
-  version: 0.1.0
+  name: "@abdallashaker/cdf-mission-method"
+  version: 0.1.1
   title: Space Concurrent Design Method
   description: Mission analysis and multidisciplinary coordination
 
