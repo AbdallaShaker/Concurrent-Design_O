@@ -1,0 +1,6 @@
+$ oml publish -r http://localhost:4873
++ @abdallashaker/cdf-mission-method@0.2.1
+
+✓ Published @abdallashaker/cdf-mission-method@0.2.1 to http://localhost:4873
+$ npm view @abdallashaker/cdf-mission-method versions --registry http://localhost:4873
+[ '0.1.0', '0.1.1', '0.2.0', '0.2.1' ]

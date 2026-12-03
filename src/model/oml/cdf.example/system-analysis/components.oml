@@ -1,5 +1,5 @@
 @dc:title "CDF Satellite Components"
-@dc:description "Product breakdown of the agricultural Earth observation satellite: system, subsystems and physical parts, each with the discipline that designs it."
+@dc:description "Product breakdown of the Egyptian agricultural Earth observation satellite (PILOT1) and its ground segment: systems, subsystems and physical parts, each with the discipline that designs it. The subsystem list follows the PILOT1 requirements document."
 
 description <https://cdf.example/system-analysis/components#> as components {
     uses <http://purl.org/dc/elements/1.1/> as dc
@@ -9,85 +9,153 @@ description <https://cdf.example/system-analysis/components#> as components {
     uses <https://www.modelware.io/sierra/cdf#> as cdf
     extends <https://cdf.example/mission-analysis/context#> as context
 
-    // ---------------- System ----------------
+    // ---------------- Systems ----------------
 
     @rdfs:label "Egypt Agricultural Earth Observation Satellite"
     instance AgriculturalSatellite : component:Component [
-        base:description "Complete satellite system studied in the CDF mission-analysis session."
+        base:description "Images any location in Egypt within 5 days of request, under suitable illumination, and delivers RGB imagery at 2.5 m resolution for agriculture. Five-year lifetime with end-of-life disposal."
         base:contains PayloadSubsystem
         base:contains OBDHSubsystem
         base:contains PowerSubsystem
         base:contains CommunicationSubsystem
+        base:contains DTSSubsystem
+        base:contains GNSSSubsystem
         base:contains AOCSSubsystem
+        base:contains PropulsionSubsystem
+        base:contains ThermalSubsystem
+        base:contains StructureSubsystem
+        base:contains MechanismsSubsystem
+        base:contains HarnessSubsystem
         cdf:responsibleDiscipline context:Systems
-        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:provenance "Mission statement of the PILOT1 requirements document"
     ]
 
-    // ---------------- Subsystems ----------------
+    @rdfs:label "Ground Segment"
+    instance GroundSegment : component:Component [
+        base:description "Ground stations that command the satellite and receive its telemetry and payload data."
+        base:contains GroundControlStation
+        cdf:responsibleDiscipline context:GroundStation
+    ]
+
+    @rdfs:label "Ground Control and Data Reception Station"
+    instance GroundControlStation : component:Subsystem [
+        base:description "S-band control channel and X-band data reception channel (PILOT1-SYSREQ-63 to 66)."
+        base:contains SBandGroundTerminal
+        base:contains XBandGroundTerminal
+        cdf:responsibleDiscipline context:GroundStation
+    ]
+
+    // ---------------- Satellite subsystems ----------------
 
     @rdfs:label "Payload Subsystem"
     instance PayloadSubsystem : component:Subsystem [
-        base:description "Acquires and pre-processes multispectral crop imagery."
+        base:description "Acquires RGB imagery of Egyptian farmland at 2.5 m resolution over a 20 km swath."
         base:contains MultispectralCamera
         base:contains PayloadDataProcessor
         cdf:responsibleDiscipline context:Payload
-        cdf:provenance "Reference study value; replace with your mission data"
     ]
 
-    @rdfs:label "On Board Data Handling Subsystem"
+    @rdfs:label "On Board Computer Subsystem"
     instance OBDHSubsystem : component:Subsystem [
-        base:description "Stores mission data and runs on-board command and data handling."
+        base:description "Runs command and data handling: collects telemetry, sets operating modes and controls the satellite bus."
         base:contains OnBoardComputer
-        cdf:responsibleDiscipline context:Systems
-        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:responsibleDiscipline context:DataHandling
     ]
 
     @rdfs:label "Electrical Power Subsystem"
     instance PowerSubsystem : component:Subsystem [
-        base:description "Generates, stores and distributes electrical power."
+        base:description "Generates, stores, conditions and distributes electrical power."
         base:contains BatteryUnit
         base:contains SolarArray
+        base:contains PowerConditioningUnit
         cdf:responsibleDiscipline context:Power
-        cdf:provenance "Reference study value; replace with your mission data"
     ]
 
-    @rdfs:label "Communication Subsystem"
+    @rdfs:label "TT&C Subsystem"
     instance CommunicationSubsystem : component:Subsystem [
-        base:description "Downlinks payload data and telemetry to the ground station."
-        base:contains CommunicationAntenna
+        base:description "S-band telemetry, tracking and command link with the ground control station."
         base:contains Transceiver
+        base:contains CommunicationAntenna
         cdf:responsibleDiscipline context:Communications
-        cdf:provenance "Reference study value; replace with your mission data"
     ]
 
-    // Deliberately no responsible discipline: the CDF roster has no AOCS discipline.
-    // The system dashboard reports this as an allocation gap to resolve in session.
-    @rdfs:label "Attitude and Orbit Control Subsystem"
+    @rdfs:label "Data Transmission Subsystem (DTS)"
+    instance DTSSubsystem : component:Subsystem [
+        base:description "X-band downlink of payload imagery to the data reception station."
+        base:contains XBandTransmitter
+        base:contains XBandAntenna
+        cdf:responsibleDiscipline context:Communications
+    ]
+
+    @rdfs:label "GNSS Receiver Subsystem"
+    instance GNSSSubsystem : component:Subsystem [
+        base:description "Determines position, velocity and time from GNSS constellations."
+        base:contains GNSSReceiver
+        base:contains GNSSAntenna
+        cdf:responsibleDiscipline context:Communications
+    ]
+
+    @rdfs:label "Attitude Determination and Control Subsystem (ADCS)"
     instance AOCSSubsystem : component:Subsystem [
-        base:description "Determines and controls attitude for nadir-pointing imaging."
+        base:description "Determines and controls attitude for nadir pointing and roll manoeuvres of up to 5 degrees."
         base:contains StarTracker
         base:contains ReactionWheel
-        cdf:provenance "Reference study value; replace with your mission data"
+        cdf:responsibleDiscipline context:AttitudeControl
+    ]
+
+    @rdfs:label "Propulsion Subsystem"
+    instance PropulsionSubsystem : component:Subsystem [
+        base:description "Holds the orbit altitude for five years and performs end-of-life disposal."
+        base:contains PropulsionModule
+        cdf:responsibleDiscipline context:Propulsion
+    ]
+
+    @rdfs:label "Thermal Control Subsystem"
+    instance ThermalSubsystem : component:Subsystem [
+        base:description "Keeps every subsystem within its operating temperature range."
+        base:contains Heaters
+        cdf:responsibleDiscipline context:Thermal
+    ]
+
+    @rdfs:label "Structure Subsystem"
+    instance StructureSubsystem : component:Subsystem [
+        base:description "Carries the launch loads and provides the mounting for all equipment."
+        base:contains PrimaryStructure
+        cdf:responsibleDiscipline context:Structures
+    ]
+
+    @rdfs:label "Mechanisms"
+    instance MechanismsSubsystem : component:Subsystem [
+        base:description "Deployment mechanisms of the satellite."
+        base:contains DeploymentMechanism
+        cdf:responsibleDiscipline context:Structures
+    ]
+
+    @rdfs:label "Harness"
+    instance HarnessSubsystem : component:Subsystem [
+        base:description "Cabling that connects the satellite's equipment."
+        base:contains CableHarness
+        cdf:responsibleDiscipline context:Power
     ]
 
     // ---------------- Physical parts ----------------
 
-    @rdfs:label "Multispectral Camera"
+    @rdfs:label "RGB Camera"
     instance MultispectralCamera : component:PhysicalPart [
-        base:description "Multispectral imager for crop and vegetation monitoring."
+        base:description "Red, green and blue imager with 10-bit radiometric resolution."
         cdf:responsibleDiscipline context:Payload
     ]
 
     @rdfs:label "Payload Data Processor"
     instance PayloadDataProcessor : component:PhysicalPart [
-        base:description "Compresses and formats raw image lines."
+        base:description "Formats image lines and sends them to the DTS over LVDS."
         cdf:responsibleDiscipline context:Payload
     ]
 
     @rdfs:label "On Board Computer"
     instance OnBoardComputer : component:PhysicalPart [
-        base:description "Mass memory and command/data handling computer."
-        cdf:responsibleDiscipline context:Systems
+        base:description "Command and data handling computer with telemetry storage."
+        cdf:responsibleDiscipline context:DataHandling
     ]
 
     @rdfs:label "Battery Unit"
@@ -98,29 +166,103 @@ description <https://cdf.example/system-analysis/components#> as components {
 
     @rdfs:label "Solar Array"
     instance SolarArray : component:PhysicalPart [
-        base:description "Body-mounted and deployable solar panels."
+        base:description "Solar panels sized for 350 W average generation at end of life."
         cdf:responsibleDiscipline context:Power
     ]
 
-    @rdfs:label "Communication Antenna"
-    instance CommunicationAntenna : component:PhysicalPart [
-        base:description "Downlink antenna."
+    @rdfs:label "Power Conditioning and Distribution Unit"
+    instance PowerConditioningUnit : component:PhysicalPart [
+        base:description "Regulates the bus and switches power to the loads on command from the OBC over CAN."
+        cdf:responsibleDiscipline context:Power
+    ]
+
+    @rdfs:label "S-band Transceiver"
+    instance Transceiver : component:PhysicalPart [
+        base:description "TT&C transceiver: downlink 2200 to 2290 MHz, uplink 2025 to 2110 MHz."
         cdf:responsibleDiscipline context:Communications
     ]
 
-    @rdfs:label "Transceiver"
-    instance Transceiver : component:PhysicalPart [
-        base:description "Modulates payload data for downlink."
+    @rdfs:label "S-band Antenna"
+    instance CommunicationAntenna : component:PhysicalPart [
+        base:description "Near omni-directional TT&C antenna, LHCP."
+        cdf:responsibleDiscipline context:Communications
+    ]
+
+    @rdfs:label "X-band Transmitter"
+    instance XBandTransmitter : component:PhysicalPart [
+        base:description "DTS transmitter, 8025 to 8400 MHz, at least 200 Mbps."
+        cdf:responsibleDiscipline context:Communications
+    ]
+
+    @rdfs:label "X-band Antenna"
+    instance XBandAntenna : component:PhysicalPart [
+        base:description "Directive DTS antenna, at least 10 dB gain, LHCP."
+        cdf:responsibleDiscipline context:Communications
+    ]
+
+    @rdfs:label "GNSS Receiver"
+    instance GNSSReceiver : component:PhysicalPart [
+        base:description "Multi-constellation L1 receiver providing position, velocity and a pulse per second."
+        cdf:responsibleDiscipline context:Communications
+    ]
+
+    @rdfs:label "GNSS Antenna"
+    instance GNSSAntenna : component:PhysicalPart [
+        base:description "L1 antenna, RHCP."
         cdf:responsibleDiscipline context:Communications
     ]
 
     @rdfs:label "Star Tracker"
     instance StarTracker : component:PhysicalPart [
         base:description "Attitude determination sensor."
+        cdf:responsibleDiscipline context:AttitudeControl
     ]
 
     @rdfs:label "Reaction Wheel"
     instance ReactionWheel : component:PhysicalPart [
         base:description "Attitude control actuator."
+        cdf:responsibleDiscipline context:AttitudeControl
+    ]
+
+    @rdfs:label "Propulsion Module"
+    instance PropulsionModule : component:PhysicalPart [
+        base:description "Thrusters, tanks and propellant."
+        cdf:responsibleDiscipline context:Propulsion
+    ]
+
+    @rdfs:label "Heaters"
+    instance Heaters : component:PhysicalPart [
+        base:description "Heaters switched by the power subsystem on command from the OBC."
+        cdf:responsibleDiscipline context:Thermal
+    ]
+
+    @rdfs:label "Primary Structure"
+    instance PrimaryStructure : component:PhysicalPart [
+        base:description "Load-carrying structure, factor of safety 1.25 on launcher loads."
+        cdf:responsibleDiscipline context:Structures
+    ]
+
+    @rdfs:label "Deployment Mechanism"
+    instance DeploymentMechanism : component:PhysicalPart [
+        base:description "Deploys the appendages within 10 seconds (TBR)."
+        cdf:responsibleDiscipline context:Structures
+    ]
+
+    @rdfs:label "Cable Harness"
+    instance CableHarness : component:PhysicalPart [
+        base:description "Power and data cabling."
+        cdf:responsibleDiscipline context:Power
+    ]
+
+    @rdfs:label "S-band Ground Terminal"
+    instance SBandGroundTerminal : component:PhysicalPart [
+        base:description "Ground control channel: sends authenticated, encrypted telecommands and receives telemetry."
+        cdf:responsibleDiscipline context:GroundStation
+    ]
+
+    @rdfs:label "X-band Ground Terminal"
+    instance XBandGroundTerminal : component:PhysicalPart [
+        base:description "Data reception channel for payload imagery."
+        cdf:responsibleDiscipline context:GroundStation
     ]
 }

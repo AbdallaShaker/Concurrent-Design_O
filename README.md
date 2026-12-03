@@ -1,6 +1,8 @@
 # Space Concurrent Design Facility methodology
 
-An OML methodology for coordinating mission analysis across Orbit, Space Environment, Power, Communications, Systems Engineering, Payload, Ground Station, Structures and Thermal.
+An OML methodology for coordinating mission analysis across Orbit, Space Environment, Power, Communications, Systems Engineering, Payload, Ground Station, Structures and Thermal, extended with Attitude Control, Data Handling, Propulsion and Reliability.
+
+The reference study is PILOT1, an Egyptian agricultural Earth observation satellite. Its 13 mission, 70 system and 166 subsystem requirements, its mass, power and reliability allocations and its interfaces come from the PILOT1 requirements workbook (`Requirements_03_08_2026.xlsx`, not included in this repository). The requirements are kept as the workbook writes them. Problems found in them are recorded as review findings instead of being corrected silently.
 
 ## Start here
 
@@ -15,12 +17,15 @@ An OML methodology for coordinating mission analysis across Orbit, Space Environ
 - src/method/md/cdf: four editor templates and reusable analysis template.
 - src/model/oml/cdf.example/mission-analysis: illustrative CDF scenario and description bundle.
 - src/model/oml/cdf.example/system-analysis: satellite product breakdown (subsystems, parts, ports, connections) with responsible disciplines; included in the CDF bundle.
-- src/method/md/cdf/system-analysis: components editor and mass budget editor (compose), system dashboard (compose), component-pair analysis (call, two selected components), component overview and discipline workload (navigation).
+- src/method/md/cdf/system-analysis: components editor and mass budget editor (compose), system dashboard (compose), component-pair analysis (call, two selected components), component overview and discipline workload (navigation). Also the system requirements, subsystem requirements and review findings editors, and the Budgets and Traceability dashboards.
+- src/method/oml/cdf.example/method/codegen: two generators, the Interface Control Document (`icd.oml`) and the per-discipline requirements specification (`reqspec.oml`).
+- src/model/oml/cdf.example/system-analysis: also holds `system-requirements.oml`, `subsystem-requirements.oml` and `review-findings.oml` (RID-01 to RID-13).
 - .mcp.json and .claude/skills: OML MCP server config and the sierra oml-mcp/oml-text skills for Project 4.
 - project4: Project 4 Week 6 prompt set and round runbook for this method.
 - src/model/md: live authoring/analysis notebook pages.
 - analysis/queries: inspectable SPARQL queries.
 - scripts/dependencies.mjs: graph computation; scripts/run-analysis.mjs: query execution and evidence export.
+- scripts/import-pilot1-requirements.cjs: rebuilds the three PILOT1 requirement files from the workbook.
 - tests: computation and notebook checks.
 - evidence: actual test/analysis outputs and honest completion status.
 
@@ -46,7 +51,7 @@ Use the port printed by oml start. The mutation test restores the source in a fi
 
 Starting archive supplied by the user from https://github.com/emanelemam/Concurrent-Design_O. It contains no Git history, so no upstream commit is invented. Existing vocabulary and satellite descriptions were retained. The CDF extension and new study data are illustrative coursework additions. Preserve original authorship when publishing a derivative repository; no source license was supplied in this archive.
 
-This folder is not yet a Git repository, and nothing has been pushed. Module 4 editor-use evidence is pending: source-generated instances do not satisfy it. Query/validation evidence does not establish engineering feasibility. Rendering, skills and the course agent exercise belong to Module 6 and are not submission artifacts here.
+The repository is published at https://github.com/AbdallaShaker/Concurrent-Design_O. The PILOT1 requirement descriptions were imported from the workbook with a script rather than typed in the editors. The editors validate them all the same, but they do not count as editor-use evidence. Query and validation evidence does not establish engineering feasibility. Rendering, skills and the course agent exercise belong to Module 6 and are not submission artifacts here.
 
 ## Additional isolated regression checks
 
@@ -71,7 +76,8 @@ Open `src/model/md/cdf/system.md`. The same view is also added at the end of `cd
 
 ## Generator and package (Project 4, Week 7)
 
-- **Generator.** `src/method/oml/cdf.example/method/codegen/icd.oml` turns the model into an Interface Control Document. `oml codegen -c icdReference` writes `build/docs/AgriculturalSatellite-ICD.md`.
-- **Package.** The method is packaged as `@abdallashaker/cdf-mission-method` (`oml pack`, `oml publish -r http://localhost:4873`).
+- **Interface Control Document.** `src/method/oml/cdf.example/method/codegen/icd.oml` turns the model into one ICD per system. `oml codegen -c icdReference` writes `build/docs/AgriculturalSatellite-ICD.md` and `GroundSegment-ICD.md`, with the mass limit, the allocations per subsystem, and the protocol and governing requirement of each interface.
+- **Requirements specification.** `reqspec.oml` writes one `build/docs/requirements/<Discipline>-Requirements.md` per discipline (`oml codegen -c requirementsReference`). It lists that discipline's mission, system and subsystem requirements with parents and budget limits, then its open points and review findings.
+- **Package.** The method is packaged as `@abdallashaker/cdf-mission-method` (`oml pack`, `oml publish -r http://localhost:4873`). The consumer uses version 0.2.1.
 - **Consumer.** The separate example project `CDF-Example` installs the package and generates its own ICD.
 - **Details.** See `project4/week7/README.md`.

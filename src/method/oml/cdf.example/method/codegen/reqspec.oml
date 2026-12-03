@@ -1,0 +1,171 @@
+@dc:title "Discipline requirements specification generator"
+@dc:description "Generates one requirements specification in Markdown for every discipline that answers for at least one requirement: its mission, system and subsystem requirements in order, with parents, the component each applies to and budget limits, followed by its open points (values still TBD or TBR, broken traces, reused identifiers) and the review findings raised on its requirements or components."
+description <https://cdf.example/method/codegen/reqspec#> as reqspec {
+
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <http://opencaesar.io/codegen#> as codegen
+
+    instance RequirementsSpec : codegen:Spec [
+        codegen:construct """
+            PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+            PREFIX codegen: <http://opencaesar.io/codegen#>
+            PREFIX base: <https://www.modelware.io/sierra/base#>
+            PREFIX entity: <https://www.modelware.io/sierra/entity#>
+            PREFIX req: <https://www.modelware.io/sierra/requirements#>
+            PREFIX cdf: <https://www.modelware.io/sierra/cdf#>
+            PREFIX rs: <https://cdf.example/method/codegen/reqspec#>
+
+            CONSTRUCT {
+                ?file a codegen:File ;
+                    codegen:path ?filePath ;
+                    codegen:template rs:RequirementsTemplate ;
+                    codegen:root ?disc .
+
+                ?disc rs:name ?discName ;
+                    rs:expert ?expertName ;
+                    ?levelPredicate ?node ;
+                    rs:budgetItem ?budgetNode ;
+                    rs:openItem ?openNode ;
+                    rs:problemItem ?problemNode ;
+                    rs:finding ?findingNode .
+
+                ?node rs:id ?rid ;
+                    rs:text ?text ;
+                    rs:parent ?parentId ;
+                    rs:appliesTo ?compName ;
+                    rs:limit ?limitText ;
+                    rs:problem ?problem .
+
+                ?findingNode rs:name ?findingName ;
+                    rs:text ?findingText ;
+                    rs:resolution ?findingResolution ;
+                    rs:status ?findingStatus ;
+                    rs:on ?findingOn .
+            }
+            WHERE {
+                # One document per discipline that answers for at least one requirement
+                ?disc a entity:Discipline .
+                FILTER EXISTS { ?anyRequirement cdf:allocatedTo ?disc }
+                BIND(REPLACE(STR(?disc), "^.*[#/]", "") AS ?discId)
+                BIND(IRI(CONCAT("urn:reqspec:", ?discId)) AS ?file)
+                BIND(CONCAT("${path}/", ?discId, "-Requirements.md") AS ?filePath)
+                OPTIONAL { ?disc rdfs:label ?discLabel }
+                BIND(COALESCE(?discLabel, ?discId) AS ?discName)
+
+                {
+                    ?expert entity:hasExpertiseIn ?disc .
+                    OPTIONAL { ?expert rdfs:label ?expertLabel }
+                    BIND(COALESCE(?expertLabel, REPLACE(STR(?expert), "^.*[#/]", "")) AS ?expertName)
+                } UNION {
+                    # Requirements of this discipline. The node name sorts by level, family and number.
+                    VALUES (?type ?level) {
+                        (cdf:MissionRequirement "1") (cdf:SystemRequirement "2") (cdf:SubsystemRequirement "3")
+                    }
+                    ?r a ?type ; cdf:allocatedTo ?disc ; base:expression ?text .
+                    BIND(IRI(CONCAT("https://cdf.example/method/codegen/reqspec#level", ?level)) AS ?levelPredicate)
+                    OPTIONAL { ?r cdf:sourceId ?sid }
+                    BIND(COALESCE(?sid, REPLACE(STR(?r), "^.*[#/]", "")) AS ?rid)
+                    BIND(REPLACE(?rid, "^.*[^0-9]([0-9]+)$", "$1") AS ?num)
+                    BIND(CONCAT(SUBSTR("00000", 1, 5 - STRLEN(?num)), ?num) AS ?pad)
+                    BIND(REPLACE(?rid, "[0-9]+$", "") AS ?family)
+                    BIND(IRI(CONCAT("urn:reqspec:", REPLACE(STR(?disc), "^.*[#/]", ""), ":", ?level, ":", ?family, ":", ?pad, ":", REPLACE(STR(?r), "^.*[#/]", ""))) AS ?node)
+                    OPTIONAL { ?r req:derivedFrom/cdf:sourceId ?parentId }
+                    OPTIONAL {
+                        ?r cdf:constrains ?c .
+                        OPTIONAL { ?c rdfs:label ?cLabel }
+                        BIND(COALESCE(?cLabel, REPLACE(STR(?c), "^.*[#/]", "")) AS ?compName)
+                    }
+                    OPTIONAL {
+                        ?r cdf:budgetKind ?kind ; cdf:limitValue ?lv ; cdf:limitSense ?sense .
+                        BIND(CONCAT(IF(?sense = "AtMost", "at most ", "at least "), STR(?lv),
+                                    IF(?kind = "Mass", " kg", IF(?kind = "Power", " W", ""))) AS ?limitText)
+                    }
+                    BIND(IF(BOUND(?limitText), ?node, ?unbound) AS ?budgetNode)
+                    BIND(IF(REGEX(?text, "TBD|TBR|TDB"), ?node, ?unbound) AS ?openNode)
+                    BIND(
+                        IF(EXISTS { ?other cdf:sourceId ?sid . FILTER(?other != ?r) }, "identifier also used by another requirement",
+                        IF(?type != cdf:MissionRequirement && NOT EXISTS { ?r req:derivedFrom ?p },
+                           IF(EXISTS { ?r cdf:sourceTrace ?st }, "parent written in the source does not exist", "no parent requirement"),
+                           ?unbound)) AS ?problem)
+                    BIND(IF(BOUND(?problem), ?node, ?unbound) AS ?problemNode)
+                } UNION {
+                    # Review findings on this discipline's requirements or components
+                    ?f a cdf:ReviewFinding ; cdf:findingOn ?x ; base:description ?findingText .
+                    { ?x cdf:allocatedTo ?disc } UNION { ?x cdf:responsibleDiscipline ?disc }
+                    BIND(IRI(CONCAT("urn:reqspec:", REPLACE(STR(?disc), "^.*[#/]", ""), ":finding:", REPLACE(STR(?f), "^.*[#/]", ""))) AS ?findingNode)
+                    OPTIONAL { ?f rdfs:label ?fLabel }
+                    BIND(COALESCE(?fLabel, REPLACE(STR(?f), "^.*[#/]", "")) AS ?findingName)
+                    OPTIONAL { ?f cdf:proposedResolution ?findingResolution }
+                    OPTIONAL { ?f cdf:findingStatus ?fs }
+                    BIND(COALESCE(?fs, "Open") AS ?findingStatus)
+                    OPTIONAL { ?x cdf:sourceId ?xid }
+                    BIND(COALESCE(?xid, REPLACE(STR(?x), "^.*[#/]", "")) AS ?findingOn)
+                }
+            }
+        """
+        codegen:parameter "path"
+    ]
+
+    instance RequirementsTemplate : codegen:Template [
+        codegen:body """
+            {%- set d = object(file, "codegen:root") -%}
+            {%- set mission = objects(d, "rs:level1") | sort -%}
+            {%- set system = objects(d, "rs:level2") | sort -%}
+            {%- set subsystem = objects(d, "rs:level3") | sort -%}
+            {%- set problems = objects(d, "rs:problemItem") | sort -%}
+            {%- set open = objects(d, "rs:openItem") | sort -%}
+            {%- set findings = objects(d, "rs:finding") | sort -%}
+            # Requirements specification: {{ object(d, "rs:name") }}
+
+            Discipline lead: **{{ objects(d, "rs:expert") | sort | join(", ") or "not assigned" }}**. This document is generated from the CDF model; edit the model, not this file.
+
+            | Mission | System | Subsystem | With a budget limit | Values still open | Trace problems | Review findings |
+            | --- | --- | --- | --- | --- | --- | --- |
+            | {{ mission | length }} | {{ system | length }} | {{ subsystem | length }} | {{ objects(d, "rs:budgetItem") | length }} | {{ open | length }} | {{ problems | length }} | {{ findings | length }} |
+
+            ## 1. Mission requirements
+            {% if mission | length %}
+            | ID | Requirement | Applies to |
+            | --- | --- | --- |
+            {%- for n in mission %}
+            | {{ object(n, "rs:id") }} | {{ object(n, "rs:text") | replace("|", "/") }} | {{ objects(n, "rs:appliesTo") | sort | join(", ") or "-" }} |
+            {%- endfor %}
+            {% else %}
+            This discipline answers for no mission requirement.
+            {% endif %}
+            ## 2. System requirements
+            {% if system | length %}
+            | ID | Requirement | Derived from | Applies to | Limit |
+            | --- | --- | --- | --- | --- |
+            {%- for n in system %}
+            | {{ object(n, "rs:id") }} | {{ object(n, "rs:text") | replace("|", "/") }} | {{ objects(n, "rs:parent") | sort | join(", ") or "-" }} | {{ objects(n, "rs:appliesTo") | sort | join(", ") or "-" }} | {{ object(n, "rs:limit") or "-" }} |
+            {%- endfor %}
+            {% else %}
+            This discipline answers for no system requirement.
+            {% endif %}
+            ## 3. Subsystem requirements
+            {% if subsystem | length %}
+            | ID | Requirement | Derived from | Applies to | Limit |
+            | --- | --- | --- | --- | --- |
+            {%- for n in subsystem %}
+            | {{ object(n, "rs:id") }} | {{ object(n, "rs:text") | replace("|", "/") }} | {{ objects(n, "rs:parent") | sort | join(", ") or "-" }} | {{ objects(n, "rs:appliesTo") | sort | join(", ") or "-" }} | {{ object(n, "rs:limit") or "-" }} |
+            {%- endfor %}
+            {% else %}
+            This discipline answers for no subsystem requirement.
+            {% endif %}
+            ## 4. Open points
+            {% for n in problems %}
+            - **{{ object(n, "rs:id") }}**: {{ object(n, "rs:problem") }}.
+            {%- endfor %}
+            {%- for n in open %}
+            - **{{ object(n, "rs:id") }}**: value still open (TBD or TBR).
+            {%- endfor %}
+            {%- for f in findings %}
+            - **{{ object(f, "rs:name") }}** ({{ object(f, "rs:status") }}, on {{ objects(f, "rs:on") | sort | join(", ") }}): {{ object(f, "rs:text") }}{% if object(f, "rs:resolution") %} Proposed correction: {{ object(f, "rs:resolution") }}{% endif %}
+            {%- endfor %}
+            {%- if not (problems | length) and not (open | length) and not (findings | length) %}
+            - No open points.
+            {%- endif %}
+        """
+    ]
+}

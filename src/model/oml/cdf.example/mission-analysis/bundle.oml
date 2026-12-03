@@ -10,5 +10,8 @@ description bundle <https://cdf.example/mission-analysis/bundle#> as cdfbundle {
  includes <https://cdf.example/system-analysis/components#>
  includes <https://cdf.example/system-analysis/connections#>
  includes <https://cdf.example/system-analysis/masses#>
+ includes <https://cdf.example/system-analysis/system-requirements#>
+ includes <https://cdf.example/system-analysis/subsystem-requirements#>
+ includes <https://cdf.example/system-analysis/review-findings#>
 }
 

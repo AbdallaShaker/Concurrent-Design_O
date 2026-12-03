@@ -17,7 +17,7 @@ description <https://cdf.example/mission-analysis/decisions#> as decisions {
   cdf:rationale "Retain this concept for the next study iteration; performance remains unverified."
   cdf:assumptionDisposition "Recorded"
   cdf:basedOn ctx:OrbitAssumption
-  cdf:affects reqs:CoverageRequirement
+  cdf:affects reqs:MREQ_4
  ]
  @rdfs:label "ReviewPayload decision"
  @dc:description "Review payload decision taken during the review session."
@@ -29,7 +29,7 @@ description <https://cdf.example/mission-analysis/decisions#> as decisions {
   cdf:rationale "Retain this concept for the next study iteration; performance remains unverified."
   cdf:assumptionDisposition "Recorded"
   cdf:basedOn ctx:OrbitAssumption
-  cdf:affects reqs:ImagingRequirement
+  cdf:affects reqs:MREQ_8
  ]
  @rdfs:label "ReviewGround decision"
  @dc:description "Review ground decision taken during the review session."
@@ -41,7 +41,7 @@ description <https://cdf.example/mission-analysis/decisions#> as decisions {
   cdf:rationale "Retain this concept for the next study iteration; performance remains unverified."
   cdf:assumptionDisposition "Recorded"
   cdf:basedOn ctx:OrbitAssumption
-  cdf:affects reqs:DeliveryRequirement
+  cdf:affects reqs:MREQ_9
  ]
 }
 

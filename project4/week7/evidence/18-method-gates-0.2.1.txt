@@ -1,0 +1,8 @@
+$ oml lint
+lint: 37 OML file(s) checked with 0 error(s) and 3 warning(s). [1ms]
+$ oml validate
+validate: 9 SHACL target(s) scanned [168ms]
+$ oml reason
+reason: 32 ontology file(s) reasoned in build\owl (32 entailment artifact file(s) written) [3.0s]
+$ node scripts/check-templates.mjs http://127.0.0.1:64810
+All template checks passed

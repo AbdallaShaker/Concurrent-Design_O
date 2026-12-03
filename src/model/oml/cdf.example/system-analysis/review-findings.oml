@@ -1,0 +1,135 @@
+@dc:title "Review Findings on the PILOT1 Requirements"
+@dc:description "Review item discrepancies raised while importing the PILOT1 requirements document. The model keeps the requirements as the source writes them; each finding records what looks wrong and the proposed correction, for the team to accept or reject in session. Problems the model detects by itself (reused identifiers, missing parents, budget conflicts, statements that disagree with their value) are not repeated here: the Traceability and Budgets pages list them."
+
+description <https://cdf.example/system-analysis/review-findings#> as findings {
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+    uses <https://www.modelware.io/sierra/base#> as base
+    uses <https://www.modelware.io/sierra/cdf#> as cdf
+    extends <https://cdf.example/system-analysis/subsystem-requirements#> as subreqs
+    extends <https://cdf.example/system-analysis/components#> as components
+
+    @rdfs:label "RID-01 Payload traces shifted by one row"
+    instance RID_01 : cdf:ReviewFinding [
+        base:description "Most Payload sheet traces point one system requirement too early: PAYREQ-5 (RGB bands) cites SYSREQ-35 (imaging preparation), PAYREQ-10 (120 s imaging) cites SYSREQ-36, PAYREQ-11 (600 s warm-up) cites SYSREQ-34, PAYREQ-12 (swath) cites SYSREQ-45, PAYREQ-15 (RS422) cites SYSREQ-46 and PAYREQ-16 (LVDS) cites SYSREQ-47."
+        cdf:findingOn subreqs:PAYREQ_5
+        cdf:findingOn subreqs:PAYREQ_10
+        cdf:findingOn subreqs:PAYREQ_11
+        cdf:findingOn subreqs:PAYREQ_12
+        cdf:findingOn subreqs:PAYREQ_15
+        cdf:findingOn subreqs:PAYREQ_16
+        cdf:proposedResolution "Trace PAYREQ-5 to SYSREQ-36, PAYREQ-10 to SYSREQ-37, PAYREQ-11 to SYSREQ-35, PAYREQ-12 to SYSREQ-46, PAYREQ-15 to SYSREQ-47 and PAYREQ-16 to SYSREQ-48."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-02 Payload SNR and MTF values swapped"
+    instance RID_02 : cdf:ReviewFinding [
+        base:description "PAYREQ-13 asks for an SNR of 0.15 and PAYREQ-14 for an MTF above 77. The system requirements ask for MTF of at least 0.15 (SYSREQ-39) and SNR of at least 77 per channel (SYSREQ-40 to 42). The two values are swapped, and both traces point at the wrong rows."
+        cdf:findingOn subreqs:PAYREQ_13
+        cdf:findingOn subreqs:PAYREQ_14
+        cdf:proposedResolution "PAYREQ-13: SNR of at least 77 per channel, traced to SYSREQ-40, 41 and 42. PAYREQ-14: MTF of at least 0.15, traced to SYSREQ-39."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-03 Payload power modes"
+    instance RID_03 : cdf:ReviewFinding [
+        base:description "PAYREQ-3 allows 105 W in standby and PAYREQ-4 34 W in operation. Standby normally draws less than operation, and 0.3 x 105 W is 31.5 W, not 34 W."
+        cdf:findingOn subreqs:PAYREQ_3
+        cdf:findingOn subreqs:PAYREQ_4
+        cdf:proposedResolution "Payload team to confirm which mode gets 105 W and correct the arithmetic."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-04 Payload reliability and volume traces"
+    instance RID_04 : cdf:ReviewFinding [
+        base:description "PAYREQ-8 (payload lifetime) cites RELREQ-1, which is the ADCS reliability; PAYREQ-6 (focal length for 2.5 m) cites RELREQ-44, which does not exist; PAYREQ-2 (volume, 42 U) cites the mass requirement SYSREQ-14."
+        cdf:findingOn subreqs:PAYREQ_8
+        cdf:findingOn subreqs:PAYREQ_6
+        cdf:findingOn subreqs:PAYREQ_2
+        cdf:proposedResolution "Trace PAYREQ-8 to RELREQ-8 and PAYREQ-6 to SYSREQ-45. Add a system volume requirement for PAYREQ-2 or mark it as a payload-level constraint."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-05 Mission analysis traces shifted"
+    instance RID_05 : cdf:ReviewFinding [
+        base:description "MAREQ-2 (non-repeating ground track) cites SYSREQ-32 (altitude), MAREQ-3 (ground track inside Egypt's latitudes) cites SYSREQ-37 (imaging duration), MAREQ-4 (local time for 20 to 80 degree sun elevation) cites SYSREQ-43 (radiometric resolution) and MAREQ-5 (altitude) cites SYSREQ-31 (sun-synchronous orbit)."
+        cdf:findingOn subreqs:MAREQ_2
+        cdf:findingOn subreqs:MAREQ_3
+        cdf:findingOn subreqs:MAREQ_4
+        cdf:findingOn subreqs:MAREQ_5
+        cdf:proposedResolution "Trace MAREQ-2 to SYSREQ-33, MAREQ-3 to SYSREQ-38, MAREQ-4 to SYSREQ-44 and MAREQ-5 to SYSREQ-32."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-06 Communication traces"
+    instance RID_06 : cdf:ReviewFinding [
+        base:description "GNSSREQ-9 (time accuracy) cites SYSREQ-62, the DTS LVDS interface; TTCREQ-16 (S-band antenna) cites SYSREQ-27, the CAN bus speed; ADCSREQ-4 (600 s slew) cites SYSREQ-34, the coverage area."
+        cdf:findingOn subreqs:GNSSREQ_9
+        cdf:findingOn subreqs:TTCREQ_16
+        cdf:findingOn subreqs:ADCSREQ_4
+        cdf:proposedResolution "Trace GNSSREQ-9 to SYSREQ-57, TTCREQ-16 to SYSREQ-49 and ADCSREQ-4 to SYSREQ-35."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-07 TT&C justification copied from another mission"
+    instance RID_07 : cdf:ReviewFinding [
+        base:description "The justification of TTCREQ-2 talks about downloading AIS packets to monitor ships. PILOT1 is an imaging mission and has no AIS payload."
+        cdf:findingOn subreqs:TTCREQ_2
+        cdf:proposedResolution "Rewrite the justification: telemetry reflects the state of the satellite subsystems."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-08 TT&C transmit power stated twice"
+    instance RID_08 : cdf:ReviewFinding [
+        base:description "TTCREQ-5 and TTCREQ-9 both require at least 37 dBm transmitted power. TTCREQ-9 sits in the uplink group, where a receiver sensitivity would be expected."
+        cdf:findingOn subreqs:TTCREQ_5
+        cdf:findingOn subreqs:TTCREQ_9
+        cdf:proposedResolution "Replace TTCREQ-9 with the uplink receiver sensitivity from the link budget."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-09 Telemetry bus conflict"
+    instance RID_09 : cdf:ReviewFinding [
+        base:description "OBCREQ-08 sends telemetry to the TT&C over RS485, while TTCREQ-13 and SYSREQ-26 give the TT&C a CAN interface. The model follows the CAN definition."
+        cdf:findingOn subreqs:OBCREQ_08
+        cdf:findingOn subreqs:TTCREQ_13
+        cdf:proposedResolution "OBC and Communications teams to agree on one bus for TT&C telemetry and update the other requirement."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-10 Structure sheet restates the wrong subsystem"
+    instance RID_10 : cdf:ReviewFinding [
+        base:description "STREQ-7 repeats the TT&C mass (14 kg) but cites SYSREQ-19, which is the DTS mass of 21 kg. STREQ-14 (launcher loads, factor of safety 1.25) cites SYSREQ-69, the uplink encryption requirement."
+        cdf:findingOn subreqs:STREQ_7
+        cdf:findingOn subreqs:STREQ_14
+        cdf:proposedResolution "STREQ-7: DTS mass of at most 21 kg. STREQ-14: add a system requirement for launcher compatibility and trace to it."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-11 Thermal and mechanism traces"
+    instance RID_11 : cdf:ReviewFinding [
+        base:description "THEQ-11 (thermal mass) cites SYSREQ-21, the GNSS mass. The mechanism mass (the second MechEQ-1) cites SYSREQ-13, the total satellite mass, instead of the mechanisms allocation."
+        cdf:findingOn subreqs:THEQ_11
+        cdf:findingOn subreqs:MechEQ_1_Mass
+        cdf:proposedResolution "Trace THEQ-11 to SYSREQ-23 and the mechanism mass to SYSREQ-24."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-12 Space environment requirements missing"
+    instance RID_12 : cdf:ReviewFinding [
+        base:description "TTCREQ-26, DTSREQ-19 and GNSSREQ-18 cite SPCREQ-17 for the 563300 rad dose, but the document has no space environment sheet."
+        cdf:findingOn subreqs:TTCREQ_26
+        cdf:findingOn subreqs:DTSREQ_19
+        cdf:findingOn subreqs:GNSSREQ_18
+        cdf:proposedResolution "Add the space environment requirements (from the Environment discipline) to the document."
+        cdf:findingStatus "Open"
+    ]
+
+    @rdfs:label "RID-13 No data interface for the ADCS"
+    instance RID_13 : cdf:ReviewFinding [
+        base:description "No requirement defines how the ADCS exchanges data with the OBC, although every other subsystem has a bus requirement. The star tracker output is therefore not connected in the model."
+        cdf:findingOn components:AOCSSubsystem
+        cdf:proposedResolution "Add an ADCS interface requirement (CAN at 500 kbps, like the other subsystems, unless the ADCS team needs more)."
+        cdf:findingStatus "Open"
+    ]
+}

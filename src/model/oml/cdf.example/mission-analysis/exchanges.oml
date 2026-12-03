@@ -61,5 +61,72 @@ description <https://cdf.example/mission-analysis/exchanges#> as exchanges {
   cdf:targetActivity act:PowerAnalysis
   cdf:sharedData ctx:ThermalCase
  ]
+ // ---------------- Exchanges stated in the PILOT1 requirements document ----------------
+ // The "Justification" column of the COM sheet names where each value comes from.
+ // Each of those hand-overs is recorded here so the interface checks can see it.
+ @rdfs:label "DataHandlingToCommunications exchange"
+ @dc:description "Daily telemetry volume from the OBC team, used to size the TT&C downlink rate (PILOT1-TTCREQ-4)."
+ instance DataHandlingToCommunications : cdf:Exchange [
+  base:description "Size the TT&C data rates from the daily telemetry"
+  cdf:sourceActivity act:DataHandlingAnalysis
+  cdf:targetActivity act:CommunicationsAnalysis
+  cdf:sharedData ctx:TelemetryVolume
+ ]
+ @rdfs:label "GroundToCommunications exchange"
+ @dc:description "Average daily session duration from the ground station team, used for the TT&C and DTS data rates (PILOT1-TTCREQ-4, PILOT1-DTSREQ-6)."
+ instance GroundToCommunications : cdf:Exchange [
+  base:description "Size the link data rates from the ground contact time"
+  cdf:sourceActivity act:GroundStationAnalysis
+  cdf:targetActivity act:CommunicationsAnalysis
+  cdf:sharedData ctx:ContactPlan
+ ]
+ @rdfs:label "ReliabilityToCommunications exchange"
+ @dc:description "Reliability targets of TT&C, DTS and GNSS from the reliability engineer (PILOT1-TTCREQ-1, DTSREQ-1, GNSSREQ-1)."
+ instance ReliabilityToCommunications : cdf:Exchange [
+  base:description "Give the communication subsystems their reliability targets"
+  cdf:sourceActivity act:ReliabilityAnalysis
+  cdf:targetActivity act:CommunicationsAnalysis
+  cdf:sharedData ctx:ReliabilityAllocation
+ ]
+ @rdfs:label "ReliabilityToDataHandling exchange"
+ @dc:description "Reliability target of the OBC (PILOT1-OBCREQ-01 traces to RELREQ-5)."
+ instance ReliabilityToDataHandling : cdf:Exchange [
+  base:description "Give the OBC its reliability target"
+  cdf:sourceActivity act:ReliabilityAnalysis
+  cdf:targetActivity act:DataHandlingAnalysis
+  cdf:sharedData ctx:ReliabilityAllocation
+ ]
+ @rdfs:label "EnvironmentToCommunications exchange"
+ @dc:description "Total ionizing dose from the space environment engineer (PILOT1-TTCREQ-26, DTSREQ-19, GNSSREQ-18)."
+ instance EnvironmentToCommunications : cdf:Exchange [
+  base:description "Give the communication equipment its radiation dose"
+  cdf:sourceActivity act:EnvironmentAnalysis
+  cdf:targetActivity act:CommunicationsAnalysis
+  cdf:sharedData ctx:RadiationCase
+ ]
+ @rdfs:label "StructuresToCommunications exchange"
+ @dc:description "Volume and antenna field-of-view limits from the structure engineer (PILOT1-TTCREQ-10, TTCREQ-18, DTSREQ-13)."
+ instance StructuresToCommunications : cdf:Exchange [
+  base:description "Give the communication equipment its accommodation envelope"
+  cdf:sourceActivity act:StructuresAnalysis
+  cdf:targetActivity act:CommunicationsAnalysis
+  cdf:sharedData ctx:Accommodation
+ ]
+ @rdfs:label "PowerToCommunications exchange"
+ @dc:description "Bus voltages supplied by the power subsystem (PILOT1-TTCREQ-19, DTSREQ-14)."
+ instance PowerToCommunications : cdf:Exchange [
+  base:description "Give the communication equipment its supply voltages"
+  cdf:sourceActivity act:PowerAnalysis
+  cdf:targetActivity act:CommunicationsAnalysis
+  cdf:sharedData ctx:PowerBudget
+ ]
+ @rdfs:label "SystemsToCommunications exchange"
+ @dc:description "Mass allocations from the system mass budget (PILOT1-TTCREQ-17, TTCREQ-20, DTSREQ-12)."
+ instance SystemsToCommunications : cdf:Exchange [
+  base:description "Give the communication equipment its mass allocations"
+  cdf:sourceActivity act:SystemsAnalysis
+  cdf:targetActivity act:CommunicationsAnalysis
+  cdf:sharedData ctx:MassEnvelope
+ ]
 }
 

@@ -1,49 +1,169 @@
-﻿@dc:title "Mission Requirements and Allocation"
-@dc:description "Reference mission-analysis study for the agricultural Earth observation satellite. Replace or extend these records with your own mission data."
+@dc:title "Mission Requirements and Allocation"
+@dc:description "Mission requirements of the Egyptian agricultural Earth observation satellite (PILOT1), imported from the customer requirements document. Each one names the customer concern it serves, the discipline that answers for it and the activity that works on it."
 description <https://cdf.example/mission-analysis/requirements#> as requirements {
- uses <http://purl.org/dc/elements/1.1/> as dc
- uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
- uses <https://www.modelware.io/sierra/base#> as base
- uses <https://www.modelware.io/sierra/cdf#> as cdf
- uses <https://www.modelware.io/sierra/stakeholder#> as stakeholder
- extends <https://cdf.example/mission-analysis/context#> as ctx
- extends <https://cdf.example/mission-analysis/activities#> as act
- uses <https://www.modelware.io/sierra/requirements#> as req
- @rdfs:label "Coverage requirement"
- @dc:description "Coverage requirement stated by the customer."
- instance CoverageRequirement : cdf:MissionRequirement [
-  base:description "Coverage requirement"
-  cdf:provenance "Reference study value; replace with your mission data"
-  base:expression "Provide a documented orbit concept addressing customer coverage needs."
-  base:priority "High"
-  stakeholder:isStatedBy ctx:Customer
-  req:satisfies ctx:CoverageConcern
-  cdf:allocatedTo ctx:Orbit
-  cdf:addressedBy act:OrbitAnalysis
- ]
- @rdfs:label "Imaging requirement"
- @dc:description "Imaging requirement stated by the customer."
- instance ImagingRequirement : cdf:MissionRequirement [
-  base:description "Imaging requirement"
-  cdf:provenance "Reference study value; replace with your mission data"
-  base:expression "Provide a documented payload imaging concept addressing customer needs."
-  base:priority "High"
-  stakeholder:isStatedBy ctx:Customer
-  req:satisfies ctx:CoverageConcern
-  cdf:allocatedTo ctx:Payload
-  cdf:addressedBy act:PayloadAnalysis
- ]
- @rdfs:label "Delivery requirement"
- @dc:description "Delivery requirement stated by the customer."
- instance DeliveryRequirement : cdf:MissionRequirement [
-  base:description "Delivery requirement"
-  cdf:provenance "Reference study value; replace with your mission data"
-  base:expression "Provide a documented ground contact concept for mission data delivery."
-  base:priority "High"
-  stakeholder:isStatedBy ctx:Customer
-  req:satisfies ctx:CoverageConcern
-  cdf:allocatedTo ctx:GroundStation
-  cdf:addressedBy act:GroundStationAnalysis
- ]
-}
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+    uses <https://www.modelware.io/sierra/base#> as base
+    uses <https://www.modelware.io/sierra/cdf#> as cdf
+    uses <https://www.modelware.io/sierra/requirements#> as req
+    uses <https://www.modelware.io/sierra/stakeholder#> as stakeholder
+    extends <https://cdf.example/mission-analysis/context#> as ctx
+    extends <https://cdf.example/mission-analysis/activities#> as act
 
+    @rdfs:label "PILOT1-MREQ-1"
+    instance MREQ_1 : cdf:MissionRequirement [
+        base:expression "The satellite shall operate for at least 5 years without degradation in performance"
+        cdf:sourceId "PILOT1-MREQ-1"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:LifetimeConcern
+        cdf:allocatedTo ctx:Reliability
+        cdf:addressedBy act:ReliabilityAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 6"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-2"
+    instance MREQ_2 : cdf:MissionRequirement [
+        base:expression "The satellite shall have a mass of less than 350 kg"
+        cdf:sourceId "PILOT1-MREQ-2"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:LaunchConcern
+        cdf:allocatedTo ctx:Systems
+        cdf:addressedBy act:SystemsAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 18"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-3"
+    instance MREQ_3 : cdf:MissionRequirement [
+        base:expression "The satellite shall operate in Sun-Synchronous Low Earth Orbit"
+        cdf:sourceId "PILOT1-MREQ-3"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:CoverageConcern
+        cdf:allocatedTo ctx:Orbit
+        cdf:addressedBy act:OrbitAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 36"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-4"
+    instance MREQ_4 : cdf:MissionRequirement [
+        base:expression "The satellite revisit time shall be less than 5 days"
+        cdf:sourceId "PILOT1-MREQ-4"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:CoverageConcern
+        cdf:allocatedTo ctx:Orbit
+        cdf:addressedBy act:OrbitAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 38"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-5"
+    instance MREQ_5 : cdf:MissionRequirement [
+        base:expression "The satellite shall capture RGB images for the Egyptian territory"
+        cdf:sourceId "PILOT1-MREQ-5"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:ImageQualityConcern
+        cdf:allocatedTo ctx:Payload
+        cdf:addressedBy act:PayloadAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 41"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-6"
+    instance MREQ_6 : cdf:MissionRequirement [
+        base:expression "The satellite images shall be used in agriculture applications"
+        cdf:sourceId "PILOT1-MREQ-6"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:ImageQualityConcern
+        cdf:allocatedTo ctx:Payload
+        cdf:addressedBy act:PayloadAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 44"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-7"
+    instance MREQ_7 : cdf:MissionRequirement [
+        base:expression "The satellite shall provide images with illumination between 20 degrees and 80 degrees sun elevation angle"
+        cdf:sourceId "PILOT1-MREQ-7"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:ImageQualityConcern
+        cdf:allocatedTo ctx:Orbit
+        cdf:addressedBy act:OrbitAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 49"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-8"
+    instance MREQ_8 : cdf:MissionRequirement [
+        base:expression "The satellite shall provide a payload image resolution with at least 2.5 meters"
+        cdf:sourceId "PILOT1-MREQ-8"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:ImageQualityConcern
+        cdf:allocatedTo ctx:Payload
+        cdf:addressedBy act:PayloadAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 50"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-7"
+    instance MREQ_7_Comms : cdf:MissionRequirement [
+        base:expression "The satellite shall support a TT&C communication subsystem for telemetry and telecommands in addition to a DTS for payload data downlink"
+        cdf:sourceId "PILOT1-MREQ-7"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:DataDeliveryConcern
+        cdf:allocatedTo ctx:Communications
+        cdf:addressedBy act:CommunicationsAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 54"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-9"
+    instance MREQ_9 : cdf:MissionRequirement [
+        base:expression "The ground station shall provide payload data and telemetry reception from satellite in addition to commands transmission to satellite"
+        cdf:sourceId "PILOT1-MREQ-9"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:DataDeliveryConcern
+        cdf:allocatedTo ctx:GroundStation
+        cdf:addressedBy act:GroundStationAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 68"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-10"
+    instance MREQ_10 : cdf:MissionRequirement [
+        base:expression "The satellite shall comply with ECSS standards in debris mitigation standards, including end-of-life disposal"
+        cdf:sourceId "PILOT1-MREQ-10"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:SustainabilityConcern
+        cdf:allocatedTo ctx:Propulsion
+        cdf:addressedBy act:PropulsionAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 72"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-11"
+    instance MREQ_11 : cdf:MissionRequirement [
+        base:expression "The ground station shall provide authentication and confidentiality for the uplink commands of the control communication channel"
+        cdf:sourceId "PILOT1-MREQ-11"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:SecurityConcern
+        cdf:allocatedTo ctx:GroundStation
+        cdf:addressedBy act:GroundStationAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 73"
+    ]
+
+    @rdfs:label "PILOT1-MREQ-12"
+    instance MREQ_12 : cdf:MissionRequirement [
+        base:expression "The satellite shall be launched in Q2 of 2030"
+        cdf:sourceId "PILOT1-MREQ-12"
+        base:priority "High"
+        stakeholder:isStatedBy ctx:Customer
+        req:satisfies ctx:LaunchConcern
+        cdf:allocatedTo ctx:Systems
+        cdf:addressedBy act:SystemsAnalysis
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 75"
+    ]
+
+}

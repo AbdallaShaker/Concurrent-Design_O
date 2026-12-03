@@ -21,7 +21,7 @@ vocabulary <https://www.modelware.io/sierra/cdf#> as cdf {
  scalar property rationale [domain DesignDecision range xsd:string functional]
  scalar property assumptionDisposition [domain DesignDecision range AssumptionDisposition functional]
  scalar property provenance [domain base:Element range xsd:string functional]
- relation allocatedTo [from MissionRequirement to entity:Discipline reverse ownsRequirement]
+ relation allocatedTo [from stakeholder:Requirement to entity:Discipline reverse ownsRequirement]
  relation addressedBy [from MissionRequirement to DesignActivity reverse addressesRequirement]
  relation performedBy [from DesignActivity to entity:DomainExpert reverse performsActivity]
  relation inDiscipline [from DesignActivity to entity:Discipline reverse hasActivity]
@@ -39,5 +39,45 @@ vocabulary <https://www.modelware.io/sierra/cdf#> as cdf {
  relation affects [from DesignDecision to base:Element reverse affectedByDecision]
  @dc:description "The discipline accountable for designing a satellite component; contributing disciplines are recorded through activities and exchanges."
  relation responsibleDiscipline [from component:Component to entity:Discipline reverse designsComponent]
+
+ // ---------------- Requirement levels and traceability ----------------
+ @dc:description "A requirement on the satellite or ground segment as a whole, derived from a mission requirement."
+ concept SystemRequirement < stakeholder:Requirement
+ @dc:description "A requirement on one subsystem or discipline, derived from a system requirement."
+ concept SubsystemRequirement < stakeholder:Requirement
+ @dc:description "The identifier the requirement carries in the source requirements document, kept so the model can be compared with that document."
+ scalar property sourceId [domain stakeholder:Requirement range xsd:string functional]
+ @dc:description "The parent identifiers exactly as the source document writes them, including ones that do not resolve to a requirement."
+ scalar property sourceTrace [domain stakeholder:Requirement range xsd:string functional]
+ @dc:description "Why the requirement exists or where its value comes from, as stated by the source."
+ scalar property justification [domain stakeholder:Requirement range xsd:string functional]
+ @dc:description "The component a requirement applies to."
+ relation constrains [from stakeholder:Requirement to component:Component reverse constrainedBy]
+
+ // ---------------- Budgets ----------------
+ @dc:description "Budgeted quantity. Mass is in kilograms, Power in watts, Reliability is a probability over the mission lifetime."
+ scalar BudgetKind [oneOf "Mass", "Power", "Reliability"] = xsd:string
+ @dc:description "AtMost for a ceiling (mass, power demand), AtLeast for a floor (power generation, reliability)."
+ scalar LimitSense [oneOf "AtMost", "AtLeast"] = xsd:string
+ scalar property budgetKind [domain stakeholder:Requirement range BudgetKind functional]
+ @dc:description "The numeric limit of a budget requirement, in the unit of its budget kind."
+ scalar property limitValue [domain stakeholder:Requirement range xsd:decimal functional]
+ scalar property limitSense [domain stakeholder:Requirement range LimitSense functional]
+ @dc:description "The margin the source asks to keep on a budget, as a fraction (0.05 is 5%)."
+ scalar property margin [domain stakeholder:Requirement range xsd:decimal functional]
+
+ // ---------------- Interfaces ----------------
+ @dc:description "The physical or protocol standard used on a connection, for example LVDS, RS422 or CAN at 500 kbps."
+ scalar property protocol [domain component:Connection range xsd:string functional]
+ @dc:description "The requirements that define a connection."
+ relation specifiedBy [from component:Connection to stakeholder:Requirement reverse specifiesConnection]
+
+ // ---------------- Review findings ----------------
+ @dc:description "A review finding (a review item discrepancy) raised against the source requirements or the model. The model keeps the source as written; the finding records the problem and the proposed correction until the team decides."
+ concept ReviewFinding < base:Element
+ scalar FindingStatus [oneOf "Open", "Resolved"] = xsd:string
+ relation findingOn [from ReviewFinding to base:Element reverse hasFinding]
+ scalar property proposedResolution [domain ReviewFinding range xsd:string functional]
+ scalar property findingStatus [domain ReviewFinding range FindingStatus functional]
 }
 

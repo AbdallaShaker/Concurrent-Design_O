@@ -5,10 +5,10 @@ table 1 rows
 graph 2 triples
 table 2 rows
 table 0 rows
-javascript 1 interface(s) between Payload and Systems, but no data exchange between the two teams is on record. Put it on the agenda for the next session.
+javascript 1 interface(s) between Payload and DataHandling, but no data exchange between the two teams is on record. Put it on the agenda for the next session.
 PASS Processor and OBC have no structural relation
-PASS one interface Processor_to_OBC (first to second)
-PASS verdict names both disciplines: 1 interface(s) between Payload and Systems, but no data exchange between the two teams is on record. Put it on the agenda for the next session.
+PASS one RS422 interface OBC_to_Payload (second to first)
+PASS verdict names both disciplines and the missing exchange: 1 interface(s) between Payload and DataHandling, but no data exchange between the two teams is on record. Put it on the agenda for the next session.
 
 ## component-pair.md [Payload subsystem vs camera]
 table 2 rows
@@ -26,9 +26,9 @@ table 1 rows
 table 1 rows
 graph 3 triples
 table 2 rows
-table 0 rows
-javascript 1 interface(s) between Communications and Systems, but no data exchange between the two teams is on record. Put it on the agenda for the next session.
-PASS OBC_to_Transceiver reported second to first
+table 1 rows
+javascript 1 interface(s) between Communications and DataHandling, backed by 1 recorded data exchange(s). The teams are talking.
+PASS OBC_to_TTC (CAN) reported second to first
 
 ## component-pair.md [StarTracker vs OBC]
 table 0 rows
@@ -36,8 +36,8 @@ table 0 rows
 graph 2 triples
 table 2 rows
 table 0 rows
-javascript Nobody is responsible for the first element yet, so it is not clear who should agree on its interfaces. Assign a discipline first.
-PASS star tracker allocation gap detected
+javascript These two are not wired to each other (AttitudeControl / DataHandling), so there is no interface to agree on.
+PASS star tracker and OBC not wired; ADCS now has an owner
 
 ## component-pair.md [Satellite vs wheel]
 table 1 rows
@@ -45,41 +45,67 @@ table 0 rows
 graph 2 triples
 table 2 rows
 table 0 rows
-javascript Nobody is responsible for the second element yet, so it is not clear who should agree on its interfaces. Assign a discipline first.
+javascript These two are not wired to each other (Systems / AttitudeControl), so there is no interface to agree on.
 PASS satellite indirectly contains wheel via AOCS
 
 ## component.md [navigate PayloadSubsystem]
 table 1 rows
 tree 4 triples
-table 4 rows
+table 5 rows
 PASS component overview identifies a subsystem
-PASS payload subsystem shows 4 ports of its parts
+PASS payload subsystem shows 5 ports of its parts
 
 ## discipline.md [navigate Payload discipline]
 table 3 rows
-table 1 rows
-table 2 rows
+table 3 rows
+table 3 rows
 PASS Payload discipline designs 3 components
 PASS Payload interfaces leave to other disciplines
 
 ## dashboard.md [system dashboard]
-tree 28 triples
+tree 69 triples
+table 36 rows
+diagram 98 triples
+matrix 169 rows
 table 15 rows
-diagram 30 triples
-matrix 45 rows
-table 6 rows
 chart 2 rows
-table 15 rows
-table 3 rows
-PASS component table lists 15 components
-PASS matrix has 5 subsystems x 9 disciplines
-PASS mass budget counts 9 parts under the satellite
-PASS mass chart covers all 9 parts
-Mass budget: AgriculturalSatellite=not entered yet (0%); AOCSSubsystem=not entered yet (0%); CommunicationSubsystem=not entered yet (0%); PayloadSubsystem=not entered yet (0%); PowerSubsystem=not entered yet (0%); OBDHSubsystem=not entered yet (0%)
-PASS AOCS allocation gap reported
+table 26 rows
+table 17 rows
+PASS component table lists 36 components (2 systems, 13 subsystems, 21 parts)
+PASS matrix has 13 subsystems x 13 disciplines
+PASS mass budget counts 19 parts under the satellite
+PASS mass chart covers all 21 parts
+Mass budget: AgriculturalSatellite=not entered yet (0%); PowerSubsystem=not entered yet (0%); AOCSSubsystem=not entered yet (0%); CommunicationSubsystem=not entered yet (0%); DTSSubsystem=not entered yet (0%); GNSSSubsystem=not entered yet (0%); GroundControlStation=not entered yet (0%); GroundSegment=not entered yet (0%); PayloadSubsystem=not entered yet (0%); HarnessSubsystem=not entered yet (0%); MechanismsSubsystem=not entered yet (0%); OBDHSubsystem=not entered yet (0%); PropulsionSubsystem=not entered yet (0%); StructureSubsystem=not entered yet (0%); ThermalSubsystem=not entered yet (0%)
+PASS every component has a responsible discipline (ADCS gap closed)
 PASS unconnected star tracker port reported
 
-System gaps: AgriculturalSatellite: undefined; AOCSSubsystem: undefined; CommunicationSubsystem: undefined; PayloadSubsystem: undefined; PowerSubsystem: undefined; OBDHSubsystem: undefined
-Cross-discipline interfaces: Battery_to_Camera Power->Payload No recorded exchange; OBC_to_Transceiver Systems->Communications No recorded exchange; Processor_to_OBC Payload->Systems No recorded exchange
+System gaps: BatteryUnit: No mass entered yet; CableHarness: No mass entered yet; CommunicationAntenna: No mass entered yet; DeploymentMechanism: No mass entered yet; GNSSAntenna: No mass entered yet; GNSSReceiver: No mass entered yet; Heaters: No mass entered yet; MultispectralCamera: No mass entered yet; OnBoardComputer: No mass entered yet; PayloadDataProcessor: No mass entered yet; PowerConditioningUnit: No mass entered yet; PrimaryStructure: No mass entered yet; PropulsionModule: No mass entered yet; ReactionWheel: No mass entered yet; SBandGroundTerminal: No mass entered yet; SolarArray: No mass entered yet; StarTracker: No mass entered yet; Transceiver: No mass entered yet; XBandAntenna: No mass entered yet; XBandGroundTerminal: No mass entered yet; XBandTransmitter: No mass entered yet; CableHarness: Part has no ports; DeploymentMechanism: Part has no ports; PrimaryStructure: Part has no ports; ReactionWheel: Part has no ports; StarTracker.Attitude_Out: Port not connected
+Cross-discipline interfaces: GNSS_to_OBC Communications->DataHandling Coordinated; OBC_to_DTS DataHandling->Communications Coordinated; OBC_to_GNSS DataHandling->Communications Coordinated; OBC_to_TTC DataHandling->Communications Coordinated; PCDU_to_DTS Power->Communications Coordinated; PCDU_to_GNSS Power->Communications Coordinated; PCDU_to_Heaters Power->Thermal Coordinated; PCDU_to_TTC Power->Communications Coordinated; Processor_to_DTS Payload->Communications Coordinated; SBand_Downlink Communications->GroundStation Coordinated; SBand_Uplink GroundStation->Communications Coordinated; XBand_Downlink Communications->GroundStation Coordinated; OBC_to_PCDU DataHandling->Power No recorded exchange; OBC_to_Payload DataHandling->Payload No recorded exchange; PCDU_to_Camera Power->Payload No recorded exchange; PCDU_to_OBC Power->DataHandling No recorded exchange; PCDU_to_Propulsion Power->Propulsion No recorded exchange
+
+## budgets.md [budgets]
+table 2 rows
+javascript AgriculturalSatellite: target 0.95 (PILOT1-SYSREQ-1), product of 11 allocations = 0.950000 Target metSubsystemAllocationTargetShare of the unreliabilityAOCSSubsystemPILOT1-RELREQ-10.99233552915.0%PropulsionSubsystemPILOT1-RELREQ-100.99335405413.0%CommunicationSubsystemPILOT1-RELREQ-110.99386370912.0%PowerSubsystemPILOT1-RELREQ-70.99386370912.0%DTSSubsystemPILOT1-RELREQ-20.99386370912.0%GNSSSubsystemPILOT1-RELREQ-40.99437362511.0%PayloadSubsystemPILOT1-RELREQ-80.9959049448.0%ThermalSubsystemPILOT1-RELREQ-60.9974386215.0%StructureSubsystemPILOT1-RELREQ-90.9979503724.0%OBDHSubsystemPILOT1-RELREQ-50.9979503724.0%MechanismsSubsystemPILOT1-RELREQ-30.9979503724.0%
+table 12 rows
+chart 12 rows
+table 9 rows
+table 1 rows
+PASS mass: 343 of 350 kg allocated, 5% margin not kept
+PASS power: 336 of 350 W allocated, 5% margin not kept
+PASS reliability: product of 11 allocations meets 0.95
+PASS allocation table covers the 12 satellite subsystems
+PASS OBC reliability 0.98 flagged as looser than 0.99795
+PASS SYSREQ-18 statement (10 kg) disagrees with its value (14 kg)
+
+## traceability.md [traceability]
+table 3 rows
+tree 475 triples
+matrix 39 rows
+table 48 rows
+table 13 rows
+chart 2 rows
+PASS 13 mission, 70 system, 166 subsystem requirements
+PASS three reused identifiers (six rows)
+PASS PAYREQ-6 parent RELREQ-44 does not exist
+PASS 13 review findings listed
 
 All template checks passed

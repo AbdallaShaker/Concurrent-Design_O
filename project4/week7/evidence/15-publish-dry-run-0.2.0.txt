@@ -1,0 +1,51 @@
+$ oml publish -r http://localhost:4873 --dry-run
+npm notice
+npm notice package: @abdallashaker/cdf-mission-method@0.2.0
+npm notice Tarball Contents
+npm notice 7.4kB README.md
+npm notice 2.5kB md/cdf/activities.md
+npm notice 18.4kB md/cdf/analysis.md
+npm notice 2.5kB md/cdf/decisions.md
+npm notice 2.1kB md/cdf/exchanges.md
+npm notice 2.3kB md/cdf/requirements.md
+npm notice 13.1kB md/cdf/system-analysis/budgets.md
+npm notice 9.2kB md/cdf/system-analysis/component-pair.md
+npm notice 3.8kB md/cdf/system-analysis/component.md
+npm notice 2.9kB md/cdf/system-analysis/components.md
+npm notice 13.5kB md/cdf/system-analysis/dashboard.md
+npm notice 2.8kB md/cdf/system-analysis/discipline.md
+npm notice 1.7kB md/cdf/system-analysis/findings.md
+npm notice 3.9kB md/cdf/system-analysis/masses.md
+npm notice 3.6kB md/cdf/system-analysis/subsystem-requirements.md
+npm notice 3.5kB md/cdf/system-analysis/system-requirements.md
+npm notice 8.2kB md/cdf/system-analysis/traceability.md
+npm notice 17.5kB oml/cdf.example/method/codegen/icd.oml
+npm notice 10.1kB oml/cdf.example/method/codegen/reqspec.oml
+npm notice 1.3kB oml/opencaesar.io/isq.oml
+npm notice 4.1kB oml/opencaesar.io/si.oml
+npm notice 2.2kB oml/www.modelware.io/sierra/base.oml
+npm notice 851B oml/www.modelware.io/sierra/bundle.oml
+npm notice 6.7kB oml/www.modelware.io/sierra/cdf.oml
+npm notice 2.3kB oml/www.modelware.io/sierra/component.oml
+npm notice 1.3kB oml/www.modelware.io/sierra/entity.oml
+npm notice 1.3kB oml/www.modelware.io/sierra/mission.oml
+npm notice 2.0kB oml/www.modelware.io/sierra/process.oml
+npm notice 1.0kB oml/www.modelware.io/sierra/requirements.oml
+npm notice 2.1kB oml/www.modelware.io/sierra/session.oml
+npm notice 1.5kB oml/www.modelware.io/sierra/stakeholder.oml
+npm notice 2.2kB oml/www.modelware.io/sierra/state.oml
+npm notice 169B package.json
+npm notice Tarball Details
+npm notice name: @abdallashaker/cdf-mission-method
+npm notice version: 0.2.0
+npm notice filename: abdallashaker-cdf-mission-method-0.2.0.tgz
+npm notice package size: 33.0 kB
+npm notice unpacked size: 158.2 kB
+npm notice shasum: 1cf6889753ab04851de75c2929a09cd62766ccca
+npm notice integrity: sha512-e2k0QMgaN+Vkk[...]/h6yDiAZijw7w==
+npm notice total files: 33
+npm notice
+npm notice Publishing to http://localhost:4873 with tag latest and public access (dry-run)
++ @abdallashaker/cdf-mission-method@0.2.0
+
+✓ Published @abdallashaker/cdf-mission-method@0.2.0 (dry run) to http://localhost:4873

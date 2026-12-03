@@ -1,0 +1,26 @@
+$ oml lint
+src\model\oml\cdf.example\system-analysis\masses.oml:5:5 warning Prefix 'component' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:7:5 warning Prefix 'components' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:6:5 warning Prefix 'si' is declared but not used
+lint: 37 OML file(s) checked with 0 error(s) and 3 warning(s). [0ms]
+$ oml validate
+src\model\oml\cdf.example\system-analysis\masses.oml:5:5 warning Prefix 'component' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:7:5 warning Prefix 'components' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:6:5 warning Prefix 'si' is declared but not used
+validate: 9 SHACL target(s) scanned [174ms]
+$ oml reason
+src\model\oml\cdf.example\system-analysis\masses.oml:5:5 warning Prefix 'component' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:7:5 warning Prefix 'components' is declared but not used
+src\model\oml\cdf.example\system-analysis\masses.oml:6:5 warning Prefix 'si' is declared but not used
+reason: 32 ontology file(s) reasoned in build\owl (32 entailment artifact file(s) written) [4.1s]
+$ node scripts/check-templates.mjs http://127.0.0.1:64810
+table 13 rows
+chart 2 rows
+PASS 13 mission, 70 system, 166 subsystem requirements
+PASS three reused identifiers (six rows)
+PASS PAYREQ-6 parent RELREQ-44 does not exist
+PASS 13 review findings listed
+
+All template checks passed
+$ node scripts/check-business-rules.mjs http://127.0.0.1:64810
+Two business-rule negative tests passed; source restored; validation clean.

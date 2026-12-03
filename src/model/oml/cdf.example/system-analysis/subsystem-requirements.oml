@@ -1,0 +1,2097 @@
+@dc:title "Subsystem Requirements"
+@dc:description "Subsystem requirements of PILOT1 as written by each discipline team, with the parent identifiers exactly as the source states them. Where the source points at the wrong parent or at one that does not exist, the trace is kept as written and a review finding records it."
+description <https://cdf.example/system-analysis/subsystem-requirements#> as subreqs {
+    uses <http://purl.org/dc/elements/1.1/> as dc
+    uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
+    uses <https://www.modelware.io/sierra/base#> as base
+    uses <https://www.modelware.io/sierra/cdf#> as cdf
+    uses <https://www.modelware.io/sierra/requirements#> as req
+    extends <https://cdf.example/mission-analysis/context#> as ctx
+    extends <https://cdf.example/system-analysis/system-requirements#> as sysreqs
+    extends <https://cdf.example/system-analysis/components#> as components
+
+    // ---------------- Sheet "Reliability Reqs" ----------------
+
+    @rdfs:label "PILOT1-RELREQ-1"
+    instance RELREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of ADCS subsystem shall be more than 0.992335529 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:AOCSSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.992335529
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 2"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-2"
+    instance RELREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of DTS subsystem shall be more than 0.993863709 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:DTSSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.993863709
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 3"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-3"
+    instance RELREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of satellite Mechanisms shall be more than 0.997950372 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:MechanismsSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.997950372
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 4"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-4"
+    instance RELREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of GNSS_RX subsystem shall be more than 0.994373625 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:GNSSSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.994373625
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 5"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-5"
+    instance RELREQ_5 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of OBC subsystem shall be more than 0.997950372 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-5"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:OBDHSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.997950372
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 6"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-6"
+    instance RELREQ_6 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of Thermal subsystem shall be more than 0.997438621 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-6"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:ThermalSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.997438621
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 7"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-7"
+    instance RELREQ_7 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of Power subsystem shall be more than 0.993863709 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-7"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:PowerSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.993863709
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 8"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-8"
+    instance RELREQ_8 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of Payload subsystem shall be more than 0.995904944 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-8"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:PayloadSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.995904944
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 9"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-9"
+    instance RELREQ_9 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of Structure subsystem shall be more than 0.997950372 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-9"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:StructureSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.997950372
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 10"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-10"
+    instance RELREQ_10 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of Propulsion subsystem shall be more than 0.993354054 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-10"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:PropulsionSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.993354054
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 11"
+    ]
+
+    @rdfs:label "PILOT1-RELREQ-11"
+    instance RELREQ_11 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of TT&C subsystem shall be more than 0.993863709 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-RELREQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Reliability
+        cdf:constrains components:CommunicationSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.993863709
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Reliability Reqs', row 12"
+    ]
+
+    // ---------------- Sheet "Payload" ----------------
+
+    @rdfs:label "PILOT1-PAYREQ-1"
+    instance PAYREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The payload mass shall be less than 42 Kg"
+        cdf:sourceId "PILOT1-PAYREQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-14"
+        req:derivedFrom sysreqs:SYSREQ_14
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 42.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 2"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-2"
+    instance PAYREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The payload volume shall be less than 42 U"
+        cdf:sourceId "PILOT1-PAYREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-14"
+        req:derivedFrom sysreqs:SYSREQ_14
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 3"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-3"
+    instance PAYREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The payload power shall be less than ,105W in the standby mode"
+        cdf:sourceId "PILOT1-PAYREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-3"
+        req:derivedFrom sysreqs:SYSREQ_3
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 105.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 4"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-4"
+    instance PAYREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The payload power shall be less than , 0.3*105W = 34W , in the operation mode"
+        cdf:sourceId "PILOT1-PAYREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-3"
+        req:derivedFrom sysreqs:SYSREQ_3
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 34.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 5"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-5"
+    instance PAYREQ_5 : cdf:SubsystemRequirement [
+        base:expression "The payload output image shall include three color bands, Red, Green, and Blue."
+        cdf:sourceId "PILOT1-PAYREQ-5"
+        cdf:sourceTrace "PILOT1-SYSREQ-35"
+        req:derivedFrom sysreqs:SYSREQ_35
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 6"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-6"
+    instance PAYREQ_6 : cdf:SubsystemRequirement [
+        base:expression "The payload focal length and sensor pixel size shall reflect 2.5m in the earth surface, at the selected altitude"
+        cdf:sourceId "PILOT1-PAYREQ-6"
+        cdf:sourceTrace "PILOT1-RELREQ-44"
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 7"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-7"
+    instance PAYREQ_7 : cdf:SubsystemRequirement [
+        base:expression "The payload Field of view shall be enough to ensure 5 days revisit with +- 5 degree of roll angle , at the selected altitude"
+        cdf:sourceId "PILOT1-PAYREQ-7"
+        cdf:sourceTrace "PILOT1-SYSREQ-31 PILOT1-SYSREQ-32"
+        req:derivedFrom sysreqs:SYSREQ_31
+        req:derivedFrom sysreqs:SYSREQ_32
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 8"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-8"
+    instance PAYREQ_8 : cdf:SubsystemRequirement [
+        base:expression "The payload volume shall operate properly for at least 5 years."
+        cdf:sourceId "PILOT1-PAYREQ-8"
+        cdf:sourceTrace "PILOT1-RELREQ-1"
+        req:derivedFrom RELREQ_1
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 9"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-9"
+    instance PAYREQ_9 : cdf:SubsystemRequirement [
+        base:expression "The payload memory size shall be enough to acquire size more than 100,000 Km2 / day ' i.e: Size = 100,000 / GSD 2.5 * pixel depth10 BITS = 2.5 Mbits/8 = 312.5 Kbytes"
+        cdf:sourceId "PILOT1-PAYREQ-9"
+        cdf:sourceTrace "PILOT1-SYSREQ-33 PILOT1-SYSREQ-42"
+        req:derivedFrom sysreqs:SYSREQ_33
+        req:derivedFrom sysreqs:SYSREQ_42
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 10"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-10"
+    instance PAYREQ_10 : cdf:SubsystemRequirement [
+        base:expression "The payload shall be capable to work continuously for 120 sec"
+        cdf:sourceId "PILOT1-PAYREQ-10"
+        cdf:sourceTrace "PILOT1-SYSREQ-36"
+        req:derivedFrom sysreqs:SYSREQ_36
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 11"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-11"
+    instance PAYREQ_11 : cdf:SubsystemRequirement [
+        base:expression "The payload shall be capable to warm up and ready to capture image during 600 sec"
+        cdf:sourceId "PILOT1-PAYREQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-34"
+        req:derivedFrom sysreqs:SYSREQ_34
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 12"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-12"
+    instance PAYREQ_12 : cdf:SubsystemRequirement [
+        base:expression "The payload Field of view shall be enough to reflect with 20km swath width in earth surface , at the selected altitude"
+        cdf:sourceId "PILOT1-PAYREQ-12"
+        cdf:sourceTrace "PILOT1-SYSREQ-45"
+        req:derivedFrom sysreqs:SYSREQ_45
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 13"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-13"
+    instance PAYREQ_13 : cdf:SubsystemRequirement [
+        base:expression "the payload sensor shall be resilient for at least 0.15 SNR"
+        cdf:sourceId "PILOT1-PAYREQ-13"
+        cdf:sourceTrace "PILOT1-SYSREQ-38"
+        req:derivedFrom sysreqs:SYSREQ_38
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 14"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-14"
+    instance PAYREQ_14 : cdf:SubsystemRequirement [
+        base:expression "The payload optical design and lenses shall be resilient to MTF more than 77"
+        cdf:sourceId "PILOT1-PAYREQ-14"
+        cdf:sourceTrace "PILOT1-SYSREQ-39 PILOT1-SYSREQ-40 PILOT1-SYSREQ-41"
+        req:derivedFrom sysreqs:SYSREQ_39
+        req:derivedFrom sysreqs:SYSREQ_40
+        req:derivedFrom sysreqs:SYSREQ_41
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 15"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-15"
+    instance PAYREQ_15 : cdf:SubsystemRequirement [
+        base:expression "The payload subsystem with RS422 as control bus interface to receive commands from the OBC subsystem"
+        cdf:sourceId "PILOT1-PAYREQ-15"
+        cdf:sourceTrace "PILOT1-SYSREQ-46"
+        req:derivedFrom sysreqs:SYSREQ_46
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 16"
+    ]
+
+    @rdfs:label "PILOT1-PAYREQ-16"
+    instance PAYREQ_16 : cdf:SubsystemRequirement [
+        base:expression "The payload subsystem with LVDS as data bus interface to send images to the DTS subsystem"
+        cdf:sourceId "PILOT1-PAYREQ-16"
+        cdf:sourceTrace "PILOT1-SYSREQ-47"
+        req:derivedFrom sysreqs:SYSREQ_47
+        cdf:allocatedTo ctx:Payload
+        cdf:constrains components:PayloadSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Payload', row 17"
+    ]
+
+    // ---------------- Sheet "MissionAnalysis" ----------------
+
+    @rdfs:label "PILOT1-MAREQ-1"
+    instance MAREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The satellite orbit shall be fixed for continuous 5 years"
+        cdf:sourceId "PILOT1-MAREQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Orbit
+        cdf:constrains components:AgriculturalSatellite
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'MissionAnalysis', row 2"
+    ]
+
+    @rdfs:label "PILOT1-MAREQ-2"
+    instance MAREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The satellite orbit shall ensure non repeated ground track"
+        cdf:sourceId "PILOT1-MAREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-32"
+        req:derivedFrom sysreqs:SYSREQ_32
+        cdf:allocatedTo ctx:Orbit
+        cdf:constrains components:AgriculturalSatellite
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'MissionAnalysis', row 3"
+    ]
+
+    @rdfs:label "PILOT1-MAREQ-3"
+    instance MAREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The satellite orbit shall ensure equally spaced ground track for 5 days, inside Egypt latitude boundaries"
+        cdf:sourceId "PILOT1-MAREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-37"
+        req:derivedFrom sysreqs:SYSREQ_37
+        cdf:allocatedTo ctx:Orbit
+        cdf:constrains components:AgriculturalSatellite
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'MissionAnalysis', row 4"
+    ]
+
+    @rdfs:label "PILOT1-MAREQ-4"
+    instance MAREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The satellite orbit Local time of ascending or descending nodded shall ensure illumination condition between 20 to 80 degree"
+        cdf:sourceId "PILOT1-MAREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-43"
+        req:derivedFrom sysreqs:SYSREQ_43
+        cdf:allocatedTo ctx:Orbit
+        cdf:constrains components:AgriculturalSatellite
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'MissionAnalysis', row 5"
+    ]
+
+    @rdfs:label "PILOT1-MAREQ-5"
+    instance MAREQ_5 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have an orbit with altitude between 500 km and 600 km"
+        cdf:sourceId "PILOT1-MAREQ-5"
+        cdf:sourceTrace "PILOT1-SYSREQ-31"
+        req:derivedFrom sysreqs:SYSREQ_31
+        cdf:allocatedTo ctx:Orbit
+        cdf:constrains components:AgriculturalSatellite
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'MissionAnalysis', row 6"
+    ]
+
+    // ---------------- Sheet "OBC" ----------------
+
+    @rdfs:label "PILOT1-OBCREQ-01"
+    instance OBCREQ_01 : cdf:SubsystemRequirement [
+        base:expression "OBC shall achieve a reliability of 0.98 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-OBCREQ-01"
+        cdf:sourceTrace "PILOT1-RELREQ-5"
+        req:derivedFrom RELREQ_5
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.98
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 2"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-02"
+    instance OBCREQ_02 : cdf:SubsystemRequirement [
+        base:expression "OBC shall have working temperature in range of (-20°C to +50°C)"
+        cdf:sourceId "PILOT1-OBCREQ-02"
+        cdf:sourceTrace "PILOT1-SYSREQ-12"
+        req:derivedFrom sysreqs:SYSREQ_12
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 3"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-03"
+    instance OBCREQ_03 : cdf:SubsystemRequirement [
+        base:expression "OBC shall have mass that less than 14 Kg"
+        cdf:sourceId "PILOT1-OBCREQ-03"
+        cdf:sourceTrace "PILOT1-SYSREQ-20"
+        req:derivedFrom sysreqs:SYSREQ_20
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 4"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-04"
+    instance OBCREQ_04 : cdf:SubsystemRequirement [
+        base:expression "OBC shall have volume less than or equal TDB"
+        cdf:sourceId "PILOT1-OBCREQ-04"
+        cdf:sourceTrace "PILOT1-SYSREQ-20"
+        req:derivedFrom sysreqs:SYSREQ_20
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 5"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-05"
+    instance OBCREQ_05 : cdf:SubsystemRequirement [
+        base:expression "OBC Shall have power consumption less than 10 Watt"
+        cdf:sourceId "PILOT1-OBCREQ-05"
+        cdf:sourceTrace "PILOT1-SYSREQ-8"
+        req:derivedFrom sysreqs:SYSREQ_8
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 10.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 6"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-06"
+    instance OBCREQ_06 : cdf:SubsystemRequirement [
+        base:expression "OBC shall collect real-time telemetry (TBR) data from other subsystems every 90 Seconds (TBR)"
+        cdf:sourceId "PILOT1-OBCREQ-06"
+        cdf:sourceTrace "PILOT1-SYSREQ-51"
+        req:derivedFrom sysreqs:SYSREQ_51
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 7"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-07"
+    instance OBCREQ_07 : cdf:SubsystemRequirement [
+        base:expression "OBC shall have memory storage for persevering its telemetry data"
+        cdf:sourceId "PILOT1-OBCREQ-07"
+        cdf:sourceTrace "PILOT1-SYSREQ-51"
+        req:derivedFrom sysreqs:SYSREQ_51
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 8"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-08"
+    instance OBCREQ_08 : cdf:SubsystemRequirement [
+        base:expression "OBC shall use the RS485 bus to send telemetry to GCS through TT&C"
+        cdf:sourceId "PILOT1-OBCREQ-08"
+        cdf:sourceTrace "PILOT1-SYSREQ-51"
+        req:derivedFrom sysreqs:SYSREQ_51
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 9"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-09"
+    instance OBCREQ_09 : cdf:SubsystemRequirement [
+        base:expression "The OBC shall send the ACK to GS for the received Packets from GS"
+        cdf:sourceId "PILOT1-OBCREQ-09"
+        cdf:sourceTrace "PILOT1-SYSREQ-51"
+        req:derivedFrom sysreqs:SYSREQ_51
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 10"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-10"
+    instance OBCREQ_10 : cdf:SubsystemRequirement [
+        base:expression "OBC shall be switched on after separation from launch vehicle by power subsystem"
+        cdf:sourceId "PILOT1-OBCREQ-10"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 11"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-11"
+    instance OBCREQ_11 : cdf:SubsystemRequirement [
+        base:expression "OBC shall Control the Heaters On/OFF through the power subsystem."
+        cdf:sourceId "PILOT1-OBCREQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 12"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-12"
+    instance OBCREQ_12 : cdf:SubsystemRequirement [
+        base:expression "OBC shall Set the operation modes of the subsystems according to time tag commands form ground station."
+        cdf:sourceId "PILOT1-OBCREQ-12"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 13"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-13"
+    instance OBCREQ_13 : cdf:SubsystemRequirement [
+        base:expression "The switching between modes shall be according to the command from the OBC or ground control station."
+        cdf:sourceId "PILOT1-OBCREQ-13"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 14"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-14"
+    instance OBCREQ_14 : cdf:SubsystemRequirement [
+        base:expression "OBC shall receive the Sync/ PPS from the GNSS through the differential interface RS-485"
+        cdf:sourceId "PILOT1-OBCREQ-14"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 15"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-15"
+    instance OBCREQ_15 : cdf:SubsystemRequirement [
+        base:expression "OBC shall be connected to other subsystems in shared CAN bus"
+        cdf:sourceId "PILOT1-OBCREQ-15"
+        cdf:sourceTrace "PILOT1-SYSREQ-26"
+        req:derivedFrom sysreqs:SYSREQ_26
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 16"
+    ]
+
+    @rdfs:label "PILOT1-OBCREQ-16"
+    instance OBCREQ_16 : cdf:SubsystemRequirement [
+        base:expression "The data rate of the satellite bus shall be 500 kbps."
+        cdf:sourceId "PILOT1-OBCREQ-16"
+        cdf:sourceTrace "PILOT1-SYSREQ-27"
+        req:derivedFrom sysreqs:SYSREQ_27
+        cdf:allocatedTo ctx:DataHandling
+        cdf:constrains components:OBDHSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'OBC', row 17"
+    ]
+
+    // ---------------- Sheet "COM" ----------------
+
+    @rdfs:label "PILOT1-TTCREQ-1"
+    instance TTCREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall operate for a minimum of 5 years without degradation in performance with reliability 0.993863709 at least"
+        cdf:sourceId "PILOT1-TTCREQ-1"
+        cdf:sourceTrace "PILOT1-RELREQ-11"
+        req:derivedFrom RELREQ_11
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.993863709
+        cdf:limitSense "AtLeast"
+        cdf:justification "The Lifetime of the satellite is input from the satellite system engineer and the subsystem reliability is input from the Reliability engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 5"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-2"
+    instance TTCREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall transmit the telemetry to the GCS."
+        cdf:sourceId "PILOT1-TTCREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "the telemetry of the satellte is needed to reflect the status of the satellite subsystems & the received AIS packets are needed to be downloaded to ground in order to be able to monitor the ships as per the user requirements"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 6"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-3"
+    instance TTCREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall have an S-Band downlink frequency band with range 2200-2290 MHz."
+        cdf:sourceId "PILOT1-TTCREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "the telemetry of the satellte is needed to reflect the status of the satellite subsystems & the received AIS packets are needed to be downloaded to ground in order to be able to monitor the ships as per the user requirements"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 7"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-4"
+    instance TTCREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall have a transceiver with downlink data rate of 2 Mbps at least."
+        cdf:sourceId "PILOT1-TTCREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "Calculated from both the average daily telemetry from the OBC subsystem and the average daily session duration from the Ground station team"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 8"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-5"
+    instance TTCREQ_5 : cdf:SubsystemRequirement [
+        base:expression "The transmitted power of the TT&C subsystem shall be not less than 37 dBm"
+        cdf:sourceId "PILOT1-TTCREQ-5"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "This parameter is calculated from the TT&C link budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 9"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-6"
+    instance TTCREQ_6 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall receive commands data from the Ground Control Station (GCS)."
+        cdf:sourceId "PILOT1-TTCREQ-6"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "It is required to command the satellite subsystems to achieve the mission requirements"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 10"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-7"
+    instance TTCREQ_7 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall have an S-Band uplink frequency band with range 2025-2110 MHz."
+        cdf:sourceId "PILOT1-TTCREQ-7"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "It is required to command the satellite subsystems to achieve the mission requirements"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 11"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-8"
+    instance TTCREQ_8 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall have a transceiver with 5 Kbps at least."
+        cdf:sourceId "PILOT1-TTCREQ-8"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "Calculated from both the average daily telecommands from the OBC subsystem and the average daily session duration from the Ground station team"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 12"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-9"
+    instance TTCREQ_9 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem transmitted power shall be not less than 37 dBm"
+        cdf:sourceId "PILOT1-TTCREQ-9"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "This parameter is calculated from the TT&C link budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 13"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-10"
+    instance TTCREQ_10 : cdf:SubsystemRequirement [
+        base:expression "The TTC subsystem antenna's Field of View shall be not more than (TBD) degrees"
+        cdf:sourceId "PILOT1-TTCREQ-10"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 14"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-11"
+    instance TTCREQ_11 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall include an S-Band antenna with 4 dB gain at least to establish uplink and downlink channels with the GCS."
+        cdf:sourceId "PILOT1-TTCREQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationAntenna
+        cdf:justification "The antenna is needed to establish the communication link between the TT&C subsystem and the GCS"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 15"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-12"
+    instance TTCREQ_12 : cdf:SubsystemRequirement [
+        base:expression "The TT&C antenna(s) pattern shall be equivalent to omni-directional antenna pattern"
+        cdf:sourceId "PILOT1-TTCREQ-12"
+        cdf:sourceTrace "PILOT1-SYSREQ-49"
+        req:derivedFrom sysreqs:SYSREQ_49
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationAntenna
+        cdf:justification "Requirement from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 16"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-13"
+    instance TTCREQ_13 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall have a CAN control interface"
+        cdf:sourceId "PILOT1-TTCREQ-13"
+        cdf:sourceTrace "PILOT1-SYSREQ-26"
+        req:derivedFrom sysreqs:SYSREQ_26
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "The interface protocols are input from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 17"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-14"
+    instance TTCREQ_14 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem CAN control bus shall have a speed of 500 kbps"
+        cdf:sourceId "PILOT1-TTCREQ-14"
+        cdf:sourceTrace "PILOT1-SYSREQ-27"
+        req:derivedFrom sysreqs:SYSREQ_27
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "The speed of the interface control bus is specified by the system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 18"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-15"
+    instance TTCREQ_15 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall communicate with the Ground Station using the CCSDS TM/TC RF communication protocol"
+        cdf:sourceId "PILOT1-TTCREQ-15"
+        cdf:sourceTrace "PILOT1-SYSREQ-51"
+        req:derivedFrom sysreqs:SYSREQ_51
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "Requirement from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 19"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-16"
+    instance TTCREQ_16 : cdf:SubsystemRequirement [
+        base:expression "The TT&C transceiver subsystem shall include an S-Band antenna that satisfies the corresponding link budget to establish uplink and downlink channels with the GCS."
+        cdf:sourceId "PILOT1-TTCREQ-16"
+        cdf:sourceTrace "PILOT1-SYSREQ-27"
+        req:derivedFrom sysreqs:SYSREQ_27
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationAntenna
+        cdf:justification "The antenna is needed to establish the communication link between the TT&C subsystem and the GCS"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 20"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-17"
+    instance TTCREQ_17 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem mass shall be not more than 2 kg."
+        cdf:sourceId "PILOT1-TTCREQ-17"
+        cdf:sourceTrace "PILOT1-SYSREQ-18"
+        req:derivedFrom sysreqs:SYSREQ_18
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 2.0
+        cdf:limitSense "AtMost"
+        cdf:justification "This parameter is input from the mass budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 21"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-18"
+    instance TTCREQ_18 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem volume shall be not more than 95 x 91 x 32 mm3 (TBR)"
+        cdf:sourceId "PILOT1-TTCREQ-18"
+        cdf:sourceTrace "PILOT1-SYSREQ-18"
+        req:derivedFrom sysreqs:SYSREQ_18
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 22"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-19"
+    instance TTCREQ_19 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall operate with a voltage of 5 V (TBR)"
+        cdf:sourceId "PILOT1-TTCREQ-19"
+        cdf:sourceTrace "PILOT1-SYSREQ-18"
+        req:derivedFrom sysreqs:SYSREQ_18
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "The bus voltage of the satellite supplied from the power subsystem"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 23"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-20"
+    instance TTCREQ_20 : cdf:SubsystemRequirement [
+        base:expression "The mass of the TT&C subsystem antenna shall be not more than 0.3 kg (TBR)"
+        cdf:sourceId "PILOT1-TTCREQ-20"
+        cdf:sourceTrace "PILOT1-SYSREQ-18"
+        req:derivedFrom sysreqs:SYSREQ_18
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationAntenna
+        cdf:budgetKind "Mass"
+        cdf:limitValue 0.3
+        cdf:limitSense "AtMost"
+        cdf:justification "This parameter is input from the mass budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 24"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-21"
+    instance TTCREQ_21 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem antenna volume shall be not more than 14 cm diameter and 11 cm height (TBR)"
+        cdf:sourceId "PILOT1-TTCREQ-21"
+        cdf:sourceTrace "PILOT1-SYSREQ-18"
+        req:derivedFrom sysreqs:SYSREQ_18
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 25"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-22"
+    instance TTCREQ_22 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem antenna polarization is LHCP"
+        cdf:sourceId "PILOT1-TTCREQ-22"
+        cdf:sourceTrace "PILOT1-SYSREQ-59"
+        req:derivedFrom sysreqs:SYSREQ_59
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 26"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-23"
+    instance TTCREQ_23 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall have an operating temperature in the range from -20 °C to 80 °C"
+        cdf:sourceId "PILOT1-TTCREQ-23"
+        cdf:sourceTrace "PILOT1-SYSREQ-12"
+        req:derivedFrom sysreqs:SYSREQ_12
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "This range is the temperature range that the satellite will face in its orbit"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 27"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-24"
+    instance TTCREQ_24 : cdf:SubsystemRequirement [
+        base:expression "The operating temperature of the TT&C subsystem antenna shall be in the range from -40 °C to 100 °C"
+        cdf:sourceId "PILOT1-TTCREQ-24"
+        cdf:sourceTrace "PILOT1-SYSREQ-12"
+        req:derivedFrom sysreqs:SYSREQ_12
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationAntenna
+        cdf:justification "This range is the temperature range that the satellite antennas will face in its orbit"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 28"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-25"
+    instance TTCREQ_25 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall provide authentication and confidentiality for the uplink channel between the GCS and the satellite."
+        cdf:sourceId "PILOT1-TTCREQ-25"
+        cdf:sourceTrace "PILOT1-SYSREQ-68"
+        req:derivedFrom sysreqs:SYSREQ_68
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "The authentication is needed to establish secure communication link between the TT&C subsystem and the GCS"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 29"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-26"
+    instance TTCREQ_26 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem shall sustain at least 563300 Rad total ionizing dose for at least five years"
+        cdf:sourceId "PILOT1-TTCREQ-26"
+        cdf:sourceTrace "PILOT1-SPCREQ-17"
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:justification "This parameter is input from the Space Environment Engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 30"
+    ]
+
+    @rdfs:label "PILOT1-TTCREQ-27"
+    instance TTCREQ_27 : cdf:SubsystemRequirement [
+        base:expression "The TT&C subsystem power consumption shall be less than 10 W"
+        cdf:sourceId "PILOT1-TTCREQ-27"
+        cdf:sourceTrace "PILOT1-SYSREQ-6"
+        req:derivedFrom sysreqs:SYSREQ_6
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:CommunicationSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 10.0
+        cdf:limitSense "AtMost"
+        cdf:justification "To meet the power consumption constraints from the system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 31"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-1"
+    instance DTSREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall operate for a minimum of 5 years without degradation in performance with reliability 0.993863709 at least"
+        cdf:sourceId "PILOT1-DTSREQ-1"
+        cdf:sourceTrace "PILOT1-RELREQ-2"
+        req:derivedFrom RELREQ_2
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.993863709
+        cdf:limitSense "AtLeast"
+        cdf:justification "The Life time of the satellite is input from the satellite system engineer and the subsystem reliability is input from the Reliability engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 37"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-2"
+    instance DTSREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall transmit image data to the DRS."
+        cdf:sourceId "PILOT1-DTSREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-48"
+        req:derivedFrom sysreqs:SYSREQ_48
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "It is required to capture images by the payload subsystem and download them to the DRS as per the user requirements"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 38"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-3"
+    instance DTSREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall receive image data from the PL subsystem."
+        cdf:sourceId "PILOT1-DTSREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-48"
+        req:derivedFrom sysreqs:SYSREQ_48
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "The interface between the DTS subsystem and the payload is input from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 39"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-4"
+    instance DTSREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall receive image data from the PL subsystem via LVDS interface to be downloaded to the DRS"
+        cdf:sourceId "PILOT1-DTSREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-48"
+        req:derivedFrom sysreqs:SYSREQ_48
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "The interface between the DTS subsystem and the payload is input from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 40"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-5"
+    instance DTSREQ_5 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem Downlink frequency band shall be within the X-band frequency range of 8025-8400 MHz."
+        cdf:sourceId "PILOT1-DTSREQ-5"
+        cdf:sourceTrace "PILOT1-SYSREQ-50"
+        req:derivedFrom sysreqs:SYSREQ_50
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "Requirement from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 41"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-6"
+    instance DTSREQ_6 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall have a transmitter with downlink data rate of 200 Mbps at least."
+        cdf:sourceId "PILOT1-DTSREQ-6"
+        cdf:sourceTrace "PILOT1-SYSREQ-50"
+        req:derivedFrom sysreqs:SYSREQ_50
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "Calculated from both the daily image storage from the Payload subsystem and the average daily session duration from the Ground station team"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 42"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-7"
+    instance DTSREQ_7 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem transmitted power shall be not less than 37 dBm"
+        cdf:sourceId "PILOT1-DTSREQ-7"
+        cdf:sourceTrace "PILOT1-SYSREQ-50"
+        req:derivedFrom sysreqs:SYSREQ_50
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "This parameter is calculated from the DTS link budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 43"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-8"
+    instance DTSREQ_8 : cdf:SubsystemRequirement [
+        base:expression "The DTS transmitter subsystem shall include an X-Band directive antenna with 10 dB gain at least to transmit the images data as well as telemetry data to the GDRS."
+        cdf:sourceId "PILOT1-DTSREQ-8"
+        cdf:sourceTrace "PILOT1-SYSREQ-50"
+        req:derivedFrom sysreqs:SYSREQ_50
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:XBandAntenna
+        cdf:justification "The antenna is needed to establish the communication link between the DTS subsystem and the GDRS"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 44"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-9"
+    instance DTSREQ_9 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem antenna's Field of View shall be not more than (TBD) degrees"
+        cdf:sourceId "PILOT1-DTSREQ-9"
+        cdf:sourceTrace "PILOT1-SYSREQ-50"
+        req:derivedFrom sysreqs:SYSREQ_50
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:XBandAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 45"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-10"
+    instance DTSREQ_10 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall have an RS422 control interface"
+        cdf:sourceId "PILOT1-DTSREQ-10"
+        cdf:sourceTrace "PILOT1-SYSREQ-47"
+        req:derivedFrom sysreqs:SYSREQ_47
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "The interface protocols are input from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 46"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-11"
+    instance DTSREQ_11 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall communicate with the Ground Station using the CCSDS AOS RF communication protocol"
+        cdf:sourceId "PILOT1-DTSREQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-52"
+        req:derivedFrom sysreqs:SYSREQ_52
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "Requirement from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 47"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-12"
+    instance DTSREQ_12 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall have a transmitter with mass not more than 3.5 kg."
+        cdf:sourceId "PILOT1-DTSREQ-12"
+        cdf:sourceTrace "PILOT1-SYSREQ-19"
+        req:derivedFrom sysreqs:SYSREQ_19
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:XBandTransmitter
+        cdf:budgetKind "Mass"
+        cdf:limitValue 3.5
+        cdf:limitSense "AtMost"
+        cdf:justification "This parameter is input from the mass budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 48"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-13"
+    instance DTSREQ_13 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem volume shall be not more than 170 x 160 x 100 mm3 (TBR)"
+        cdf:sourceId "PILOT1-DTSREQ-13"
+        cdf:sourceTrace "PILOT1-SYSREQ-19"
+        req:derivedFrom sysreqs:SYSREQ_19
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 49"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-14"
+    instance DTSREQ_14 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall operate with an unregulated voltage in the range of 20:36 V (TBR)"
+        cdf:sourceId "PILOT1-DTSREQ-14"
+        cdf:sourceTrace "PILOT1-SYSREQ-19"
+        req:derivedFrom sysreqs:SYSREQ_19
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "The bus voltage of the satellite supplied from the power subsystem"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 50"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-15"
+    instance DTSREQ_15 : cdf:SubsystemRequirement [
+        base:expression "The mass of the DTS subsystem antenna shall be not more than 1 kg (TBR)"
+        cdf:sourceId "PILOT1-DTSREQ-15"
+        cdf:sourceTrace "PILOT1-SYSREQ-19"
+        req:derivedFrom sysreqs:SYSREQ_19
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:XBandAntenna
+        cdf:budgetKind "Mass"
+        cdf:limitValue 1.0
+        cdf:limitSense "AtMost"
+        cdf:justification "This parameter is input from the mass budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 51"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-16"
+    instance DTSREQ_16 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem antenna volume shall be not more than 120 x 120 x 20 mm3 (TBR)"
+        cdf:sourceId "PILOT1-DTSREQ-16"
+        cdf:sourceTrace "PILOT1-SYSREQ-19"
+        req:derivedFrom sysreqs:SYSREQ_19
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:XBandAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 52"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-14"
+    instance DTSREQ_14_Polarization : cdf:SubsystemRequirement [
+        base:expression "The DTS antenna polarization is LHCP"
+        cdf:sourceId "PILOT1-DTSREQ-14"
+        cdf:sourceTrace "PILOT1-SYSREQ-60"
+        req:derivedFrom sysreqs:SYSREQ_60
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:XBandAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 53"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-17"
+    instance DTSREQ_17 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall have an operating temperature in the range from -20 °C to 80 °C"
+        cdf:sourceId "PILOT1-DTSREQ-17"
+        cdf:sourceTrace "PILOT1-SYSREQ-12"
+        req:derivedFrom sysreqs:SYSREQ_12
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "This range is the temperature range that the satellite will face in its orbit"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 54"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-18"
+    instance DTSREQ_18 : cdf:SubsystemRequirement [
+        base:expression "The operating temperature of the DTS subsystem antenna shall be in the range from -40 °C to 100 °C"
+        cdf:sourceId "PILOT1-DTSREQ-18"
+        cdf:sourceTrace "PILOT1-SYSREQ-12"
+        req:derivedFrom sysreqs:SYSREQ_12
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:XBandAntenna
+        cdf:justification "This range is the temperature range that the satellite antennas will face in its orbit"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 55"
+    ]
+
+    @rdfs:label "PILOT1-DTSREQ-19"
+    instance DTSREQ_19 : cdf:SubsystemRequirement [
+        base:expression "The DTS subsystem shall sustain at least 563300 Rad total ionizing dose for at least five years"
+        cdf:sourceId "PILOT1-DTSREQ-19"
+        cdf:sourceTrace "PILOT1-SPCREQ-17"
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:DTSSubsystem
+        cdf:justification "This parameter is input from the Space Environment Engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 56"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-1"
+    instance GNSSREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The GNSS RX subsystem shall operate for a minimum of 5 years without degradation in performance with reliability 0.994373625 at least"
+        cdf:sourceId "PILOT1-GNSSREQ-1"
+        cdf:sourceTrace "PILOT1-RELREQ-4"
+        req:derivedFrom RELREQ_4
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.994373625
+        cdf:limitSense "AtLeast"
+        cdf:justification "The Life time of the satellite is input from the satellite system engineer and the subsystem reliability is input from the Reliability engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 62"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-2"
+    instance GNSSREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The GNSS receiver subsystem shall receive signals from multiple GNSS constellations (like GPS, GLONASS, Galileo, BeiDou, etc.)."
+        cdf:sourceId "PILOT1-GNSSREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-9"
+        req:derivedFrom sysreqs:SYSREQ_9
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "It is required to receive GNSS constellation signals to be able to determine the satellite position and velocity in addition to adjusting the onboard time in order to achieve mission requirements"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 63"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-3"
+    instance GNSSREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The GNSS receiver subsystem shall operate within the L1 band frequency at 1575.42 MHz."
+        cdf:sourceId "PILOT1-GNSSREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-9"
+        req:derivedFrom sysreqs:SYSREQ_9
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "It is required to receive GNSS constellation signals to be able to determine the satellite position and velocity in addition to adjusting the onboard time in order to achieve mission requirements"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 64"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-4"
+    instance GNSSREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The GNSS receiver subsystem shall include an L1 antenna to receive GNSS constellations' signals."
+        cdf:sourceId "PILOT1-GNSSREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-9"
+        req:derivedFrom sysreqs:SYSREQ_9
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSAntenna
+        cdf:justification "The antenna is needed to receive the GNSS constellations' signals"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 65"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-5"
+    instance GNSSREQ_5 : cdf:SubsystemRequirement [
+        base:expression "The GNSS receiver subsystem shall have a CAN control interface"
+        cdf:sourceId "PILOT1-GNSSREQ-5"
+        cdf:sourceTrace "PILOT1-SYSREQ-26"
+        req:derivedFrom sysreqs:SYSREQ_26
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "The interface protocols are input from the satellite system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 66"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-6"
+    instance GNSSREQ_6 : cdf:SubsystemRequirement [
+        base:expression "The GNSS_RX subsystem CAN control bus shall have a speed of 500 kbps"
+        cdf:sourceId "PILOT1-GNSSREQ-6"
+        cdf:sourceTrace "PILOT1-SYSREQ-27"
+        req:derivedFrom sysreqs:SYSREQ_27
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "The speed of the interface control bus is specified by the system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 67"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-7"
+    instance GNSSREQ_7 : cdf:SubsystemRequirement [
+        base:expression "The GNSS receiver subsystem shall provide location determination with accuracy less than 5 m."
+        cdf:sourceId "PILOT1-GNSSREQ-7"
+        cdf:sourceTrace "PILOT1-SYSREQ-58"
+        req:derivedFrom sysreqs:SYSREQ_58
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "These parameters are input from reference missions to control the accuracy of the GNSS RX subsystem"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 68"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-8"
+    instance GNSSREQ_8 : cdf:SubsystemRequirement [
+        base:expression "The GNSS receiver subsystem shall provide velocity determination with accuracy less than 0.2 m/s."
+        cdf:sourceId "PILOT1-GNSSREQ-8"
+        cdf:sourceTrace "PILOT1-SYSREQ-56"
+        req:derivedFrom sysreqs:SYSREQ_56
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "These parameters are input from reference missions to control the accuracy of the GNSS RX subsystem"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 69"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-9"
+    instance GNSSREQ_9 : cdf:SubsystemRequirement [
+        base:expression "The GNSS receiver subsystem shall provide time determination with accuracy less than 0.1 μs."
+        cdf:sourceId "PILOT1-GNSSREQ-9"
+        cdf:sourceTrace "PILOT1-SYSREQ-62"
+        req:derivedFrom sysreqs:SYSREQ_62
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "These parameters are input from reference missions to control the accuracy of the GNSS RX subsystem"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 70"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-10"
+    instance GNSSREQ_10 : cdf:SubsystemRequirement [
+        base:expression "The GNSS receiver subsystem shall have a mass not more than 2 kg with margin 5%."
+        cdf:sourceId "PILOT1-GNSSREQ-10"
+        cdf:sourceTrace "PILOT1-SYSREQ-21"
+        req:derivedFrom sysreqs:SYSREQ_21
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 2.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:justification "This parameter is input from the mass budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 71"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-11"
+    instance GNSSREQ_11 : cdf:SubsystemRequirement [
+        base:expression "The GNSS RX subsystem volume shall be not more than 94 x 62 x 31 mm3 (TBR)"
+        cdf:sourceId "PILOT1-GNSSREQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-21"
+        req:derivedFrom sysreqs:SYSREQ_21
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 72"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-12"
+    instance GNSSREQ_12 : cdf:SubsystemRequirement [
+        base:expression "The mass of the GNSS RX subsystem antenna shall be not more than 0.1 kg (TBR)"
+        cdf:sourceId "PILOT1-GNSSREQ-12"
+        cdf:sourceTrace "PILOT1-SYSREQ-21"
+        req:derivedFrom sysreqs:SYSREQ_21
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSAntenna
+        cdf:budgetKind "Mass"
+        cdf:limitValue 0.1
+        cdf:limitSense "AtMost"
+        cdf:justification "This parameter is input from the mass budget"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 73"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-13"
+    instance GNSSREQ_13 : cdf:SubsystemRequirement [
+        base:expression "The GNSS RX subsystem antenna volume shall be not more than 5 X 5 X 0.2 cm3 (TBR)"
+        cdf:sourceId "PILOT1-GNSSREQ-13"
+        cdf:sourceTrace "PILOT1-SYSREQ-21"
+        req:derivedFrom sysreqs:SYSREQ_21
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 74"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-14"
+    instance GNSSREQ_14 : cdf:SubsystemRequirement [
+        base:expression "The GNSS RX antenna polarization is RHCP"
+        cdf:sourceId "PILOT1-GNSSREQ-14"
+        cdf:sourceTrace "PILOT1-SYSREQ-61"
+        req:derivedFrom sysreqs:SYSREQ_61
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 75"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-17"
+    instance GNSSREQ_17 : cdf:SubsystemRequirement [
+        base:expression "The GNSS RX subsystem antenna's Field of View shall be not more than (TBD) degrees"
+        cdf:sourceId "PILOT1-GNSSREQ-17"
+        cdf:sourceTrace "PILOT1-SYSREQ-61"
+        req:derivedFrom sysreqs:SYSREQ_61
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSAntenna
+        cdf:justification "Requirement from the Structure system engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 76"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-15"
+    instance GNSSREQ_15 : cdf:SubsystemRequirement [
+        base:expression "The GNSS Receiver subsystem shall have an operating temperature in the range from -20 °C to 80 °C"
+        cdf:sourceId "PILOT1-GNSSREQ-15"
+        cdf:sourceTrace "PILOT1-SYSREQ-12"
+        req:derivedFrom sysreqs:SYSREQ_12
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "This range is the temperature range that the satellite will face in its orbit"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 77"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-16"
+    instance GNSSREQ_16 : cdf:SubsystemRequirement [
+        base:expression "The operating temperature of the GNSS RX subsystem antenna shall be in the range from -40 °C to 100 °C"
+        cdf:sourceId "PILOT1-GNSSREQ-16"
+        cdf:sourceTrace "PILOT1-SYSREQ-12"
+        req:derivedFrom sysreqs:SYSREQ_12
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSAntenna
+        cdf:justification "This range is the temperature range that the satellite antennas will face in its orbit"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 78"
+    ]
+
+    @rdfs:label "PILOT1-GNSSREQ-18"
+    instance GNSSREQ_18 : cdf:SubsystemRequirement [
+        base:expression "The GNSS RX subsystem shall sustain at least 563300 Rad total ionizing dose for at least five years"
+        cdf:sourceId "PILOT1-GNSSREQ-18"
+        cdf:sourceTrace "PILOT1-SPCREQ-17"
+        cdf:allocatedTo ctx:Communications
+        cdf:constrains components:GNSSSubsystem
+        cdf:justification "This parameter is input from the Space Environment Engineer"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'COM', row 79"
+    ]
+
+    // ---------------- Sheet "ST&TH&Mech (2)" ----------------
+
+    @rdfs:label "PILOT1-STREQ-1"
+    instance STREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of Structure subsystem shall be more than 0.997950372 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-STREQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:StructureSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.997950372
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 2"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-2"
+    instance STREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have a payload subsystem with mass not more than 42 kg"
+        cdf:sourceId "PILOT1-STREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-14"
+        req:derivedFrom sysreqs:SYSREQ_14
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:PayloadSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 42.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 3"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-3"
+    instance STREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The structure subsystem mass shall be less than or equal 70 Kg"
+        cdf:sourceId "PILOT1-STREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-15"
+        req:derivedFrom sysreqs:SYSREQ_15
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:StructureSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 70.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 4"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-4"
+    instance STREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have an ADCS subsystem with mass not more than 70 kg"
+        cdf:sourceId "PILOT1-STREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-16"
+        req:derivedFrom sysreqs:SYSREQ_16
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:AOCSSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 70.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 5"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-5"
+    instance STREQ_5 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have a power subsystem with mass not more than 49 kg"
+        cdf:sourceId "PILOT1-STREQ-5"
+        cdf:sourceTrace "PILOT1-SYSREQ-17"
+        req:derivedFrom sysreqs:SYSREQ_17
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:PowerSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 49.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 6"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-6"
+    instance STREQ_6 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have a TT&C subsystem with mass not more than 14 kg"
+        cdf:sourceId "PILOT1-STREQ-6"
+        cdf:sourceTrace "PILOT1-SYSREQ-18"
+        req:derivedFrom sysreqs:SYSREQ_18
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:CommunicationSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 7"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-7"
+    instance STREQ_7 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have a TT&C subsystem with mass not more than 14 kg"
+        cdf:sourceId "PILOT1-STREQ-7"
+        cdf:sourceTrace "PILOT1-SYSREQ-19"
+        req:derivedFrom sysreqs:SYSREQ_19
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:CommunicationSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 8"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-8"
+    instance STREQ_8 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have an OBC subsystem with mass not more than 14 kg"
+        cdf:sourceId "PILOT1-STREQ-8"
+        cdf:sourceTrace "PILOT1-SYSREQ-20"
+        req:derivedFrom sysreqs:SYSREQ_20
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:OBDHSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 9"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-9"
+    instance STREQ_9 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have an GNSS_RX subsystem with mass not more than 7 kg"
+        cdf:sourceId "PILOT1-STREQ-9"
+        cdf:sourceTrace "PILOT1-SYSREQ-21"
+        req:derivedFrom sysreqs:SYSREQ_21
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:GNSSSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 7.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 10"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-10"
+    instance STREQ_10 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have a propulsion subsystem with mass not more than 14 kg"
+        cdf:sourceId "PILOT1-STREQ-10"
+        cdf:sourceTrace "PILOT1-SYSREQ-22"
+        req:derivedFrom sysreqs:SYSREQ_22
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:PropulsionSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 11"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-11"
+    instance STREQ_11 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have a thermal subsystem with mass not more than 7 kg"
+        cdf:sourceId "PILOT1-STREQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-23"
+        req:derivedFrom sysreqs:SYSREQ_23
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:ThermalSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 7.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 12"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-12"
+    instance STREQ_12 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have mechanisms with mass not more than 14 kg"
+        cdf:sourceId "PILOT1-STREQ-12"
+        cdf:sourceTrace "PILOT1-SYSREQ-24"
+        req:derivedFrom sysreqs:SYSREQ_24
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:MechanismsSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 13"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-13"
+    instance STREQ_13 : cdf:SubsystemRequirement [
+        base:expression "The satellite shall have a harness with mass not more than 14 kg"
+        cdf:sourceId "PILOT1-STREQ-13"
+        cdf:sourceTrace "PILOT1-SYSREQ-25"
+        req:derivedFrom sysreqs:SYSREQ_25
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:HarnessSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 14"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-14"
+    instance STREQ_14 : cdf:SubsystemRequirement [
+        base:expression "the satellite strcture shall withstand the lancher load with factor of safety 1.25"
+        cdf:sourceId "PILOT1-STREQ-14"
+        cdf:sourceTrace "PILOT1-SYSREQ-69"
+        req:derivedFrom sysreqs:SYSREQ_69
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:StructureSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 15"
+    ]
+
+    @rdfs:label "PILOT1-STREQ-15"
+    instance STREQ_15 : cdf:SubsystemRequirement [
+        base:expression "the satellite strcture shall avoid the lancher resonance (TBD)"
+        cdf:sourceId "PILOT1-STREQ-15"
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:StructureSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 16"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-1"
+    instance THEQ_1 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of Thermal subsystem shall be more than 0.997950372 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-THEQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.997950372
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 2"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-2"
+    instance THEQ_2 : cdf:SubsystemRequirement [
+        base:expression "thermal subsystem Shall have power consumption not more than 21 W"
+        cdf:sourceId "PILOT1-THEQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-11"
+        req:derivedFrom sysreqs:SYSREQ_11
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 21.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 3"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-3"
+    instance THEQ_3 : cdf:SubsystemRequirement [
+        base:expression "the thermal subsystem shall keep the ADCS subsystem within operating temprature (TBD)"
+        cdf:sourceId "PILOT1-THEQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-12"
+        req:derivedFrom sysreqs:SYSREQ_12
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 4"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-4"
+    instance THEQ_4 : cdf:SubsystemRequirement [
+        base:expression "the thermal subsystem shall keep the Power subsystem within operating temprature (TBD)"
+        cdf:sourceId "PILOT1-THEQ-4"
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 5"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-5"
+    instance THEQ_5 : cdf:SubsystemRequirement [
+        base:expression "the thermal subsystem shall keep the OBC subsystem within operating temprature (TBD)"
+        cdf:sourceId "PILOT1-THEQ-5"
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 6"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-6"
+    instance THEQ_6 : cdf:SubsystemRequirement [
+        base:expression "the thermal subsystem shall keep the Payload subsystem within operating temprature (TBD)"
+        cdf:sourceId "PILOT1-THEQ-6"
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 7"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-7"
+    instance THEQ_7 : cdf:SubsystemRequirement [
+        base:expression "the thermal subsystem shall keep the TT&C subsystem within operating temprature (TBD)"
+        cdf:sourceId "PILOT1-THEQ-7"
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 8"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-8"
+    instance THEQ_8 : cdf:SubsystemRequirement [
+        base:expression "the thermal subsystem shall keep the GNSS subsystem within operating temprature (TBD)"
+        cdf:sourceId "PILOT1-THEQ-8"
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 9"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-9"
+    instance THEQ_9 : cdf:SubsystemRequirement [
+        base:expression "the thermal subsystem shall keep the DTS subsystem within operating temprature (TBD)"
+        cdf:sourceId "PILOT1-THEQ-9"
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 10"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-10"
+    instance THEQ_10 : cdf:SubsystemRequirement [
+        base:expression "the thermal subsystem shall keep the Propulsion subsystem within operating temprature (TBD)"
+        cdf:sourceId "PILOT1-THEQ-10"
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 11"
+    ]
+
+    @rdfs:label "PILOT1-THEQ-11"
+    instance THEQ_11 : cdf:SubsystemRequirement [
+        base:expression "The thermal subsystem mass shall be less than 7Kg"
+        cdf:sourceId "PILOT1-THEQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-21"
+        req:derivedFrom sysreqs:SYSREQ_21
+        cdf:allocatedTo ctx:Thermal
+        cdf:constrains components:ThermalSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 7.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 12"
+    ]
+
+    @rdfs:label "PILOT1-MechEQ-1"
+    instance MechEQ_1 : cdf:SubsystemRequirement [
+        base:expression "The Reliability of satellite Mechanisms shall be more than 0.997950372 over the satellite's 5-year mission lifetime."
+        cdf:sourceId "PILOT1-MechEQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:MechanismsSubsystem
+        cdf:budgetKind "Reliability"
+        cdf:limitValue 0.997950372
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 2"
+    ]
+
+    @rdfs:label "PILOT1-MechEQ-1"
+    instance MechEQ_1_Mass : cdf:SubsystemRequirement [
+        base:expression "the mechanism subsystem mass shall be no more than 9.5 kg (TBR)"
+        cdf:sourceId "PILOT1-MechEQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-13"
+        req:derivedFrom sysreqs:SYSREQ_13
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:MechanismsSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 9.5
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 3"
+    ]
+
+    @rdfs:label "PILOT1-MechEQ-2"
+    instance MechEQ_2 : cdf:SubsystemRequirement [
+        base:expression "the mechanism subsystem shall be fully deployed with 10 sec (TBR)"
+        cdf:sourceId "PILOT1-MechEQ-2"
+        cdf:allocatedTo ctx:Structures
+        cdf:constrains components:MechanismsSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ST&TH&Mech (2)', row 4"
+    ]
+
+    // ---------------- Sheet "Propulsion" ----------------
+
+    @rdfs:label "PILOT1-PropREQ-1"
+    instance PropREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The propulsion system shall be capable to hold the satellite altitude for continuous 5 years"
+        cdf:sourceId "PILOT1-PropREQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Propulsion
+        cdf:constrains components:PropulsionSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Propulsion', row 2"
+    ]
+
+    @rdfs:label "PILOT1-PropREQ-2"
+    instance PropREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The propulsion system shall consume power not more than 56 W"
+        cdf:sourceId "PILOT1-PropREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-10"
+        req:derivedFrom sysreqs:SYSREQ_10
+        cdf:allocatedTo ctx:Propulsion
+        cdf:constrains components:PropulsionSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 56.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Propulsion', row 3"
+    ]
+
+    @rdfs:label "PILOT1-PropREQ-3"
+    instance PropREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The propulsion system mass shall be not more than 14 kg, including tanks and propellant."
+        cdf:sourceId "PILOT1-PropREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-22"
+        req:derivedFrom sysreqs:SYSREQ_22
+        cdf:allocatedTo ctx:Propulsion
+        cdf:constrains components:PropulsionSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Propulsion', row 4"
+    ]
+
+    // ---------------- Sheet "ADCS" ----------------
+
+    @rdfs:label "PILOT1-ADCSREQ-1"
+    instance ADCSREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The ADCS Subsystem shall be operate funcationally for at least continous 5 years"
+        cdf:sourceId "PILOT1-ADCSREQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:AttitudeControl
+        cdf:constrains components:AOCSSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ADCS', row 2"
+    ]
+
+    @rdfs:label "PILOT1-ADCSREQ-2"
+    instance ADCSREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The ADCS subsystem shall operate with power consumption not more than 35 W"
+        cdf:sourceId "PILOT1-ADCSREQ-2"
+        cdf:sourceTrace "PILOT1-SYSREQ-4"
+        req:derivedFrom sysreqs:SYSREQ_4
+        cdf:allocatedTo ctx:AttitudeControl
+        cdf:constrains components:AOCSSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 35.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ADCS', row 3"
+    ]
+
+    @rdfs:label "PILOT1-ADCSREQ-3"
+    instance ADCSREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The ADCS subsystem shall has mas not more than 70Kg."
+        cdf:sourceId "PILOT1-ADCSREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-16"
+        req:derivedFrom sysreqs:SYSREQ_16
+        cdf:allocatedTo ctx:AttitudeControl
+        cdf:constrains components:AOCSSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 70.0
+        cdf:limitSense "AtMost"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ADCS', row 4"
+    ]
+
+    @rdfs:label "PILOT1-ADCSREQ-4"
+    instance ADCSREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The ADCS subsystem shall has slew rate enough hop between different operatio modes within resonable time (600 second) ."
+        cdf:sourceId "PILOT1-ADCSREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-34"
+        req:derivedFrom sysreqs:SYSREQ_34
+        cdf:allocatedTo ctx:AttitudeControl
+        cdf:constrains components:AOCSSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'ADCS', row 5"
+    ]
+
+    // ---------------- Sheet "Power" ----------------
+
+    @rdfs:label "PILOT1-PWRREQ-1"
+    instance PWRREQ_1 : cdf:SubsystemRequirement [
+        base:expression "The power budget calculations and compnent capacity shall be based on the state of the power elements by the end of the 5 years"
+        cdf:sourceId "PILOT1-PWRREQ-1"
+        cdf:sourceTrace "PILOT1-SYSREQ-1"
+        req:derivedFrom sysreqs:SYSREQ_1
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PowerSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 2"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-2"
+    instance PWRREQ_2 : cdf:SubsystemRequirement [
+        base:expression "The Power power subsystem shall maintain all required funcationality throughout 5-year missionlifetime"
+        cdf:sourceId "PILOT1-PWRREQ-2"
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PowerSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 3"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-3"
+    instance PWRREQ_3 : cdf:SubsystemRequirement [
+        base:expression "The solar panels shall be able to supply the satellite by at least 350W by the end of the 5 years"
+        cdf:sourceId "PILOT1-PWRREQ-3"
+        cdf:sourceTrace "PILOT1-SYSREQ-2"
+        req:derivedFrom sysreqs:SYSREQ_2
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:AgriculturalSatellite
+        cdf:budgetKind "Power"
+        cdf:limitValue 350.0
+        cdf:limitSense "AtLeast"
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 4"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-4"
+    instance PWRREQ_4 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall be able to supply the payload subsystem with 105 W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-4"
+        cdf:sourceTrace "PILOT1-SYSREQ-3"
+        req:derivedFrom sysreqs:SYSREQ_3
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PayloadSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 105.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 5"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-5"
+    instance PWRREQ_5 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall be able to supply the ADCS subsystem with 35 W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-5"
+        cdf:sourceTrace "PILOT1-SYSREQ-4"
+        req:derivedFrom sysreqs:SYSREQ_4
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:AOCSSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 35.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 6"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-6"
+    instance PWRREQ_6 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem consumption shall be less than 28W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-6"
+        cdf:sourceTrace "PILOT1-SYSREQ-5"
+        req:derivedFrom sysreqs:SYSREQ_5
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PowerSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 28.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 7"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-7"
+    instance PWRREQ_7 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall be able to supply the TT&C subsystem with 28 W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-7"
+        cdf:sourceTrace "PILOT1-SYSREQ-6"
+        req:derivedFrom sysreqs:SYSREQ_6
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:CommunicationSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 28.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 8"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-8"
+    instance PWRREQ_8 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall be able to supply the DTS subsystem with 35 W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-8"
+        cdf:sourceTrace "PILOT1-SYSREQ-7"
+        req:derivedFrom sysreqs:SYSREQ_7
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:DTSSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 35.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 9"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-9"
+    instance PWRREQ_9 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall be able to supply the OBC subsystem with 21 W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-9"
+        cdf:sourceTrace "PILOT1-SYSREQ-8"
+        req:derivedFrom sysreqs:SYSREQ_8
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:OBDHSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 21.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 10"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-10"
+    instance PWRREQ_10 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall be able to supply the GNSS_RX subsystem with 7 W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-10"
+        cdf:sourceTrace "PILOT1-SYSREQ-9"
+        req:derivedFrom sysreqs:SYSREQ_9
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:GNSSSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 7.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 11"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-11"
+    instance PWRREQ_11 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall be able to supply the propulsion subsystem with 56 W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-11"
+        cdf:sourceTrace "PILOT1-SYSREQ-10"
+        req:derivedFrom sysreqs:SYSREQ_10
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PropulsionSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 56.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 12"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-12"
+    instance PWRREQ_12 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall be able to supply the thermal subsystem with 21 W with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-12"
+        cdf:sourceTrace "PILOT1-SYSREQ-11"
+        req:derivedFrom sysreqs:SYSREQ_11
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:ThermalSubsystem
+        cdf:budgetKind "Power"
+        cdf:limitValue 21.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 13"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-13"
+    instance PWRREQ_13 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem mass shall be less than 49Kg with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-13"
+        cdf:sourceTrace "PILOT1-SYSREQ-17"
+        req:derivedFrom sysreqs:SYSREQ_17
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PowerSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 49.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 14"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-14"
+    instance PWRREQ_14 : cdf:SubsystemRequirement [
+        base:expression "The harness weight shall be less than 14 kg with margin 5%"
+        cdf:sourceId "PILOT1-PWRREQ-14"
+        cdf:sourceTrace "PILOT1-SYSREQ-25"
+        req:derivedFrom sysreqs:SYSREQ_25
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:HarnessSubsystem
+        cdf:budgetKind "Mass"
+        cdf:limitValue 14.0
+        cdf:limitSense "AtMost"
+        cdf:margin 0.05
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 15"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-15"
+    instance PWRREQ_15 : cdf:SubsystemRequirement [
+        base:expression "The satellite power sub system shall be contrallable via CAN bus interface"
+        cdf:sourceId "PILOT1-PWRREQ-15"
+        cdf:sourceTrace "PILOT1-SYSREQ-26"
+        req:derivedFrom sysreqs:SYSREQ_26
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PowerSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 16"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-16"
+    instance PWRREQ_16 : cdf:SubsystemRequirement [
+        base:expression "The satellite power sub system shall be contrallable through CAN bus operating at 500kbps"
+        cdf:sourceId "PILOT1-PWRREQ-16"
+        cdf:sourceTrace "PILOT1-SYSREQ-27"
+        req:derivedFrom sysreqs:SYSREQ_27
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PowerSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 17"
+    ]
+
+    @rdfs:label "PILOT1-PWRREQ-17"
+    instance PWRREQ_17 : cdf:SubsystemRequirement [
+        base:expression "The power subsystem shall provide sufficient power for all mission phases in the spcific sun-sunchronous LOW EARTH ORBIT"
+        cdf:sourceId "PILOT1-PWRREQ-17"
+        cdf:sourceTrace "PILOT1-SYSREQ-31"
+        req:derivedFrom sysreqs:SYSREQ_31
+        cdf:allocatedTo ctx:Power
+        cdf:constrains components:PowerSubsystem
+        cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Power', row 18"
+    ]
+
+}

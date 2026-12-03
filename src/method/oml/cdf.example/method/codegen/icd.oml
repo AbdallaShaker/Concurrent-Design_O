@@ -1,5 +1,5 @@
 @dc:title "Interface Control Document generator"
-@dc:description "Generates an Interface Control Document (ICD) in Markdown for every top-level system: product breakdown by subsystem, part ownership and mass, ports, the interface table with discipline coordination status, and open interface points."
+@dc:description "Generates an Interface Control Document (ICD) in Markdown for every top-level system: product breakdown by subsystem with part ownership, mass and the allocations set by the budget requirements, ports, the interface table with protocol, specifying requirements and discipline coordination status, and open interface points."
 description <https://cdf.example/method/codegen/icd#> as icd {
 
     uses <http://purl.org/dc/elements/1.1/> as dc
@@ -14,6 +14,7 @@ description <https://cdf.example/method/codegen/icd#> as icd {
             PREFIX base: <https://www.modelware.io/sierra/base#>
             PREFIX component: <https://www.modelware.io/sierra/component#>
             PREFIX cdf: <https://www.modelware.io/sierra/cdf#>
+            PREFIX req: <https://www.modelware.io/sierra/requirements#>
             PREFIX icd: <https://cdf.example/method/codegen/icd#>
 
             CONSTRUCT {
@@ -35,6 +36,13 @@ description <https://cdf.example/method/codegen/icd#> as icd {
 
                 ?sub icd:totalMass ?subTotal ;
                     icd:weighedParts ?subWeighed .
+
+                ?system icd:massLimit ?sysMassLimit ;
+                    icd:massAllocated ?sysMassAllocated .
+
+                ?sub icd:massAllocation ?subMassAlloc ;
+                    icd:powerAllocation ?subPowerAlloc ;
+                    icd:reliabilityTarget ?subRelTarget .
 
                 ?sub icd:name ?subName ;
                     icd:description ?subDesc ;
@@ -58,6 +66,8 @@ description <https://cdf.example/method/codegen/icd#> as icd {
                     icd:fromDiscipline ?srcDiscName ;
                     icd:toDiscipline ?tgtDiscName ;
                     icd:item ?itemName ;
+                    icd:protocol ?protocol ;
+                    icd:spec ?specId ;
                     icd:status ?status .
 
                 ?openPort icd:name ?openPortName ;
@@ -104,10 +114,13 @@ description <https://cdf.example/method/codegen/icd#> as icd {
                         }
                     }
                 } UNION {
-                    # Interfaces: every connection between parts of this system
+                    # Interfaces: every connection with at least one end in this system
+                    # (internal interfaces and the links to other systems, such as the ground)
                     ?conn a component:Connection ; oml:hasSource ?src ; oml:hasTarget ?tgt .
                     ?srcPart component:hasPort ?src . ?tgtPart component:hasPort ?tgt .
-                    ?system base:contains+ ?srcPart .
+                    { ?system base:contains+ ?srcPart } UNION { ?system base:contains+ ?tgtPart }
+                    OPTIONAL { ?conn cdf:protocol ?protocol }
+                    OPTIONAL { ?conn cdf:specifiedBy/cdf:sourceId ?specId }
                     BIND(REPLACE(STR(?conn), "^.*[#/]", "") AS ?connName)
                     BIND(REPLACE(STR(?src), "^.*[#/]", "") AS ?srcName)
                     BIND(REPLACE(STR(?tgt), "^.*[#/]", "") AS ?tgtName)
@@ -166,6 +179,31 @@ description <https://cdf.example/method/codegen/icd#> as icd {
                     }
                     BIND(CONCAT(STR(?sysKg), " kg") AS ?sysTotal)
                 } UNION {
+                    # Allocations of each subsystem, read from the budget requirements
+                    ?system base:contains ?sub .
+                    {
+                        ?ma a cdf:SystemRequirement ; cdf:budgetKind "Mass" ; cdf:limitSense "AtMost" ; cdf:constrains ?sub ; cdf:limitValue ?mv .
+                        BIND(CONCAT("at most ", STR(?mv), " kg") AS ?subMassAlloc)
+                    } UNION {
+                        ?pa a cdf:SystemRequirement ; cdf:budgetKind "Power" ; cdf:limitSense "AtMost" ; cdf:constrains ?sub ; cdf:limitValue ?pv .
+                        BIND(CONCAT("at most ", STR(?pv), " W") AS ?subPowerAlloc)
+                    } UNION {
+                        ?ra cdf:budgetKind "Reliability" ; cdf:constrains ?sub ; cdf:limitValue ?rv ; req:derivedFrom ?top ; cdf:allocatedTo ?owner .
+                        ?top a cdf:SystemRequirement ; cdf:budgetKind "Reliability" ; cdf:constrains ?system ; cdf:allocatedTo ?owner .
+                        BIND(CONCAT("at least ", STR(?rv)) AS ?subRelTarget)
+                    }
+                } UNION {
+                    # Mass limit of the whole system and the sum of the subsystem allocations
+                    ?cap a cdf:SystemRequirement ; cdf:budgetKind "Mass" ; cdf:constrains ?system ; cdf:limitValue ?capKg .
+                    {
+                        SELECT ?system (SUM(?av) AS ?allocKg) WHERE {
+                            ?system base:contains ?allocSub .
+                            ?alloc a cdf:SystemRequirement ; cdf:budgetKind "Mass" ; cdf:limitSense "AtMost" ; cdf:constrains ?allocSub ; cdf:limitValue ?av .
+                        } GROUP BY ?system
+                    }
+                    BIND(CONCAT(STR(?capKg), " kg") AS ?sysMassLimit)
+                    BIND(CONCAT(STR(?allocKg), " kg") AS ?sysMassAllocated)
+                } UNION {
                     # Open points: elements nobody is responsible for
                     ?system base:contains+ ?unowned .
                     FILTER NOT EXISTS { ?unowned cdf:responsibleDiscipline ?any }
@@ -180,9 +218,9 @@ description <https://cdf.example/method/codegen/icd#> as icd {
     instance IcdTemplate : codegen:Template [
         codegen:body """
             {%- set sys = object(file, "codegen:root") -%}
-            {%- set subsystems = objects(sys, "icd:subsystem") -%}
-            {%- set connections = objects(sys, "icd:connection") -%}
-            {%- set openPorts = objects(sys, "icd:openPort") -%}
+            {%- set subsystems = objects(sys, "icd:subsystem") | sort -%}
+            {%- set connections = objects(sys, "icd:connection") | sort -%}
+            {%- set openPorts = objects(sys, "icd:openPort") | sort -%}
             {%- set unowned = objects(sys, "icd:unowned") -%}
             # Interface Control Document: {{ object(sys, "icd:name") }}
 
@@ -193,6 +231,10 @@ description <https://cdf.example/method/codegen/icd#> as icd {
             | Subsystems | Parts | Total mass | Interfaces | Open ports | Elements without an owner |
             | --- | --- | --- | --- | --- | --- |
             | {{ subsystems | length }} | {{ objects(sys, "icd:anyPart") | length }} | {{ object(sys, "icd:totalMass") or "not entered" }} ({{ object(sys, "icd:weighedParts") or 0 }} of {{ objects(sys, "icd:anyPart") | length }} parts weighed) | {{ connections | length }} | {{ openPorts | length }} | {{ unowned | length }} |
+            {%- if object(sys, "icd:massLimit") %}
+
+            Mass limit: **{{ object(sys, "icd:massLimit") }}**, of which **{{ object(sys, "icd:massAllocated") }}** is allocated to the subsystems by the system requirements.
+            {%- endif %}
 
             ## 1. Product breakdown
 
@@ -206,11 +248,14 @@ description <https://cdf.example/method/codegen/icd#> as icd {
             {%- endif %}
 
             Responsible discipline: **{{ object(sub, "icd:discipline") or "unassigned" }}**. Subsystem mass: **{{ object(sub, "icd:totalMass") or "not entered" }}** ({{ object(sub, "icd:weighedParts") or 0 }} of {{ objects(sub, "icd:part") | length }} parts weighed).
+            {%- if object(sub, "icd:massAllocation") or object(sub, "icd:powerAllocation") or object(sub, "icd:reliabilityTarget") %}
+            Allocated by the requirements: mass {{ object(sub, "icd:massAllocation") or "not allocated" }}, power {{ object(sub, "icd:powerAllocation") or "not allocated" }}, reliability {{ object(sub, "icd:reliabilityTarget") or "not allocated" }}.
+            {%- endif %}
 
             | Part | Responsible discipline | Mass | Ports |
             | --- | --- | --- | --- |
-            {%- for part in objects(sub, "icd:part") %}
-            | {{ object(part, "icd:name") }} | {{ object(part, "icd:discipline") or "unassigned" }} | {{ object(part, "icd:mass") or "not entered" }} | {% for port in objects(part, "icd:port") %}{{ object(port, "icd:name") }} ({{ object(port, "icd:direction") or "?" }}){% if not loop.last %}, {% endif %}{% else %}none{% endfor %} |
+            {%- for part in objects(sub, "icd:part") | sort %}
+            | {{ object(part, "icd:name") }} | {{ object(part, "icd:discipline") or "unassigned" }} | {{ object(part, "icd:mass") or "not entered" }} | {% for port in objects(part, "icd:port") | sort %}{{ object(port, "icd:name") }} ({{ object(port, "icd:direction") or "?" }}){% if not loop.last %}, {% endif %}{% else %}none{% endfor %} |
             {%- else %}
             | (no parts yet) | | | |
             {%- endfor %}
@@ -218,12 +263,12 @@ description <https://cdf.example/method/codegen/icd#> as icd {
 
             ## 2. Interfaces
 
-            | Interface | From (port, part, discipline) | To (port, part, discipline) | Carries | Coordination |
-            | --- | --- | --- | --- | --- |
+            | Interface | From (port, part, discipline) | To (port, part, discipline) | Carries | Protocol | Specified by | Coordination |
+            | --- | --- | --- | --- | --- | --- | --- |
             {%- for c in connections %}
-            | {{ object(c, "icd:name") }} | {{ object(c, "icd:fromPort") }}, {{ object(c, "icd:fromPart") }}, {{ object(c, "icd:fromDiscipline") }} | {{ object(c, "icd:toPort") }}, {{ object(c, "icd:toPart") }}, {{ object(c, "icd:toDiscipline") }} | {{ object(c, "icd:item") }} | {{ object(c, "icd:status") }} |
+            | {{ object(c, "icd:name") }} | {{ object(c, "icd:fromPort") }}, {{ object(c, "icd:fromPart") }}, {{ object(c, "icd:fromDiscipline") }} | {{ object(c, "icd:toPort") }}, {{ object(c, "icd:toPart") }}, {{ object(c, "icd:toDiscipline") }} | {{ object(c, "icd:item") }} | {{ object(c, "icd:protocol") or "not specified" }} | {% for s in objects(c, "icd:spec") | sort %}{{ s }}{% if not loop.last %}, {% endif %}{% else %}none{% endfor %} | {{ object(c, "icd:status") }} |
             {%- else %}
-            | (no interfaces yet) | | | | |
+            | (no interfaces yet) | | | | | | |
             {%- endfor %}
 
             "No recorded exchange" means the two disciplines are connected in hardware but no data exchange between their activities is on record yet.
@@ -238,6 +283,8 @@ description <https://cdf.example/method/codegen/icd#> as icd {
             {%- endfor %}
             {%- for c in connections %}{% if object(c, "icd:status") == "No recorded exchange" or object(c, "icd:status") == "Owner missing" %}
             - Interface **{{ object(c, "icd:name") }}**: {{ object(c, "icd:status") | lower }}.
+            {%- endif %}{% if not (objects(c, "icd:spec") | length) %}
+            - Interface **{{ object(c, "icd:name") }}** is not specified by any requirement.
             {%- endif %}{% endfor %}
             {%- if not (openPorts | length) and not (unowned | length) %}
             - No open ports and no unowned elements.

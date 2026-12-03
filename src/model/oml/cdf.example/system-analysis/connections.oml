@@ -1,12 +1,15 @@
 @dc:title "CDF Satellite Connections"
-@dc:description "Ports of the physical parts and the connections between them. The reference study starts with the payload data chain and the camera power feed; add the rest of the interfaces as the design matures."
+@dc:description "Ports of the physical parts and the connections between them, as the PILOT1 requirements define them: the LVDS image link, the RS422 and CAN control buses, the GNSS time pulse, the S-band and X-band radio links and the power bus. Each connection names its protocol and the requirements that specify it."
 
 description <https://cdf.example/system-analysis/connections#> as connections {
     uses <http://purl.org/dc/elements/1.1/> as dc
     uses <http://www.w3.org/2000/01/rdf-schema#> as rdfs
     uses <https://www.modelware.io/sierra/base#> as base
     uses <https://www.modelware.io/sierra/component#> as component
+    uses <https://www.modelware.io/sierra/cdf#> as cdf
     extends <https://cdf.example/system-analysis/components#> as components
+    extends <https://cdf.example/system-analysis/system-requirements#> as sysreqs
+    extends <https://cdf.example/system-analysis/subsystem-requirements#> as subreqs
 
     // ---------------- Ports ----------------
 
@@ -19,98 +22,398 @@ description <https://cdf.example/system-analysis/connections#> as connections {
 
     ref instance components:PayloadDataProcessor [
         component:hasPort Processor.Data_In
-        component:hasPort Processor.Data_Out
+        component:hasPort Processor.LVDS_Out
+        component:hasPort Processor.RS422_In
     ]
     instance Processor.Data_In : component:Port [ component:direction "In" ]
-    instance Processor.Data_Out : component:Port [ component:direction "Out" ]
+    instance Processor.LVDS_Out : component:Port [ component:direction "Out" ]
+    instance Processor.RS422_In : component:Port [ component:direction "In" ]
 
     ref instance components:OnBoardComputer [
-        component:hasPort OBC.Data_In
-        component:hasPort OBC.Data_Out
+        component:hasPort OBC.CAN_Out
+        component:hasPort OBC.RS422_Out
+        component:hasPort OBC.PPS_In
+        component:hasPort OBC.Power_In
     ]
-    instance OBC.Data_In : component:Port [ component:direction "In" ]
-    instance OBC.Data_Out : component:Port [ component:direction "Out" ]
+    instance OBC.CAN_Out : component:Port [ component:direction "Out" ]
+    instance OBC.RS422_Out : component:Port [ component:direction "Out" ]
+    instance OBC.PPS_In : component:Port [ component:direction "In" ]
+    instance OBC.Power_In : component:Port [ component:direction "In" ]
 
     ref instance components:Transceiver [
-        component:hasPort Transceiver.Data_In
+        component:hasPort Transceiver.CAN_In
         component:hasPort Transceiver.RF_Out
+        component:hasPort Transceiver.RF_In
+        component:hasPort Transceiver.Power_In
     ]
-    instance Transceiver.Data_In : component:Port [ component:direction "In" ]
+    instance Transceiver.CAN_In : component:Port [ component:direction "In" ]
     instance Transceiver.RF_Out : component:Port [ component:direction "Out" ]
+    instance Transceiver.RF_In : component:Port [ component:direction "In" ]
+    instance Transceiver.Power_In : component:Port [ component:direction "In" ]
 
     ref instance components:CommunicationAntenna [
-        component:hasPort Antenna.RF_In
+        component:hasPort SAntenna.RF_In
+        component:hasPort SAntenna.RF_Out
+        component:hasPort SAntenna.Downlink_Out
+        component:hasPort SAntenna.Uplink_In
     ]
-    instance Antenna.RF_In : component:Port [ component:direction "In" ]
+    instance SAntenna.RF_In : component:Port [ component:direction "In" ]
+    instance SAntenna.RF_Out : component:Port [ component:direction "Out" ]
+    instance SAntenna.Downlink_Out : component:Port [ component:direction "Out" ]
+    instance SAntenna.Uplink_In : component:Port [ component:direction "In" ]
+
+    ref instance components:XBandTransmitter [
+        component:hasPort XTransmitter.LVDS_In
+        component:hasPort XTransmitter.RS422_In
+        component:hasPort XTransmitter.RF_Out
+        component:hasPort XTransmitter.Power_In
+    ]
+    instance XTransmitter.LVDS_In : component:Port [ component:direction "In" ]
+    instance XTransmitter.RS422_In : component:Port [ component:direction "In" ]
+    instance XTransmitter.RF_Out : component:Port [ component:direction "Out" ]
+    instance XTransmitter.Power_In : component:Port [ component:direction "In" ]
+
+    ref instance components:XBandAntenna [
+        component:hasPort XAntenna.RF_In
+        component:hasPort XAntenna.Downlink_Out
+    ]
+    instance XAntenna.RF_In : component:Port [ component:direction "In" ]
+    instance XAntenna.Downlink_Out : component:Port [ component:direction "Out" ]
+
+    ref instance components:GNSSReceiver [
+        component:hasPort GNSS.RF_In
+        component:hasPort GNSS.CAN_In
+        component:hasPort GNSS.PPS_Out
+        component:hasPort GNSS.Power_In
+    ]
+    instance GNSS.RF_In : component:Port [ component:direction "In" ]
+    instance GNSS.CAN_In : component:Port [ component:direction "In" ]
+    instance GNSS.PPS_Out : component:Port [ component:direction "Out" ]
+    instance GNSS.Power_In : component:Port [ component:direction "In" ]
+
+    ref instance components:GNSSAntenna [
+        component:hasPort GNSSAntenna.RF_Out
+    ]
+    instance GNSSAntenna.RF_Out : component:Port [ component:direction "Out" ]
+
+    ref instance components:SolarArray [
+        component:hasPort Solar.Power_Out
+    ]
+    instance Solar.Power_Out : component:Port [ component:direction "Out" ]
 
     ref instance components:BatteryUnit [
         component:hasPort Battery.Power_Out
     ]
     instance Battery.Power_Out : component:Port [ component:direction "Out" ]
 
-    // Star tracker output exists but no consumer is modeled yet (AOCS has no
-    // responsible discipline). The dashboard reports it as an unconnected port.
+    ref instance components:PowerConditioningUnit [
+        component:hasPort PCDU.Solar_In
+        component:hasPort PCDU.Battery_In
+        component:hasPort PCDU.CAN_In
+        component:hasPort PCDU.Bus_Out
+    ]
+    instance PCDU.Solar_In : component:Port [ component:direction "In" ]
+    instance PCDU.Battery_In : component:Port [ component:direction "In" ]
+    instance PCDU.CAN_In : component:Port [ component:direction "In" ]
+    instance PCDU.Bus_Out : component:Port [ component:direction "Out" ]
+
+    ref instance components:PropulsionModule [
+        component:hasPort Propulsion.Power_In
+    ]
+    instance Propulsion.Power_In : component:Port [ component:direction "In" ]
+
+    ref instance components:Heaters [
+        component:hasPort Heaters.Power_In
+    ]
+    instance Heaters.Power_In : component:Port [ component:direction "In" ]
+
+    // The requirements give the ADCS no data interface yet, so the star tracker
+    // output stays unconnected and the dashboards list it as an open point.
     ref instance components:StarTracker [
         component:hasPort StarTracker.Attitude_Out
     ]
     instance StarTracker.Attitude_Out : component:Port [ component:direction "Out" ]
 
+    ref instance components:SBandGroundTerminal [
+        component:hasPort SGround.Uplink_Out
+        component:hasPort SGround.Downlink_In
+    ]
+    instance SGround.Uplink_Out : component:Port [ component:direction "Out" ]
+    instance SGround.Downlink_In : component:Port [ component:direction "In" ]
+
+    ref instance components:XBandGroundTerminal [
+        component:hasPort XGround.Downlink_In
+    ]
+    instance XGround.Downlink_In : component:Port [ component:direction "In" ]
+
     // ---------------- Transferred items ----------------
 
     @rdfs:label "Raw image data"
-    instance RawImageData : component:Signal [
-        base:description "Uncompressed multispectral image lines."
-    ]
+    instance RawImageData : component:Signal [ base:description "Uncompressed RGB image lines." ]
 
-    @rdfs:label "Processed image data"
-    instance ProcessedImageData : component:Signal [
-        base:description "Compressed, formatted image products."
-    ]
+    @rdfs:label "Image data"
+    instance ProcessedImageData : component:Signal [ base:description "Formatted image data sent to the DTS for downlink." ]
 
-    @rdfs:label "Downlink frames"
-    instance DownlinkFrames : component:Signal [
-        base:description "Stored payload data packaged for downlink."
-    ]
+    @rdfs:label "Payload commands"
+    instance PayloadCommands : component:Signal [ base:description "Commands from the OBC to the payload." ]
 
-    @rdfs:label "RF signal"
-    instance RFSignal : component:Energy [
-        base:description "Modulated radio-frequency signal."
-    ]
+    @rdfs:label "DTS commands"
+    instance DTSCommands : component:Signal [ base:description "Commands from the OBC to the data transmission subsystem." ]
+
+    @rdfs:label "CAN bus traffic"
+    instance CANTraffic : component:Signal [ base:description "Commands and housekeeping telemetry on the shared CAN bus." ]
+
+    @rdfs:label "Time pulse"
+    instance TimeSync : component:Signal [ base:description "GNSS synchronisation and pulse per second for the on-board time." ]
+
+    @rdfs:label "GNSS signals"
+    instance GNSSSignals : component:Signal [ base:description "L1 navigation signals received from the GNSS constellations." ]
+
+    @rdfs:label "S-band RF"
+    instance SBandRF : component:Energy [ base:description "Modulated S-band signal between transceiver and antenna." ]
+
+    @rdfs:label "X-band RF"
+    instance XBandRF : component:Energy [ base:description "Modulated X-band signal between transmitter and antenna." ]
+
+    @rdfs:label "Telemetry"
+    instance Telemetry : component:Signal [ base:description "Housekeeping telemetry sent to the ground control station." ]
+
+    @rdfs:label "Telecommands"
+    instance Telecommands : component:Signal [ base:description "Authenticated and encrypted commands from the ground control station." ]
+
+    @rdfs:label "Payload imagery"
+    instance PayloadImagery : component:Signal [ base:description "Image data downlinked to the data reception station." ]
+
+    @rdfs:label "Solar power"
+    instance SolarPower : component:Energy [ base:description "Unregulated power from the solar array." ]
+
+    @rdfs:label "Battery power"
+    instance BatteryPower : component:Energy [ base:description "Stored power for eclipse operation." ]
 
     @rdfs:label "Regulated power"
-    instance RegulatedPower : component:Energy [
-        base:description "Regulated bus power."
-    ]
+    instance RegulatedPower : component:Energy [ base:description "Power switched to a load by the PCDU." ]
 
-    // ---------------- Connections ----------------
+    // ---------------- Payload data and control ----------------
 
     relation instance Camera_to_Processor : component:Connection [
         from Camera.Data_Out
         to Processor.Data_In
         component:transfers RawImageData
+        cdf:protocol "Internal payload link"
     ]
 
-    relation instance Processor_to_OBC : component:Connection [
-        from Processor.Data_Out
-        to OBC.Data_In
+    relation instance Processor_to_DTS : component:Connection [
+        from Processor.LVDS_Out
+        to XTransmitter.LVDS_In
         component:transfers ProcessedImageData
+        cdf:protocol "LVDS"
+        cdf:specifiedBy sysreqs:SYSREQ_48
+        cdf:specifiedBy sysreqs:SYSREQ_62
+        cdf:specifiedBy subreqs:PAYREQ_16
+        cdf:specifiedBy subreqs:DTSREQ_4
     ]
 
-    relation instance OBC_to_Transceiver : component:Connection [
-        from OBC.Data_Out
-        to Transceiver.Data_In
-        component:transfers DownlinkFrames
+    relation instance OBC_to_Payload : component:Connection [
+        from OBC.RS422_Out
+        to Processor.RS422_In
+        component:transfers PayloadCommands
+        cdf:protocol "RS422"
+        cdf:specifiedBy sysreqs:SYSREQ_47
+        cdf:specifiedBy subreqs:PAYREQ_15
     ]
+
+    relation instance OBC_to_DTS : component:Connection [
+        from OBC.RS422_Out
+        to XTransmitter.RS422_In
+        component:transfers DTSCommands
+        cdf:protocol "RS422"
+        cdf:specifiedBy subreqs:DTSREQ_10
+    ]
+
+    // ---------------- CAN bus and time ----------------
+
+    relation instance OBC_to_TTC : component:Connection [
+        from OBC.CAN_Out
+        to Transceiver.CAN_In
+        component:transfers CANTraffic
+        cdf:protocol "CAN, 500 kbps"
+        cdf:specifiedBy sysreqs:SYSREQ_26
+        cdf:specifiedBy sysreqs:SYSREQ_27
+        cdf:specifiedBy subreqs:TTCREQ_13
+        cdf:specifiedBy subreqs:TTCREQ_14
+    ]
+
+    relation instance OBC_to_GNSS : component:Connection [
+        from OBC.CAN_Out
+        to GNSS.CAN_In
+        component:transfers CANTraffic
+        cdf:protocol "CAN, 500 kbps"
+        cdf:specifiedBy subreqs:GNSSREQ_5
+        cdf:specifiedBy subreqs:GNSSREQ_6
+    ]
+
+    relation instance OBC_to_PCDU : component:Connection [
+        from OBC.CAN_Out
+        to PCDU.CAN_In
+        component:transfers CANTraffic
+        cdf:protocol "CAN, 500 kbps"
+        cdf:specifiedBy subreqs:PWRREQ_15
+        cdf:specifiedBy subreqs:PWRREQ_16
+        cdf:specifiedBy subreqs:OBCREQ_15
+    ]
+
+    relation instance GNSS_to_OBC : component:Connection [
+        from GNSS.PPS_Out
+        to OBC.PPS_In
+        component:transfers TimeSync
+        cdf:protocol "RS485 differential, pulse per second"
+        cdf:specifiedBy subreqs:OBCREQ_14
+    ]
+
+    relation instance GNSSAntenna_to_Receiver : component:Connection [
+        from GNSSAntenna.RF_Out
+        to GNSS.RF_In
+        component:transfers GNSSSignals
+        cdf:protocol "L1, 1575.42 MHz, RHCP"
+        cdf:specifiedBy sysreqs:SYSREQ_61
+        cdf:specifiedBy subreqs:GNSSREQ_3
+        cdf:specifiedBy subreqs:GNSSREQ_4
+    ]
+
+    // ---------------- Radio links ----------------
 
     relation instance Transceiver_to_Antenna : component:Connection [
         from Transceiver.RF_Out
-        to Antenna.RF_In
-        component:transfers RFSignal
+        to SAntenna.RF_In
+        component:transfers SBandRF
+        cdf:protocol "S-band downlink, 2200 to 2290 MHz"
+        cdf:specifiedBy subreqs:TTCREQ_3
     ]
 
-    relation instance Battery_to_Camera : component:Connection [
+    relation instance Antenna_to_Transceiver : component:Connection [
+        from SAntenna.RF_Out
+        to Transceiver.RF_In
+        component:transfers SBandRF
+        cdf:protocol "S-band uplink, 2025 to 2110 MHz"
+        cdf:specifiedBy subreqs:TTCREQ_7
+    ]
+
+    relation instance SBand_Downlink : component:Connection [
+        from SAntenna.Downlink_Out
+        to SGround.Downlink_In
+        component:transfers Telemetry
+        cdf:protocol "S-band, CCSDS TM, LHCP"
+        cdf:specifiedBy sysreqs:SYSREQ_49
+        cdf:specifiedBy sysreqs:SYSREQ_51
+        cdf:specifiedBy sysreqs:SYSREQ_63
+        cdf:specifiedBy sysreqs:SYSREQ_65
+    ]
+
+    relation instance SBand_Uplink : component:Connection [
+        from SGround.Uplink_Out
+        to SAntenna.Uplink_In
+        component:transfers Telecommands
+        cdf:protocol "S-band, CCSDS TC, authenticated and encrypted"
+        cdf:specifiedBy sysreqs:SYSREQ_63
+        cdf:specifiedBy sysreqs:SYSREQ_65
+        cdf:specifiedBy sysreqs:SYSREQ_68
+        cdf:specifiedBy sysreqs:SYSREQ_69
+    ]
+
+    relation instance Transmitter_to_XAntenna : component:Connection [
+        from XTransmitter.RF_Out
+        to XAntenna.RF_In
+        component:transfers XBandRF
+        cdf:protocol "X-band, 8025 to 8400 MHz"
+        cdf:specifiedBy subreqs:DTSREQ_5
+    ]
+
+    relation instance XBand_Downlink : component:Connection [
+        from XAntenna.Downlink_Out
+        to XGround.Downlink_In
+        component:transfers PayloadImagery
+        cdf:protocol "X-band, CCSDS AOS, LHCP, at least 200 Mbps"
+        cdf:specifiedBy sysreqs:SYSREQ_50
+        cdf:specifiedBy sysreqs:SYSREQ_52
+        cdf:specifiedBy sysreqs:SYSREQ_64
+        cdf:specifiedBy sysreqs:SYSREQ_66
+        cdf:specifiedBy subreqs:DTSREQ_6
+    ]
+
+    // ---------------- Power ----------------
+
+    relation instance Solar_to_PCDU : component:Connection [
+        from Solar.Power_Out
+        to PCDU.Solar_In
+        component:transfers SolarPower
+        cdf:protocol "Unregulated solar array power"
+        cdf:specifiedBy sysreqs:SYSREQ_2
+    ]
+
+    relation instance Battery_to_PCDU : component:Connection [
         from Battery.Power_Out
+        to PCDU.Battery_In
+        component:transfers BatteryPower
+        cdf:protocol "Battery bus"
+    ]
+
+    relation instance PCDU_to_Camera : component:Connection [
+        from PCDU.Bus_Out
         to Camera.Power_In
         component:transfers RegulatedPower
+        cdf:protocol "Regulated bus, at most 105 W"
+        cdf:specifiedBy sysreqs:SYSREQ_3
+        cdf:specifiedBy subreqs:PWRREQ_4
+    ]
+
+    relation instance PCDU_to_OBC : component:Connection [
+        from PCDU.Bus_Out
+        to OBC.Power_In
+        component:transfers RegulatedPower
+        cdf:protocol "Regulated bus, at most 21 W, on at separation"
+        cdf:specifiedBy sysreqs:SYSREQ_8
+        cdf:specifiedBy subreqs:OBCREQ_10
+    ]
+
+    relation instance PCDU_to_TTC : component:Connection [
+        from PCDU.Bus_Out
+        to Transceiver.Power_In
+        component:transfers RegulatedPower
+        cdf:protocol "5 V (TBR)"
+        cdf:specifiedBy subreqs:TTCREQ_19
+    ]
+
+    relation instance PCDU_to_DTS : component:Connection [
+        from PCDU.Bus_Out
+        to XTransmitter.Power_In
+        component:transfers RegulatedPower
+        cdf:protocol "Unregulated 20 to 36 V (TBR)"
+        cdf:specifiedBy subreqs:DTSREQ_14
+    ]
+
+    relation instance PCDU_to_GNSS : component:Connection [
+        from PCDU.Bus_Out
+        to GNSS.Power_In
+        component:transfers RegulatedPower
+        cdf:protocol "Regulated bus, at most 7 W"
+        cdf:specifiedBy sysreqs:SYSREQ_9
+    ]
+
+    relation instance PCDU_to_Propulsion : component:Connection [
+        from PCDU.Bus_Out
+        to Propulsion.Power_In
+        component:transfers RegulatedPower
+        cdf:protocol "Regulated bus, at most 56 W"
+        cdf:specifiedBy sysreqs:SYSREQ_10
+        cdf:specifiedBy subreqs:PropREQ_2
+    ]
+
+    relation instance PCDU_to_Heaters : component:Connection [
+        from PCDU.Bus_Out
+        to Heaters.Power_In
+        component:transfers RegulatedPower
+        cdf:protocol "Switched heater lines, at most 21 W"
+        cdf:specifiedBy sysreqs:SYSREQ_11
+        cdf:specifiedBy subreqs:OBCREQ_11
     ]
 }

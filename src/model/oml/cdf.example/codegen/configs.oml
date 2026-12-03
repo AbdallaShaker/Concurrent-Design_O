@@ -6,10 +6,17 @@ description <https://cdf.example/codegen/configs#> as configs {
     uses <http://opencaesar.io/codegen#> as codegen
 
     extends <https://cdf.example/method/codegen/icd#> as icd
+    extends <https://cdf.example/method/codegen/reqspec#> as reqspec
 
     instance icdReference : codegen:Config [
         codegen:spec icd:IcdSpec
         codegen:context "https://cdf.example/mission-analysis/bundle"
         codegen:binding [ codegen:key "path" codegen:value "build/docs" ]
+    ]
+
+    instance requirementsReference : codegen:Config [
+        codegen:spec reqspec:RequirementsSpec
+        codegen:context "https://cdf.example/mission-analysis/bundle"
+        codegen:binding [ codegen:key "path" codegen:value "build/docs/requirements" ]
     ]
 }

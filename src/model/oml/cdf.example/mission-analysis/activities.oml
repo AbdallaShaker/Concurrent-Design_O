@@ -15,6 +15,7 @@ description <https://cdf.example/mission-analysis/activities#> as activities {
         cdf:performedBy ctx:SystemsExpert
         cdf:inDiscipline ctx:Systems
         cdf:needsInput ctx:MissionNeeds
+        cdf:producesData ctx:MassEnvelope
         cdf:hasSubactivity OrbitAnalysis
         cdf:hasSubactivity PayloadAnalysis
         cdf:hasSubactivity StructuresAnalysis
@@ -100,6 +101,7 @@ description <https://cdf.example/mission-analysis/activities#> as activities {
         cdf:performedBy ctx:StructuresExpert
         cdf:inDiscipline ctx:Structures
         cdf:needsInput ctx:MassEnvelope
+        cdf:producesData ctx:Accommodation
         cdf:prerequisite SystemsAnalysis
     ]
 
@@ -120,5 +122,50 @@ description <https://cdf.example/mission-analysis/activities#> as activities {
         cdf:performedBy ctx:ThermalExpert
         cdf:inDiscipline ctx:Thermal
         cdf:needsInput ctx:PowerBudget
+    ]
+
+    // ---------------- Activities of the disciplines added from PILOT1 ----------------
+
+    @rdfs:label "Attitude control analysis"
+    @dc:description "Sizes the ADCS for nadir pointing, roll manoeuvres and the 600 s imaging preparation."
+    instance AttitudeControlAnalysis : cdf:DesignActivity [
+        base:description "Attitude control analysis"
+        cdf:performedBy ctx:AttitudeControlExpert
+        cdf:inDiscipline ctx:AttitudeControl
+        cdf:needsInput ctx:OrbitProfile
+        cdf:prerequisite OrbitAnalysis
+    ]
+
+    @rdfs:label "Data handling analysis"
+    @dc:description "Sizes the OBC (memory, throughput) and the telemetry the satellite produces every day."
+    instance DataHandlingAnalysis : cdf:DesignActivity [
+        base:description "Data handling analysis"
+        cdf:performedBy ctx:DataHandlingExpert
+        cdf:inDiscipline ctx:DataHandling
+        cdf:needsInput ctx:MissionNeeds
+        cdf:producesData ctx:TelemetryVolume
+        cdf:prerequisite SystemsAnalysis
+    ]
+
+    @rdfs:label "Propulsion analysis"
+    @dc:description "Sizes the propellant for five years of altitude keeping and the end-of-life disposal."
+    instance PropulsionAnalysis : cdf:DesignActivity [
+        base:description "Propulsion analysis"
+        cdf:performedBy ctx:PropulsionExpert
+        cdf:inDiscipline ctx:Propulsion
+        cdf:needsInput ctx:OrbitProfile
+        cdf:needsInput ctx:MassEnvelope
+        cdf:prerequisite OrbitAnalysis
+    ]
+
+    @rdfs:label "Reliability analysis"
+    @dc:description "Apportions the 95% mission reliability over the subsystems."
+    instance ReliabilityAnalysis : cdf:DesignActivity [
+        base:description "Reliability analysis"
+        cdf:performedBy ctx:ReliabilityExpert
+        cdf:inDiscipline ctx:Reliability
+        cdf:needsInput ctx:MissionNeeds
+        cdf:producesData ctx:ReliabilityAllocation
+        cdf:prerequisite SystemsAnalysis
     ]
 }

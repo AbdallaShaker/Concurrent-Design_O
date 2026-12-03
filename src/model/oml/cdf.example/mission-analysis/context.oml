@@ -206,6 +206,114 @@ description <https://cdf.example/mission-analysis/context#> as context {
   stakeholder:isExpressedBy Customer
   base:priority "High"
  ]
+ // ---------------- Added from the PILOT1 requirements document ----------------
+ // The document has one sheet per team. These disciplines own sheets that the
+ // original roster did not cover.
+ @rdfs:label "Attitude control discipline"
+ @dc:description "ADCS team: attitude determination and control (sheet ADCS)."
+ instance AttitudeControl : entity:Discipline [
+  base:description "Attitude determination and control discipline"
+  cdf:provenance "PILOT1 requirements document, sheet ADCS"
+ ]
+ @rdfs:label "Attitude control expert"
+ @dc:description "Leads the ADCS work in CDF sessions."
+ instance AttitudeControlExpert : entity:DomainExpert [
+  base:description "Attitude control discipline expert"
+  entity:hasExpertiseIn AttitudeControl
+ ]
+ @rdfs:label "Data handling discipline"
+ @dc:description "OBC team: on-board computer, command and data handling, satellite bus (sheet OBC)."
+ instance DataHandling : entity:Discipline [
+  base:description "On-board data handling discipline"
+  cdf:provenance "PILOT1 requirements document, sheet OBC"
+ ]
+ @rdfs:label "Data handling expert"
+ @dc:description "Leads the OBC work in CDF sessions."
+ instance DataHandlingExpert : entity:DomainExpert [
+  base:description "Data handling discipline expert"
+  entity:hasExpertiseIn DataHandling
+ ]
+ @rdfs:label "Propulsion discipline"
+ @dc:description "Propulsion team: orbit keeping and end-of-life disposal (sheet Propulsion)."
+ instance Propulsion : entity:Discipline [
+  base:description "Propulsion discipline"
+  cdf:provenance "PILOT1 requirements document, sheet Propulsion"
+ ]
+ @rdfs:label "Propulsion expert"
+ @dc:description "Leads the propulsion work in CDF sessions."
+ instance PropulsionExpert : entity:DomainExpert [
+  base:description "Propulsion discipline expert"
+  entity:hasExpertiseIn Propulsion
+ ]
+ @rdfs:label "Reliability discipline"
+ @dc:description "Reliability engineer: apportions the 95% mission reliability to the subsystems (sheet Reliability Reqs)."
+ instance Reliability : entity:Discipline [
+  base:description "Reliability discipline"
+  cdf:provenance "PILOT1 requirements document, sheet Reliability Reqs"
+ ]
+ @rdfs:label "Reliability expert"
+ @dc:description "Leads the reliability apportionment in CDF sessions."
+ instance ReliabilityExpert : entity:DomainExpert [
+  base:description "Reliability discipline expert"
+  entity:hasExpertiseIn Reliability
+ ]
+ @rdfs:label "TelemetryVolume data product"
+ @dc:description "Average daily telemetry volume from the OBC, used to size the TT&C data rate."
+ instance TelemetryVolume : process:DataProduct [
+  base:description "Daily telemetry volume"
+ ]
+ @rdfs:label "ReliabilityAllocation data product"
+ @dc:description "Reliability target of each subsystem over the five-year lifetime."
+ instance ReliabilityAllocation : process:DataProduct [
+  base:description "Subsystem reliability allocation"
+ ]
+ @rdfs:label "Accommodation data product"
+ @dc:description "Volume, field of view and mounting constraints set by the structure engineer."
+ instance Accommodation : process:DataProduct [
+  base:description "Accommodation envelope"
+ ]
+ @rdfs:label "Five-year service"
+ @dc:description "The satellite keeps working for five years without loss of performance."
+ instance LifetimeConcern : stakeholder:Concern [
+  base:description "Five-year service"
+  stakeholder:isExpressedBy Customer
+  base:priority "High"
+ ]
+ @rdfs:label "Launch envelope and schedule"
+ @dc:description "The satellite fits the launch mass envelope and is launched in Q2 2030."
+ instance LaunchConcern : stakeholder:Concern [
+  base:description "Launch envelope and schedule"
+  stakeholder:isExpressedBy Customer
+  base:priority "High"
+ ]
+ @rdfs:label "Imagery useful for agriculture"
+ @dc:description "RGB images of Egypt at 2.5 m, with the quality and lighting crop monitoring needs."
+ instance ImageQualityConcern : stakeholder:Concern [
+  base:description "Imagery useful for agriculture"
+  stakeholder:isExpressedBy Customer
+  base:priority "High"
+ ]
+ @rdfs:label "Data delivery and control"
+ @dc:description "Telemetry, commands and imagery reach the ground reliably."
+ instance DataDeliveryConcern : stakeholder:Concern [
+  base:description "Data delivery and control"
+  stakeholder:isExpressedBy Customer
+  base:priority "High"
+ ]
+ @rdfs:label "Sustainable space operations"
+ @dc:description "End-of-life disposal according to the ECSS debris mitigation standards."
+ instance SustainabilityConcern : stakeholder:Concern [
+  base:description "Sustainable space operations"
+  stakeholder:isExpressedBy Customer
+  base:priority "Medium"
+ ]
+ @rdfs:label "Secure commanding"
+ @dc:description "Only the ground station can command the satellite."
+ instance SecurityConcern : stakeholder:Concern [
+  base:description "Secure commanding"
+  stakeholder:isExpressedBy Customer
+  base:priority "High"
+ ]
  @rdfs:label "Mission analysis coordination review"
  @dc:description "Mission analysis coordination review."
  instance ReviewSession : session:Session [
