@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Space Concurrent Design Method</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff;--sidebar-bg:#ffffff;--titlebar-bg:#ffffff;
+  --text:#0d0d0d;--text-dim:#676767;--border:#e5e5e5;
+  --hover:#ebebeb;--active:#e3e3e3;--accent:#007acc;
+  --ai-msg-bg:#ececec;--ai-msg-border:#e0e0e0;
+  --input-bg:#ffffff;--scrollbar:#c8c8c8;--shadow:rgba(0,0,0,.1);
+}
+@media(prefers-color-scheme:dark){:root{
+  --bg:#212121;--sidebar-bg:#171717;--titlebar-bg:#171717;
+  --text:#ececec;--text-dim:#8e8e8e;--border:#2e2e2e;
+  --hover:#2a2a2a;--active:#303030;--accent:#2f81f7;
+  --ai-msg-bg:#2a2a2a;--ai-msg-border:#3a3a3a;
+  --input-bg:#2f2f2f;--scrollbar:#555555;--shadow:rgba(0,0,0,.5);
+}}
+html,body{height:100%;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:13px;background:var(--bg);color:var(--text)}
+#titlebar{height:35px;display:flex;align-items:center;padding:0 8px;background:var(--titlebar-bg);border-bottom:1px solid var(--border);flex-shrink:0;user-select:none;gap:6px}
+#tb-left{display:flex;align-items:center;gap:4px;flex:0 0 auto;min-width:0}
+#tb-home{display:flex;align-items:center;gap:5px;text-decoration:none;color:var(--text-dim);font-size:12px;padding:3px 6px;border-radius:4px;flex-shrink:1;min-width:0;overflow:hidden;cursor:pointer;background:none;border:none;white-space:nowrap}
+#tb-home:hover{color:var(--text);background:var(--hover)}
+#tb-home svg{width:15px;height:15px;flex-shrink:0;color:var(--text-dim)}
+#tb-home:hover svg{color:var(--text)}
+#tb-home-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#tb-search-wrap{flex:1;display:flex;justify-content:center;align-items:center;min-width:0;position:relative}
+#tb-search{width:100%;max-width:380px;height:24px;background:var(--hover);border:1px solid var(--border);border-radius:5px;color:var(--text);font-size:12px;font-family:inherit;padding:0 28px 0 28px;outline:none;transition:border-color .12s,box-shadow .12s}
+#tb-search:focus{border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 20%,transparent)}
+#tb-search-icon{position:absolute;left:calc(50% - 190px + 8px);width:14px;height:14px;color:var(--text-dim);pointer-events:none}
+#tb-search-clear{position:absolute;right:calc(50% - 190px + 8px);width:16px;height:16px;color:var(--text-dim);cursor:pointer;display:none;background:none;border:none;padding:0;font-size:13px;line-height:1}
+#tb-search-clear:hover{color:var(--text)}
+#search-results{position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);width:100%;max-width:380px;background:var(--sidebar-bg);border:1px solid var(--border);border-radius:6px;box-shadow:0 4px 16px var(--shadow);z-index:100;max-height:320px;overflow-y:auto;display:none;scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent}
+#search-results.open{display:block}
+.sr-item{padding:6px 10px;cursor:pointer;font-size:12px;color:var(--text);border-bottom:1px solid var(--border);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sr-item:last-child{border-bottom:none}
+.sr-item:hover,.sr-item.active{background:var(--hover)}
+.sr-item-name{font-weight:500}
+.sr-item-path{color:var(--text-dim);font-size:11px;margin-top:1px;overflow:hidden;text-overflow:ellipsis}
+#tb-btns{display:flex;align-items:center;gap:1px;flex:0 0 auto}
+.tb-btn{background:none;border:none;padding:4px 5px;border-radius:3px;cursor:pointer;color:var(--text-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .12s,color .12s}
+.tb-btn:hover{background:rgba(128,128,128,.2);color:var(--text)}
+.tb-btn.on{color:var(--text)}
+.tb-btn svg{width:18px;height:18px}
+#layout{display:flex;height:calc(100vh - 35px);overflow:hidden}
+#left-panel,#right-panel{display:flex;flex-direction:column;overflow:hidden;flex-shrink:0;transition:width .15s ease,opacity .15s ease,border-color .15s ease}
+#left-panel{width:250px;background:var(--sidebar-bg);border-right:1px solid var(--border)}
+#right-panel{width:320px;background:var(--sidebar-bg);border-left:1px solid var(--border);position:relative}
+#left-panel.closed,#right-panel.closed{width:0;opacity:0;border-color:transparent;pointer-events:none}
+#content-panel{flex:1;min-width:0;background:var(--bg)}
+#content-frame{width:100%;height:100%;border:none}
+.h-resize{width:4px;cursor:col-resize;background:transparent;flex-shrink:0;transition:background .12s}
+.h-resize:hover,.h-resize.drag{background:var(--accent)}
+.panel-hdr{height:35px;display:flex;align-items:center;padding:0 12px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim);flex-shrink:0;border-bottom:1px solid var(--border);gap:6px}
+.panel-hdr-title{flex:1}
+#explorer{flex:1;overflow-y:auto;overflow-x:hidden;padding:2px 0;scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent;overscroll-behavior:contain}
+#explorer::-webkit-scrollbar{width:6px}
+#explorer::-webkit-scrollbar-thumb{background:var(--scrollbar);border-radius:3px}
+.ti{display:flex;align-items:center;height:22px;padding-right:8px;cursor:pointer;white-space:nowrap;overflow:hidden;font-size:13px;color:var(--text)}
+.ti:hover{background:var(--hover)}
+.ti.sel{background:var(--active)}
+.ti-chev{width:16px;flex-shrink:0;text-align:center;font-size:10px;color:var(--text-dim);transition:transform .1s;line-height:1}
+.ti.open>.ti-chev{transform:rotate(90deg)}
+.ti-icon{width:16px;flex-shrink:0;display:flex;align-items:center;justify-content:center}.ti-icon svg{width:14px;height:14px;flex-shrink:0}
+.ti-label{flex:1;overflow:hidden;text-overflow:ellipsis}
+.tc{display:none}
+.tc.open{display:block}
+#chat-msgs{flex:1;overflow-y:auto;padding:10px 12px;display:flex;flex-direction:column;gap:8px;scrollbar-width:thin;scrollbar-color:var(--scrollbar) transparent;overscroll-behavior:contain}
+#chat-msgs::-webkit-scrollbar{width:6px}
+#chat-msgs::-webkit-scrollbar-thumb{background:var(--scrollbar);border-radius:3px}
+.msg{padding:8px 10px;border-radius:6px;line-height:1.5;font-size:12px;word-break:break-word;max-width:90%;white-space:pre-wrap}
+.msg.user{background:var(--accent);color:#fff;align-self:flex-end;border-bottom-right-radius:2px}
+.msg.ai{background:var(--ai-msg-bg);color:var(--text);align-self:flex-start;border-bottom-left-radius:2px;border:1px solid var(--ai-msg-border)}
+.msg.sys{color:var(--text-dim);align-self:center;font-size:11px;font-style:italic;background:none;max-width:100%;text-align:center}
+#chat-foot{flex-shrink:0;border-top:1px solid var(--border);display:flex;flex-direction:column}
+#chat-vr{height:4px;cursor:row-resize;background:transparent;transition:background .12s;flex-shrink:0}
+#chat-vr:hover,#chat-vr.drag{background:var(--accent)}
+#chat-row{display:flex;align-items:flex-end;gap:6px;padding:8px 10px}
+#chat-ta{flex:1;resize:none;height:80px;min-height:40px;background:var(--input-bg);border:1px solid var(--border);border-radius:6px;color:var(--text);font-size:13px;font-family:inherit;padding:7px 9px;outline:none;line-height:1.5;scrollbar-width:thin;overscroll-behavior:contain}
+#chat-ta:focus{border-color:var(--accent)}
+#chat-send{width:30px;height:30px;background:var(--accent);border:none;border-radius:6px;color:#fff;cursor:pointer;font-size:16px;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:opacity .12s}
+#chat-send:hover{opacity:.85}
+#chat-send:disabled{opacity:.35;cursor:default}
+#api-overlay{display:none;position:absolute;inset:0;background:rgba(0,0,0,.45);z-index:50;align-items:center;justify-content:center}
+#api-overlay.open{display:flex}
+#api-card{background:var(--sidebar-bg);border:1px solid var(--border);border-radius:8px;padding:18px;width:270px;display:flex;flex-direction:column;gap:10px;box-shadow:0 8px 32px var(--shadow)}
+#api-card h3{font-size:13px;font-weight:600;color:var(--text)}
+#api-card p{font-size:11px;color:var(--text-dim);line-height:1.5}
+#api-key-inp{background:var(--input-bg);border:1px solid var(--border);border-radius:4px;color:var(--text);padding:6px 8px;font-size:13px;outline:none;width:100%}
+#api-key-inp:focus{border-color:var(--accent)}
+.api-row{display:flex;gap:6px;justify-content:flex-end}
+.api-btn{padding:5px 12px;border-radius:4px;border:1px solid var(--border);background:var(--active);color:var(--text);font-size:12px;cursor:pointer;transition:opacity .12s}
+.api-btn.ok{background:var(--accent);border-color:var(--accent);color:#fff}
+.api-btn:hover{opacity:.85}
+</style>
+</head>
+<body>
+<div id="titlebar">
+  <div id="tb-left">
+    <button id="tb-home" title="Go to home page">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3">
+        <path d="M2 6.5L8 2l6 4.5V14a.5.5 0 01-.5.5h-4V10H6.5v4.5h-4A.5.5 0 012 14z"/>
+      </svg>
+      <span id="tb-home-label">Space Concurrent Design Method</span>
+    </button>
+  </div>
+  <div id="tb-search-wrap">
+    <svg id="tb-search-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="6.5" cy="6.5" r="4"/>
+      <line x1="10" y1="10" x2="14" y2="14"/>
+    </svg>
+    <input id="tb-search" type="text" placeholder="Search files…" autocomplete="off" spellcheck="false">
+    <button id="tb-search-clear" title="Clear search">&#x2715;</button>
+    <div id="search-results"></div>
+  </div>
+  <div id="tb-btns">
+    <button class="tb-btn on" id="btn-left" title="Toggle Explorer (Ctrl+B)">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2">
+        <rect x="1.5" y="1.5" width="13" height="13" rx="1.2"/>
+        <line x1="5.5" y1="1.5" x2="5.5" y2="14.5"/>
+      </svg>
+    </button>
+    <button class="tb-btn" id="btn-right" title="Toggle Chat">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2">
+        <rect x="1.5" y="1.5" width="13" height="13" rx="1.2"/>
+        <line x1="10.5" y1="1.5" x2="10.5" y2="14.5"/>
+      </svg>
+    </button>
+  </div>
+</div>
+<div id="layout">
+  <div id="left-panel">
+    <div class="panel-hdr"><span class="panel-hdr-title">Explorer</span></div>
+    <div id="explorer"></div>
+  </div>
+  <div class="h-resize" id="lr"></div>
+  <div id="content-panel">
+    <iframe id="content-frame" name="content"></iframe>
+  </div>
+  <div class="h-resize" id="rr"></div>
+  <div id="right-panel">
+    <div class="panel-hdr">
+      <span class="panel-hdr-title">Chat</span>
+      <button class="tb-btn" id="btn-api" title="Configure API Key" style="font-size:15px">&#9881;</button>
+    </div>
+    <div id="chat-msgs"></div>
+    <div id="chat-foot">
+      <div id="chat-vr"></div>
+      <div id="chat-row">
+        <textarea id="chat-ta" placeholder="Ask about this model… (Ctrl+Enter to send)"></textarea>
+        <button id="chat-send" title="Send (Ctrl+Enter)">&#8593;</button>
+      </div>
+    </div>
+    <div id="api-overlay">
+      <div id="api-card">
+        <h3>Anthropic API Key</h3>
+        <p>Your key is stored locally in this browser and never sent anywhere except the Anthropic API.</p>
+        <input id="api-key-inp" type="password" placeholder="sk-ant-…" autocomplete="off">
+        <div class="api-row">
+          <button class="api-btn" id="api-cancel">Cancel</button>
+          <button class="api-btn ok" id="api-save">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+'use strict';
+var TREE = [{"name":"cdf","children":[{"name":"activities.html","path":"cdf/activities.html"},{"name":"budgets.html","path":"cdf/budgets.html"},{"name":"components.html","path":"cdf/components.html"},{"name":"dashboard.html","path":"cdf/dashboard.html"},{"name":"decisions.html","path":"cdf/decisions.html"},{"name":"exchanges.html","path":"cdf/exchanges.html"},{"name":"findings.html","path":"cdf/findings.html"},{"name":"masses.html","path":"cdf/masses.html"},{"name":"requirements.html","path":"cdf/requirements.html"},{"name":"review.html","path":"cdf/review.html"},{"name":"subsystem-requirements.html","path":"cdf/subsystem-requirements.html"},{"name":"system-requirements.html","path":"cdf/system-requirements.html"},{"name":"system.html","path":"cdf/system.html"},{"name":"traceability.html","path":"cdf/traceability.html"}]}];
+var SEARCH_INDEX = [{"name":"AttitudeControl-df1b2762ac6e","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/AttitudeControl-df1b2762ac6e.html"},{"name":"Communications-b65137d19622","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Communications-b65137d19622.html"},{"name":"DataHandling-184d64f37fcf","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/DataHandling-184d64f37fcf.html"},{"name":"Environment-7ded0bebcc51","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Environment-7ded0bebcc51.html"},{"name":"GroundStation-09176c6302e6","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/GroundStation-09176c6302e6.html"},{"name":"Orbit-20cdc1ad69f1","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Orbit-20cdc1ad69f1.html"},{"name":"Payload-c58e03b25a72","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Payload-c58e03b25a72.html"},{"name":"Power-3d28de35f106","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Power-3d28de35f106.html"},{"name":"Propulsion-84eeb1436974","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Propulsion-84eeb1436974.html"},{"name":"Reliability-8a35e4d64471","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Reliability-8a35e4d64471.html"},{"name":"Structures-8329106946b8","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Structures-8329106946b8.html"},{"name":"Systems-5ee4733bfd79","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Systems-5ee4733bfd79.html"},{"name":"Thermal-0c3a1666d488","dir":"cdf.example/mission-analysis/context","path":"cdf.example/mission-analysis/context/Thermal-0c3a1666d488.html"},{"name":"AOCSSubsystem-a29593b69257","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/AOCSSubsystem-a29593b69257.html"},{"name":"AgriculturalSatellite-f5165bc39884","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/AgriculturalSatellite-f5165bc39884.html"},{"name":"BatteryUnit-8558af23b34a","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/BatteryUnit-8558af23b34a.html"},{"name":"CableHarness-1e107e07d595","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/CableHarness-1e107e07d595.html"},{"name":"CommunicationAntenna-c026cd4c01ba","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/CommunicationAntenna-c026cd4c01ba.html"},{"name":"CommunicationSubsystem-cbc024864ebd","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/CommunicationSubsystem-cbc024864ebd.html"},{"name":"DTSSubsystem-a930371e9138","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/DTSSubsystem-a930371e9138.html"},{"name":"DeploymentMechanism-2e4fa345d726","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/DeploymentMechanism-2e4fa345d726.html"},{"name":"GNSSAntenna-393f0bc46d21","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/GNSSAntenna-393f0bc46d21.html"},{"name":"GNSSReceiver-6a647cc807ec","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/GNSSReceiver-6a647cc807ec.html"},{"name":"GNSSSubsystem-5ddb131b0119","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/GNSSSubsystem-5ddb131b0119.html"},{"name":"GroundControlStation-892769c5dbda","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/GroundControlStation-892769c5dbda.html"},{"name":"GroundSegment-90a3b5e393fa","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/GroundSegment-90a3b5e393fa.html"},{"name":"HarnessSubsystem-c52b9c9f46e4","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/HarnessSubsystem-c52b9c9f46e4.html"},{"name":"Heaters-2c6b1a5f41fe","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/Heaters-2c6b1a5f41fe.html"},{"name":"MechanismsSubsystem-17ff6bb6a0a8","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/MechanismsSubsystem-17ff6bb6a0a8.html"},{"name":"MultispectralCamera-76647988605f","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/MultispectralCamera-76647988605f.html"},{"name":"OBDHSubsystem-76f7b716d844","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/OBDHSubsystem-76f7b716d844.html"},{"name":"OnBoardComputer-b62fb1764b22","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/OnBoardComputer-b62fb1764b22.html"},{"name":"PayloadDataProcessor-6ce55e701f42","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/PayloadDataProcessor-6ce55e701f42.html"},{"name":"PayloadSubsystem-7cb74a8053c7","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/PayloadSubsystem-7cb74a8053c7.html"},{"name":"PowerConditioningUnit-d86a99ce1401","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/PowerConditioningUnit-d86a99ce1401.html"},{"name":"PowerSubsystem-79c9fdc41706","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/PowerSubsystem-79c9fdc41706.html"},{"name":"PrimaryStructure-c7e9046d70a7","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/PrimaryStructure-c7e9046d70a7.html"},{"name":"PropulsionModule-062c8775dabe","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/PropulsionModule-062c8775dabe.html"},{"name":"PropulsionSubsystem-6829af9485ce","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/PropulsionSubsystem-6829af9485ce.html"},{"name":"ReactionWheel-4338e9364c6f","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/ReactionWheel-4338e9364c6f.html"},{"name":"SBandGroundTerminal-8fc5c674d5fe","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/SBandGroundTerminal-8fc5c674d5fe.html"},{"name":"SolarArray-a513a4d38fc7","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/SolarArray-a513a4d38fc7.html"},{"name":"StarTracker-f1c96ce170d0","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/StarTracker-f1c96ce170d0.html"},{"name":"StructureSubsystem-5767d44eaa06","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/StructureSubsystem-5767d44eaa06.html"},{"name":"ThermalSubsystem-5b8cb53903f7","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/ThermalSubsystem-5b8cb53903f7.html"},{"name":"Transceiver-509fff47b4f1","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/Transceiver-509fff47b4f1.html"},{"name":"XBandAntenna-08ac4f167851","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/XBandAntenna-08ac4f167851.html"},{"name":"XBandGroundTerminal-3425c443845e","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/XBandGroundTerminal-3425c443845e.html"},{"name":"XBandTransmitter-2cf27ac76bdc","dir":"cdf.example/system-analysis/components","path":"cdf.example/system-analysis/components/XBandTransmitter-2cf27ac76bdc.html"},{"name":"activities","dir":"cdf","path":"cdf/activities.html"},{"name":"budgets","dir":"cdf","path":"cdf/budgets.html"},{"name":"components","dir":"cdf","path":"cdf/components.html"},{"name":"dashboard","dir":"cdf","path":"cdf/dashboard.html"},{"name":"decisions","dir":"cdf","path":"cdf/decisions.html"},{"name":"exchanges","dir":"cdf","path":"cdf/exchanges.html"},{"name":"findings","dir":"cdf","path":"cdf/findings.html"},{"name":"masses","dir":"cdf","path":"cdf/masses.html"},{"name":"requirements","dir":"cdf","path":"cdf/requirements.html"},{"name":"review","dir":"cdf","path":"cdf/review.html"},{"name":"subsystem-requirements","dir":"cdf","path":"cdf/subsystem-requirements.html"},{"name":"system-requirements","dir":"cdf","path":"cdf/system-requirements.html"},{"name":"system","dir":"cdf","path":"cdf/system.html"},{"name":"traceability","dir":"cdf","path":"cdf/traceability.html"}];
+var SITE_TITLE = "Space Concurrent Design Method";
+var HOME_PATH = "index.html";
+var CURRENT_PATH = "cdf/exchanges.html";
+var CURRENT_CONTENT_PATH = "assets/pages/cdf/exchanges.html";
+var SHELL_ROOT_PREFIX = "../";
+var URL_PARAMS = new URLSearchParams(window.location.search);
+var IS_PREVIEW_MODE = URL_PARAMS.has('_oml_preview');
+var leftPanel = document.getElementById('left-panel');
+var rightPanel = document.getElementById('right-panel');
+var leftButton = document.getElementById('btn-left');
+var rightButton = document.getElementById('btn-right');
+var frame = document.getElementById('content-frame');
+var chatMsgs = document.getElementById('chat-msgs');
+var chatTa = document.getElementById('chat-ta');
+var chatSend = document.getElementById('chat-send');
+var apiOverlay = document.getElementById('api-overlay');
+var apiKeyInp = document.getElementById('api-key-inp');
+var searchInput = document.getElementById('tb-search');
+var searchClear = document.getElementById('tb-search-clear');
+var searchResults = document.getElementById('search-results');
+
+// In hover preview mode, render only the target content page (no shell chrome).
+if (IS_PREVIEW_MODE && CURRENT_CONTENT_PATH) {
+  var previewTarget = new URL(SHELL_ROOT_PREFIX + CURRENT_CONTENT_PATH, window.location.href);
+  previewTarget.searchParams.set('_oml_preview', '1');
+  if (window.location.hash) {
+    previewTarget.hash = window.location.hash;
+  }
+  window.location.replace(previewTarget.toString());
+}
+
+window.addEventListener('message', function (event) {
+  if (!frame || event.source !== frame.contentWindow) {
+    return;
+  }
+  var data = event.data;
+  if (!data || typeof data !== 'object' || data.type !== 'oml-md:navigate' || typeof data.href !== 'string') {
+    return;
+  }
+  window.location.assign(new URL(data.href, window.location.href).toString());
+});
+
+function readShellStorage(key) {
+  try {
+    var raw = localStorage.getItem(key);
+    if (raw !== null) return raw;
+  } catch (e) {
+  }
+  try {
+    var parsed = JSON.parse(window.name || '{}');
+    return Object.prototype.hasOwnProperty.call(parsed, key) ? parsed[key] : null;
+  } catch (e) {
+    return null;
+  }
+}
+function writeShellStorage(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch (e) {
+  }
+  try {
+    var parsed = JSON.parse(window.name || '{}');
+    if (!parsed || typeof parsed !== 'object') {
+      parsed = {};
+    }
+    parsed[key] = value;
+    window.name = JSON.stringify(parsed);
+  } catch (e) {
+  }
+}
+
+// --- Panel toggle ---
+var PANEL_STATE_KEY = 'oml-shell-panel-state:v1:' + new URL(SHELL_ROOT_PREFIX, window.location.href).href;
+function readPanelState() {
+  try {
+    var parsed = JSON.parse(readShellStorage(PANEL_STATE_KEY) || '{}');
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch (e) {
+    return {};
+  }
+}
+function writePanelState() {
+  try {
+    writeShellStorage(PANEL_STATE_KEY, JSON.stringify({
+      leftOpen: !leftPanel.classList.contains('closed'),
+      rightOpen: !rightPanel.classList.contains('closed'),
+      leftWidth: leftW,
+      rightWidth: rightW
+    }));
+  } catch (e) {
+  }
+}
+function numericPanelWidth(value, fallback) {
+  return typeof value === 'number' && Number.isFinite(value) ? Math.max(160, Math.min(600, value)) : fallback;
+}
+var panelState = readPanelState();
+var leftW = numericPanelWidth(panelState.leftWidth, 250);
+var rightW = numericPanelWidth(panelState.rightWidth, 320);
+var leftOpen = panelState.leftOpen !== false;
+var rightOpen = panelState.rightOpen === true;
+function applyPanelOpen(panel, btn, open, width) {
+  if (open) {
+    panel.classList.remove('closed');
+    panel.style.width = width + 'px';
+  } else {
+    panel.classList.add('closed');
+    panel.style.width = '0';
+  }
+  btn.classList.toggle('on', open);
+}
+function setPanelOpen(panel, btn, open, getW, setW) {
+  if (!open) {
+    setW(panel.offsetWidth || getW());
+  }
+  applyPanelOpen(panel, btn, open, getW());
+  writePanelState();
+}
+leftButton.addEventListener('click', function () {
+  setPanelOpen(leftPanel, leftButton, leftPanel.classList.contains('closed'),
+    function () { return leftW; }, function (w) { leftW = w; });
+});
+rightButton.addEventListener('click', function () {
+  setPanelOpen(rightPanel, rightButton, rightPanel.classList.contains('closed'),
+    function () { return rightW; }, function (w) { rightW = w; });
+});
+document.addEventListener('keydown', function (e) {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'b') {
+    e.preventDefault();
+    leftButton.click();
+  }
+});
+
+// --- Horizontal panel resize ---
+function makeHResize(handle, getPanel, side, getW, setW) {
+  var dragging = false, startX = 0, startW = 0;
+  handle.addEventListener('mousedown', function (e) {
+    if (getPanel().classList.contains('closed')) return;
+    dragging = true; startX = e.clientX; startW = getPanel().offsetWidth;
+    handle.classList.add('drag');
+    document.body.style.cursor = 'col-resize';
+    document.body.style.userSelect = 'none';
+    e.preventDefault();
+  });
+  document.addEventListener('mousemove', function (e) {
+    if (!dragging) return;
+    var delta = side === 'left' ? e.clientX - startX : startX - e.clientX;
+    var w = Math.max(160, Math.min(600, startW + delta));
+    getPanel().style.width = w + 'px';
+    getPanel().style.transition = 'none';
+    setW(w);
+  });
+  document.addEventListener('mouseup', function () {
+    if (!dragging) return;
+    dragging = false;
+    handle.classList.remove('drag');
+    document.body.style.cursor = '';
+    document.body.style.userSelect = '';
+    getPanel().style.transition = '';
+    writePanelState();
+  });
+}
+makeHResize(document.getElementById('lr'), function () { return leftPanel; }, 'left',
+  function () { return leftW; }, function (w) { leftW = w; });
+makeHResize(document.getElementById('rr'), function () { return rightPanel; }, 'right',
+  function () { return rightW; }, function (w) { rightW = w; });
+applyPanelOpen(leftPanel, leftButton, leftOpen, leftW);
+applyPanelOpen(rightPanel, rightButton, rightOpen, rightW);
+
+// --- Explorer tree state ---
+var TREE_STATE_KEY = 'oml-shell-tree-state:v2:' + new URL(SHELL_ROOT_PREFIX, window.location.href).href;
+function readTreeState() {
+  try {
+    var parsed = JSON.parse(readShellStorage(TREE_STATE_KEY) || '{}');
+    if (parsed && Array.isArray(parsed.openFolders)) {
+      return new Set(parsed.openFolders.filter(function (value) { return typeof value === 'string'; }));
+    }
+  } catch (e) {
+  }
+  return null;
+}
+function writeTreeState(openFolders) {
+  try {
+    writeShellStorage(TREE_STATE_KEY, JSON.stringify({ openFolders: Array.from(openFolders) }));
+  } catch (e) {
+  }
+}
+var openFolderState = readTreeState();
+var hasStoredTreeState = openFolderState !== null;
+if (!openFolderState) {
+  openFolderState = new Set();
+}
+
+// --- Chat input vertical resize ---
+var chatVr = document.getElementById('chat-vr');
+var vDragging = false, vStartY = 0, vStartH = 0;
+chatVr.addEventListener('mousedown', function (e) {
+  vDragging = true; vStartY = e.clientY; vStartH = chatTa.offsetHeight;
+  chatVr.classList.add('drag');
+  document.body.style.cursor = 'row-resize';
+  document.body.style.userSelect = 'none';
+  e.preventDefault();
+});
+document.addEventListener('mousemove', function (e) {
+  if (!vDragging) return;
+  var h = Math.max(40, Math.min(400, vStartH + (vStartY - e.clientY)));
+  chatTa.style.height = h + 'px';
+});
+document.addEventListener('mouseup', function () {
+  if (!vDragging) return;
+  vDragging = false;
+  chatVr.classList.remove('drag');
+  document.body.style.cursor = '';
+  document.body.style.userSelect = '';
+});
+
+// --- Navigate to a file ---
+var selItem = null;
+function labelForPath(relPath) {
+  var match = SEARCH_INDEX.find(function (entry) { return entry.path === relPath; });
+  return match ? match.name : relPath.replace(/^.*\//, '').replace(/\.html$/, '');
+}
+function shellHrefFor(relPath) {
+  return SHELL_ROOT_PREFIX + relPath;
+}
+function contentHrefFor(relPath) {
+  if (relPath !== CURRENT_PATH || !CURRENT_CONTENT_PATH) {
+    return shellHrefFor(relPath);
+  }
+  return SHELL_ROOT_PREFIX + CURRENT_CONTENT_PATH;
+}
+function navigate(relPath, label, treeItem) {
+  if (relPath && relPath !== CURRENT_PATH) {
+    window.location.assign(shellHrefFor(relPath));
+    return;
+  }
+  frame.src = contentHrefFor(relPath);
+  document.title = label + ' — ' + SITE_TITLE;
+  if (selItem) selItem.classList.remove('sel');
+  selItem = treeItem || null;
+  if (selItem) selItem.classList.add('sel');
+}
+
+// --- Home button ---
+document.getElementById('tb-home').addEventListener('click', function () {
+  if (HOME_PATH) {
+    navigate(HOME_PATH, SITE_TITLE, null);
+  }
+});
+
+// --- Icons ---
+var SVG_FILE = '<svg viewBox="0 0 16 16" fill="none"><path d="M4.5 1.5h6l3 3v10a.5.5 0 01-.5.5h-8a.5.5 0 01-.5-.5v-13z" fill="#7bafd4" stroke="none"/><path d="M10.5 1.5v3h3" fill="none" stroke="#5a9fc0" stroke-width="1"/></svg>';
+var SVG_FOLDER_CLOSED = '<svg viewBox="0 0 16 16"><path d="M1 5V3.5a.5.5 0 01.5-.5H6.8l1.4 2z" fill="#c4973f"/><path d="M1 5h14v9a.5.5 0 01-.5.5h-13a.5.5 0 01-.5-.5z" fill="#dcb67a"/></svg>';
+var SVG_FOLDER_OPEN = '<svg viewBox="0 0 16 16"><path d="M1 5V3.5a.5.5 0 01.5-.5H6.8l1.4 2z" fill="#b8872f"/><rect x="1" y="5" width="14" height="1.5" fill="#e6c97a"/><path d="M2 6.5L1 14.5h12.5l1.5-8z" fill="#dcb67a"/></svg>';
+
+// --- File tree ---
+// autoOpen: expand this folder automatically; continue auto-opening children
+// only while a folder has no direct file children (keep going until files appear)
+function renderTree(nodes, container, depth, autoOpen, parentKey) {
+  nodes.forEach(function (node) {
+    var isFolder = !node.path;
+    var item = document.createElement('div');
+    item.className = 'ti';
+    item.style.paddingLeft = (4 + depth * 16) + 'px';
+    var nodeKey = parentKey ? parentKey + '/' + node.name : node.name;
+
+    var chev = document.createElement('span');
+    chev.className = 'ti-chev';
+    chev.textContent = isFolder ? '›' : '';
+    item.appendChild(chev);
+
+    var icon = document.createElement('span');
+    icon.className = 'ti-icon';
+    icon.innerHTML = isFolder ? SVG_FOLDER_CLOSED : SVG_FILE;
+    item.appendChild(icon);
+
+    var label = document.createElement('span');
+    label.className = 'ti-label';
+    label.textContent = node.name.replace(/\.html$/, '');
+    label.title = node.name;
+    item.appendChild(label);
+
+    container.appendChild(item);
+
+    if (isFolder) {
+      var children = document.createElement('div');
+      children.className = 'tc';
+      var childNodes = node.children || [];
+      var childHasFiles = childNodes.some(function (c) { return !!c.path; });
+      // Auto-open only while no files have appeared yet; stop before the first folder with files
+      renderTree(childNodes, children, depth + 1, autoOpen && !childHasFiles, nodeKey);
+      container.appendChild(children);
+      var shouldOpen = hasStoredTreeState ? openFolderState.has(nodeKey) : autoOpen;
+      if (shouldOpen) {
+        children.classList.add('open');
+        item.classList.add('open');
+        icon.innerHTML = SVG_FOLDER_OPEN;
+        openFolderState.add(nodeKey);
+      }
+      item.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = children.classList.toggle('open');
+        item.classList.toggle('open', open);
+        icon.innerHTML = open ? SVG_FOLDER_OPEN : SVG_FOLDER_CLOSED;
+        if (open) {
+          openFolderState.add(nodeKey);
+        } else {
+          openFolderState.delete(nodeKey);
+        }
+        writeTreeState(openFolderState);
+      });
+    } else {
+      if (node.path === CURRENT_PATH) {
+        item.classList.add('sel');
+        selItem = item;
+      }
+      item.addEventListener('click', function (e) {
+        e.stopPropagation();
+        navigate(node.path, node.name.replace(/\.html$/, ''), item);
+      });
+    }
+  });
+}
+renderTree(TREE, document.getElementById('explorer'), 0, true, '');
+if (!hasStoredTreeState) {
+  writeTreeState(openFolderState);
+}
+
+// --- Load initial page ---
+if (CURRENT_PATH && CURRENT_PATH !== 'index.html') {
+  navigate(CURRENT_PATH, labelForPath(CURRENT_PATH), selItem);
+} else if (HOME_PATH) {
+  navigate(HOME_PATH, SITE_TITLE, null);
+} else {
+  function findFirst(nodes) {
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i];
+      if (n.path) return n;
+      var f = n.children ? findFirst(n.children) : null;
+      if (f) return f;
+    }
+    return null;
+  }
+  var first = findFirst(TREE);
+  if (first) navigate(first.path, first.name.replace(/\.html$/, ''), null);
+}
+
+// --- Search ---
+var srActiveIdx = -1;
+function renderSearchResults(query) {
+  searchResults.innerHTML = '';
+  srActiveIdx = -1;
+  if (!query) {
+    searchResults.classList.remove('open');
+    searchClear.style.display = 'none';
+    return;
+  }
+  searchClear.style.display = 'block';
+  var q = query.toLowerCase();
+  var hits = SEARCH_INDEX.filter(function (f) {
+    return f.name.toLowerCase().includes(q);
+  }).slice(0, 20);
+  if (!hits.length) {
+    var empty = document.createElement('div');
+    empty.className = 'sr-item';
+    empty.style.color = 'var(--text-dim)';
+    empty.textContent = 'No results';
+    searchResults.appendChild(empty);
+  } else {
+    hits.forEach(function (hit) {
+      var item = document.createElement('div');
+      item.className = 'sr-item';
+      var nameEl = document.createElement('div');
+      nameEl.className = 'sr-item-name';
+      nameEl.textContent = hit.name;
+      item.appendChild(nameEl);
+      if (hit.dir) {
+        var pathEl = document.createElement('div');
+        pathEl.className = 'sr-item-path';
+        pathEl.textContent = hit.dir;
+        item.appendChild(pathEl);
+      }
+      item.addEventListener('mousedown', function (e) {
+        e.preventDefault();
+        navigate(hit.path, hit.name, null);
+        searchInput.value = '';
+        searchResults.classList.remove('open');
+        searchClear.style.display = 'none';
+      });
+      searchResults.appendChild(item);
+    });
+  }
+  searchResults.classList.add('open');
+}
+searchInput.addEventListener('input', function () {
+  renderSearchResults(this.value.trim());
+});
+searchInput.addEventListener('keydown', function (e) {
+  var items = searchResults.querySelectorAll('.sr-item');
+  if (e.key === 'ArrowDown') {
+    e.preventDefault();
+    srActiveIdx = Math.min(srActiveIdx + 1, items.length - 1);
+  } else if (e.key === 'ArrowUp') {
+    e.preventDefault();
+    srActiveIdx = Math.max(srActiveIdx - 1, 0);
+  } else if (e.key === 'Enter') {
+    e.preventDefault();
+    if (srActiveIdx >= 0 && items[srActiveIdx]) items[srActiveIdx].dispatchEvent(new MouseEvent('mousedown'));
+    else if (items.length === 1) items[0].dispatchEvent(new MouseEvent('mousedown'));
+    return;
+  } else if (e.key === 'Escape') {
+    searchInput.value = '';
+    renderSearchResults('');
+    return;
+  }
+  items.forEach(function (it, i) { it.classList.toggle('active', i === srActiveIdx); });
+  if (items[srActiveIdx]) items[srActiveIdx].scrollIntoView({ block: 'nearest' });
+});
+searchInput.addEventListener('blur', function () {
+  setTimeout(function () { searchResults.classList.remove('open'); }, 150);
+});
+searchInput.addEventListener('focus', function () {
+  if (this.value.trim()) renderSearchResults(this.value.trim());
+});
+searchClear.addEventListener('click', function () {
+  searchInput.value = '';
+  renderSearchResults('');
+  searchInput.focus();
+});
+
+// --- API key overlay ---
+document.getElementById('btn-api').addEventListener('click', function () {
+  apiKeyInp.value = localStorage.getItem('oml-apikey') || '';
+  apiOverlay.classList.add('open');
+  apiKeyInp.focus();
+});
+document.getElementById('api-cancel').addEventListener('click', function () {
+  apiOverlay.classList.remove('open');
+});
+document.getElementById('api-save').addEventListener('click', function () {
+  var k = apiKeyInp.value.trim();
+  if (k) localStorage.setItem('oml-apikey', k);
+  else localStorage.removeItem('oml-apikey');
+  apiOverlay.classList.remove('open');
+});
+apiOverlay.addEventListener('click', function (e) {
+  if (e.target === apiOverlay) apiOverlay.classList.remove('open');
+});
+
+// --- Chat ---
+var history = [];
+function addMsg(role, text) {
+  var div = document.createElement('div');
+  div.className = 'msg ' + role;
+  div.textContent = text;
+  chatMsgs.appendChild(div);
+  chatMsgs.scrollTop = chatMsgs.scrollHeight;
+  return div;
+}
+addMsg('sys', 'AI chat powered by Claude. Click ⚙ to set your Anthropic API key.');
+
+async function send() {
+  var text = chatTa.value.trim();
+  if (!text) return;
+  var key = localStorage.getItem('oml-apikey');
+  if (!key) { addMsg('sys', 'Set your Anthropic API key via ⚙ to start chatting.'); return; }
+  chatTa.value = '';
+  chatSend.disabled = true;
+  history.push({ role: 'user', content: text });
+  addMsg('user', text);
+  var div = addMsg('ai', '…');
+
+  var pageCtx = '';
+  try {
+    var doc = frame.contentDocument || (frame.contentWindow && frame.contentWindow.document);
+    if (doc && doc.body) {
+      pageCtx = '\n\n[Current page: ' + (doc.title || frame.src) + ']\n' + doc.body.innerText.slice(0, 3000);
+    }
+  } catch (e) {}
+
+  var msgs = history.map(function (m, i) {
+    return { role: m.role, content: m.content + (i === history.length - 1 && m.role === 'user' ? pageCtx : '') };
+  });
+
+  try {
+    var res = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {
+        'x-api-key': key,
+        'anthropic-version': '2023-06-01',
+        'content-type': 'application/json',
+        'anthropic-dangerous-allow-browser': 'true'
+      },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-6',
+        max_tokens: 1024,
+        stream: true,
+        system: 'You are a helpful assistant for an OML (Ontological Modeling Language) model documentation site. Answer questions concisely based on the page content provided.',
+        messages: msgs
+      })
+    });
+    if (!res.ok) {
+      div.textContent = 'API error ' + res.status + ': ' + (await res.text()).slice(0, 200);
+      history.pop();
+      return;
+    }
+    var reader = res.body.getReader();
+    var decoder = new TextDecoder();
+    var full = '';
+    div.textContent = '';
+    for (;;) {
+      var chunk = await reader.read();
+      if (chunk.done) break;
+      var lines = decoder.decode(chunk.value, { stream: true }).split('\n');
+      for (var i = 0; i < lines.length; i++) {
+        var line = lines[i];
+        if (!line.startsWith('data: ')) continue;
+        var data = line.slice(6).trim();
+        if (data === '[DONE]') break;
+        try {
+          var evt = JSON.parse(data);
+          if (evt.type === 'content_block_delta' && evt.delta && evt.delta.text) {
+            full += evt.delta.text;
+            div.textContent = full;
+            chatMsgs.scrollTop = chatMsgs.scrollHeight;
+          }
+        } catch (ex) {}
+      }
+    }
+    if (full) history.push({ role: 'assistant', content: full });
+    else { div.textContent = '(empty response)'; history.pop(); }
+  } catch (e) {
+    div.textContent = 'Error: ' + e.message;
+    history.pop();
+  } finally {
+    chatSend.disabled = false;
+    chatTa.focus();
+  }
+}
+
+chatSend.addEventListener('click', send);
+chatTa.addEventListener('keydown', function (e) {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); send(); }
+});
+})();
+</script>
+</body>
+</html>

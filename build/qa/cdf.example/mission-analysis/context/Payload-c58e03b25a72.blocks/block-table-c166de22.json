@@ -1,0 +1,71 @@
+{
+  "blockId": "block-table-c166de22",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Activity",
+      "Expert",
+      "Requirement"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "https://cdf.example/mission-analysis/context#PayloadExpert",
+        ""
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#PayloadExpert",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#PayloadExpert"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#6a1b9a",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(106, 27, 154, 0.08)"
+        }
+      }
+    ]
+  }
+}

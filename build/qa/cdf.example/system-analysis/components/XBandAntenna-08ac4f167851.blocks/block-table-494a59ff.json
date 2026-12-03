@@ -1,0 +1,91 @@
+{
+  "blockId": "block-table-494a59ff",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Description",
+      "Kind",
+      "Parent",
+      "ResponsibleDiscipline"
+    ],
+    "rows": [
+      [
+        "Directive DTS antenna, at least 10 dB gain, LHCP.",
+        "Physical part",
+        "https://cdf.example/system-analysis/components#DTSSubsystem",
+        "https://cdf.example/mission-analysis/context#Communications"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Directive DTS antenna, at least 10 dB gain, LHCP.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Directive DTS antenna, at least 10 dB gain, LHCP.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Physical part",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Physical part",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DTSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DTSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"ResponsibleDiscipline\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "blockId": "block-table-48bf2c99",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Connection",
+      "OwnComponent",
+      "OtherComponent",
+      "OtherDiscipline"
+    ],
+    "rows": [],
+    "rowsTyped": []
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#e65100",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"OtherDiscipline\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      }
+    ]
+  }
+}

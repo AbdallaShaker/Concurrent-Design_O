@@ -1,0 +1,112 @@
+{
+  "blockId": "block-chart-a03172fe",
+  "kind": "chart",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Status",
+      "Parts"
+    ],
+    "rows": [
+      [
+        "Mass entered",
+        "0"
+      ],
+      [
+        "Mass missing",
+        "21"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Mass entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Mass entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Mass missing",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Mass missing",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "21",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "type": "doughnut",
+    "data": {
+      "labels": "Status",
+      "datasets": [
+        {
+          "label": "Physical parts",
+          "data": "Parts",
+          "backgroundColor": [
+            "#66bb6a",
+            "#ef5350"
+          ]
+        }
+      ]
+    },
+    "canvasHeight": "260px",
+    "chartOptions": {
+      "plugins": {
+        "legend": {
+          "position": "right"
+        },
+        "title": {
+          "display": true,
+          "text": "Parts with a mass value"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "blockId": "block-tree-9d8a5260",
+  "kind": "tree",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "focus",
+      "Responsible discipline",
+      "contains"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#DeploymentMechanism",
+        "https://cdf.example/mission-analysis/context#Structures",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+        "",
+        "https://cdf.example/system-analysis/components#DeploymentMechanism"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DeploymentMechanism",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DeploymentMechanism"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DeploymentMechanism",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DeploymentMechanism"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "columns": {
+      "this": {
+        "label": "Element"
+      },
+      "responsibleDiscipline": {
+        "label": "Responsible discipline"
+      }
+    },
+    "containment": [
+      "base:contains"
+    ],
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"responsibleDiscipline\" && value === \"unassigned\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "blockId": "block-table-2934eb29",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Activity",
+      "Expert",
+      "Requirement"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/context#PowerExpert",
+        ""
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#PowerExpert",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#PowerExpert"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#6a1b9a",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(106, 27, 154, 0.08)"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1018 @@
+{
+  "blockId": "block-table-editor-9cfa6a0b",
+  "kind": "table-editor",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "this",
+      "Exchange purpose",
+      "Supplying activity",
+      "Receiving activity",
+      "Exchanged data"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/exchanges#DataHandlingToCommunications",
+        "Size the TT&C data rates from the daily telemetry",
+        "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/mission-analysis/context#TelemetryVolume"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#EnvironmentToCommunications",
+        "Give the communication equipment its radiation dose",
+        "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/mission-analysis/context#RadiationCase"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#GroundToCommunications",
+        "Size the link data rates from the ground contact time",
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/mission-analysis/context#ContactPlan"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#OrbitToEnvironment",
+        "OrbitToEnvironment exchange",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+        "https://cdf.example/mission-analysis/context#OrbitProfile"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#OrbitToPower",
+        "OrbitToPower exchange",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/context#OrbitProfile"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#PayloadToCommunications",
+        "PayloadToCommunications exchange",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/mission-analysis/context#DataVolume"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#PayloadToGround",
+        "PayloadToGround exchange",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+        "https://cdf.example/mission-analysis/context#DataVolume"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#PowerToCommunications",
+        "Give the communication equipment its supply voltages",
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/mission-analysis/context#PowerBudget"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#PowerToThermal",
+        "PowerToThermal exchange",
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+        "https://cdf.example/mission-analysis/context#PowerBudget"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#ReliabilityToCommunications",
+        "Give the communication subsystems their reliability targets",
+        "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/mission-analysis/context#ReliabilityAllocation"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#ReliabilityToDataHandling",
+        "Give the OBC its reliability target",
+        "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+        "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+        "https://cdf.example/mission-analysis/context#ReliabilityAllocation"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#StructuresToCommunications",
+        "Give the communication equipment its accommodation envelope",
+        "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/mission-analysis/context#Accommodation"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#SystemsToCommunications",
+        "Give the communication equipment its mass allocations",
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/mission-analysis/context#MassEnvelope"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#ThermalToPower",
+        "ThermalToPower exchange",
+        "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/context#ThermalCase"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#DataHandlingToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#DataHandlingToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Size the TT&C data rates from the daily telemetry",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Size the TT&C data rates from the daily telemetry",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#TelemetryVolume",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#TelemetryVolume"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#EnvironmentToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#EnvironmentToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Give the communication equipment its radiation dose",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Give the communication equipment its radiation dose",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#RadiationCase",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#RadiationCase"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#GroundToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#GroundToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Size the link data rates from the ground contact time",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Size the link data rates from the ground contact time",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ContactPlan",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ContactPlan"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#OrbitToEnvironment",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#OrbitToEnvironment"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "OrbitToEnvironment exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "OrbitToEnvironment exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitProfile",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#OrbitProfile"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#OrbitToPower",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#OrbitToPower"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "OrbitToPower exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "OrbitToPower exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitProfile",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#OrbitProfile"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#PayloadToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#PayloadToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "PayloadToCommunications exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PayloadToCommunications exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataVolume",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataVolume"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#PayloadToGround",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#PayloadToGround"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "PayloadToGround exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PayloadToGround exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataVolume",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataVolume"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#PowerToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#PowerToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Give the communication equipment its supply voltages",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Give the communication equipment its supply voltages",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#PowerBudget",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#PowerBudget"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#PowerToThermal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#PowerToThermal"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "PowerToThermal exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PowerToThermal exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#PowerBudget",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#PowerBudget"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Give the communication subsystems their reliability targets",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Give the communication subsystems their reliability targets",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ReliabilityAllocation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ReliabilityAllocation"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToDataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToDataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Give the OBC its reliability target",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Give the OBC its reliability target",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ReliabilityAllocation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ReliabilityAllocation"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#StructuresToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#StructuresToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Give the communication equipment its accommodation envelope",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Give the communication equipment its accommodation envelope",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Accommodation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Accommodation"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#SystemsToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#SystemsToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Give the communication equipment its mass allocations",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Give the communication equipment its mass allocations",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#MassEnvelope",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#MassEnvelope"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ThermalToPower",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#ThermalToPower"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "ThermalToPower exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "ThermalToPower exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ThermalCase",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ThermalCase"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ],
+    "rowTypes": [
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange",
+      "https://www.modelware.io/sierra/cdf#Exchange"
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#00838f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(0, 0, 0, 0.04)"
+        }
+      }
+    ]
+  }
+}

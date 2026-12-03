@@ -1,0 +1,308 @@
+{
+  "blockId": "block-table-8e96db81",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Exchange",
+      "Gap"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/exchanges#DataHandlingToCommunications",
+        "Recipient does not declare needing data"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#EnvironmentToCommunications",
+        "Recipient does not declare needing data"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#GroundToCommunications",
+        "Recipient does not declare needing data"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#PowerToCommunications",
+        "Recipient does not declare needing data"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#ReliabilityToCommunications",
+        "Recipient does not declare needing data"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#ReliabilityToDataHandling",
+        "Recipient does not declare needing data"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#StructuresToCommunications",
+        "Recipient does not declare needing data"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#SystemsToCommunications",
+        "Recipient does not declare needing data"
+      ],
+      [
+        "https://cdf.example/mission-analysis/exchanges#ThermalToPower",
+        "Recipient does not declare needing data"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#DataHandlingToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#DataHandlingToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#EnvironmentToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#EnvironmentToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#GroundToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#GroundToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#PowerToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#PowerToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToDataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToDataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#StructuresToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#StructuresToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#SystemsToCommunications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#SystemsToCommunications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ThermalToPower",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/exchanges#ThermalToPower"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Recipient does not declare needing data",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recipient does not declare needing data",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#00838f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"Gap\"]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

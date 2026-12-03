@@ -1,0 +1,838 @@
+{
+  "blockId": "block-table-e944c35f",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Element",
+      "Gap"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#BatteryUnit",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#CableHarness",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#CommunicationAntenna",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#DeploymentMechanism",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GNSSAntenna",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GNSSReceiver",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#Heaters",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#MultispectralCamera",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PayloadDataProcessor",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PrimaryStructure",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PropulsionModule",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#ReactionWheel",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#SBandGroundTerminal",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#SolarArray",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#StarTracker",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#Transceiver",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandAntenna",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandGroundTerminal",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "No mass entered yet"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#CableHarness",
+        "Part has no ports"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#DeploymentMechanism",
+        "Part has no ports"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PrimaryStructure",
+        "Part has no ports"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#ReactionWheel",
+        "Part has no ports"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#StarTracker.Attitude_Out",
+        "Port not connected"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#BatteryUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#BatteryUnit"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CableHarness",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CableHarness"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DeploymentMechanism",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DeploymentMechanism"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSReceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSReceiver"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#Heaters",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Heaters"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#MultispectralCamera",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MultispectralCamera"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PrimaryStructure",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PrimaryStructure"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionModule",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionModule"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#ReactionWheel",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ReactionWheel"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#SBandGroundTerminal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#SBandGroundTerminal"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#SolarArray",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#SolarArray"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#StarTracker",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StarTracker"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#Transceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Transceiver"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandGroundTerminal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandGroundTerminal"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No mass entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No mass entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CableHarness",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CableHarness"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Part has no ports",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Part has no ports",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DeploymentMechanism",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DeploymentMechanism"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Part has no ports",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Part has no ports",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PrimaryStructure",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PrimaryStructure"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Part has no ports",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Part has no ports",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#ReactionWheel",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ReactionWheel"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Part has no ports",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Part has no ports",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#StarTracker.Attitude_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#StarTracker.Attitude_Out"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Port not connected",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Port not connected",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#e65100",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"Gap\" && value === \"No responsible discipline\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Gap\" && (value === \"Port not connected\" || value === \"Part has no ports\" || value === \"Connection transfers nothing\" || value === \"Part not placed in any subsystem\")]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "selector": "cell[col === \"Gap\" && value === \"No mass entered yet\"]",
+        "target": "value",
+        "style": {
+          "color": "#455a64",
+          "background-color": "#eceff1",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "blockId": "block-table-e9c72822",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Description",
+      "Kind",
+      "Parent",
+      "ResponsibleDiscipline"
+    ],
+    "rows": [
+      [
+        "Load-carrying structure, factor of safety 1.25 on launcher loads.",
+        "Physical part",
+        "https://cdf.example/system-analysis/components#StructureSubsystem",
+        "https://cdf.example/mission-analysis/context#Structures"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Load-carrying structure, factor of safety 1.25 on launcher loads.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Load-carrying structure, factor of safety 1.25 on launcher loads.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Physical part",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Physical part",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#StructureSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StructureSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"ResponsibleDiscipline\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      }
+    ]
+  }
+}

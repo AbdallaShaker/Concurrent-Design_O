@@ -1,0 +1,633 @@
+{
+  "blockId": "block-graph-a363a897",
+  "kind": "graph",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "subject",
+      "predicate",
+      "object"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#AttitudeControlAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "https://cdf.example/views#prerequisiteFor",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#AttitudeControlAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#AttitudeControlAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/views#prerequisiteFor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/views#prerequisiteFor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "layout": {
+      "mode": "dag",
+      "fit": true,
+      "padding": 30,
+      "dag": {
+        "rankDir": "LR",
+        "nodeSep": 40,
+        "rankSep": 120
+      }
+    },
+    "stylesheet": [
+      {
+        "selector": "node[value.endsWith(\"#SystemsAnalysis\")]",
+        "group": "SystemsAnalysis",
+        "style": {
+          "fill": "#5c6bc0",
+          "stroke": "#5c6bc0"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#SystemsAnalysis\")]",
+        "style": {
+          "stroke": "#5c6bc0",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#OrbitAnalysis\")]",
+        "group": "OrbitAnalysis",
+        "style": {
+          "fill": "#1e88e5",
+          "stroke": "#1e88e5"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#OrbitAnalysis\")]",
+        "style": {
+          "stroke": "#1e88e5",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#EnvironmentAnalysis\")]",
+        "group": "EnvironmentAnalysis",
+        "style": {
+          "fill": "#8e24aa",
+          "stroke": "#8e24aa"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#EnvironmentAnalysis\")]",
+        "style": {
+          "stroke": "#8e24aa",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#PowerAnalysis\")]",
+        "group": "PowerAnalysis",
+        "style": {
+          "fill": "#fb8c00",
+          "stroke": "#fb8c00"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#PowerAnalysis\")]",
+        "style": {
+          "stroke": "#fb8c00",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#CommunicationsAnalysis\")]",
+        "group": "CommunicationsAnalysis",
+        "style": {
+          "fill": "#00acc1",
+          "stroke": "#00acc1"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#CommunicationsAnalysis\")]",
+        "style": {
+          "stroke": "#00acc1",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#PayloadAnalysis\")]",
+        "group": "PayloadAnalysis",
+        "style": {
+          "fill": "#43a047",
+          "stroke": "#43a047"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#PayloadAnalysis\")]",
+        "style": {
+          "stroke": "#43a047",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#GroundStationAnalysis\")]",
+        "group": "GroundStationAnalysis",
+        "style": {
+          "fill": "#6d4c41",
+          "stroke": "#6d4c41"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#GroundStationAnalysis\")]",
+        "style": {
+          "stroke": "#6d4c41",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#StructuresAnalysis\")]",
+        "group": "StructuresAnalysis",
+        "style": {
+          "fill": "#757575",
+          "stroke": "#757575"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#StructuresAnalysis\")]",
+        "style": {
+          "stroke": "#757575",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#ThermalAnalysis\")]",
+        "group": "ThermalAnalysis",
+        "style": {
+          "fill": "#e53935",
+          "stroke": "#e53935"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#ThermalAnalysis\")]",
+        "style": {
+          "stroke": "#e53935",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "node[value.endsWith(\"#ThermalReviewActivity\")]",
+        "group": "ThermalReviewActivity",
+        "style": {
+          "fill": "#d81b60",
+          "stroke": "#d81b60"
+        }
+      },
+      {
+        "selector": "edge[source.value.endsWith(\"#ThermalReviewActivity\")]",
+        "style": {
+          "stroke": "#d81b60",
+          "stroke-width": 2
+        }
+      },
+      {
+        "selector": "edge[(source.value.endsWith(\"#PowerAnalysis\") && target.value.endsWith(\"#ThermalAnalysis\")) || (source.value.endsWith(\"#ThermalAnalysis\") && target.value.endsWith(\"#PowerAnalysis\"))]",
+        "style": {
+          "stroke": "#b71c1c",
+          "stroke-width": 4,
+          "stroke-dasharray": "6 4"
+        }
+      }
+    ]
+  }
+}

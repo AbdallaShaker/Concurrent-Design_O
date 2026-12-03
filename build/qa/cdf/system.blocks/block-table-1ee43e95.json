@@ -1,0 +1,1317 @@
+{
+  "blockId": "block-table-1ee43e95",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Connection",
+      "FromPart",
+      "FromDiscipline",
+      "ToPart",
+      "ToDiscipline",
+      "Status"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/connections#GNSS_to_OBC",
+        "https://cdf.example/system-analysis/components#GNSSReceiver",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#OBC_to_DTS",
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#OBC_to_GNSS",
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://cdf.example/system-analysis/components#GNSSReceiver",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#OBC_to_TTC",
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://cdf.example/system-analysis/components#Transceiver",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#PCDU_to_DTS",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#PCDU_to_GNSS",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#GNSSReceiver",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#PCDU_to_Heaters",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#Heaters",
+        "https://cdf.example/mission-analysis/context#Thermal",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#PCDU_to_TTC",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#Transceiver",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#Processor_to_DTS",
+        "https://cdf.example/system-analysis/components#PayloadDataProcessor",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#SBand_Downlink",
+        "https://cdf.example/system-analysis/components#CommunicationAntenna",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://cdf.example/system-analysis/components#SBandGroundTerminal",
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#SBand_Uplink",
+        "https://cdf.example/system-analysis/components#SBandGroundTerminal",
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "https://cdf.example/system-analysis/components#CommunicationAntenna",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#XBand_Downlink",
+        "https://cdf.example/system-analysis/components#XBandAntenna",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://cdf.example/system-analysis/components#XBandGroundTerminal",
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "Coordinated"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#OBC_to_PCDU",
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        "No recorded exchange"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#OBC_to_Payload",
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://cdf.example/system-analysis/components#PayloadDataProcessor",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "No recorded exchange"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#PCDU_to_Camera",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#MultispectralCamera",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "No recorded exchange"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#PCDU_to_OBC",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "No recorded exchange"
+      ],
+      [
+        "https://cdf.example/system-analysis/connections#PCDU_to_Propulsion",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#PropulsionModule",
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        "No recorded exchange"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#GNSS_to_OBC",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#GNSS_to_OBC"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSReceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSReceiver"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC_to_DTS",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC_to_DTS"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC_to_GNSS",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC_to_GNSS"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSReceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSReceiver"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC_to_TTC",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC_to_TTC"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#Transceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Transceiver"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU_to_DTS",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU_to_DTS"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU_to_GNSS",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU_to_GNSS"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSReceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSReceiver"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU_to_Heaters",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU_to_Heaters"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#Heaters",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Heaters"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Thermal"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU_to_TTC",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU_to_TTC"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#Transceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Transceiver"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#Processor_to_DTS",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#Processor_to_DTS"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#SBand_Downlink",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#SBand_Downlink"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#SBandGroundTerminal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#SBandGroundTerminal"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#SBand_Uplink",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#SBand_Uplink"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#SBandGroundTerminal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#SBandGroundTerminal"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XBand_Downlink",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XBand_Downlink"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandGroundTerminal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandGroundTerminal"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Coordinated",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Coordinated",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC_to_PCDU",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC_to_PCDU"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No recorded exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No recorded exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC_to_Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC_to_Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No recorded exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No recorded exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU_to_Camera",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU_to_Camera"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#MultispectralCamera",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MultispectralCamera"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No recorded exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No recorded exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU_to_OBC",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU_to_OBC"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No recorded exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No recorded exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU_to_Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU_to_Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionModule",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionModule"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No recorded exchange",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No recorded exchange",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#00796b",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(0, 121, 107, 0.08)"
+        }
+      },
+      {
+        "selector": "cell[col === \"Status\" && value === \"Coordinated\"]",
+        "target": "value",
+        "style": {
+          "color": "#1b5e20",
+          "background-color": "#c8e6c9",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Status\" && value === \"No recorded exchange\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

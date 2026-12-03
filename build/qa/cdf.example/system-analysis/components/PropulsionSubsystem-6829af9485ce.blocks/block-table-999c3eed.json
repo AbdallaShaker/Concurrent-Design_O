@@ -1,0 +1,91 @@
+{
+  "blockId": "block-table-999c3eed",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Description",
+      "Kind",
+      "Parent",
+      "ResponsibleDiscipline"
+    ],
+    "rows": [
+      [
+        "Holds the orbit altitude for five years and performs end-of-life disposal.",
+        "Subsystem",
+        "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+        "https://cdf.example/mission-analysis/context#Propulsion"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Holds the orbit altitude for five years and performs end-of-life disposal.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Holds the orbit altitude for five years and performs end-of-life disposal.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"ResponsibleDiscipline\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      }
+    ]
+  }
+}

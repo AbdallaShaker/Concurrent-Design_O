@@ -1,0 +1,1192 @@
+{
+  "blockId": "block-table-73d69abb",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Element",
+      "Parts",
+      "Weighed",
+      "TotalMass",
+      "Completeness"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+        "19",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PowerSubsystem",
+        "3",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#AOCSSubsystem",
+        "2",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+        "2",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#DTSSubsystem",
+        "2",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GNSSSubsystem",
+        "2",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GroundControlStation",
+        "2",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GroundSegment",
+        "2",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PayloadSubsystem",
+        "2",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#HarnessSubsystem",
+        "1",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+        "1",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OBDHSubsystem",
+        "1",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PropulsionSubsystem",
+        "1",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#StructureSubsystem",
+        "1",
+        "0",
+        "not entered yet",
+        "0%"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#ThermalSubsystem",
+        "1",
+        "0",
+        "not entered yet",
+        "0%"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "19",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "19",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "3",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "3",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AOCSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AOCSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DTSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DTSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GroundControlStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GroundControlStation"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GroundSegment",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GroundSegment"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#HarnessSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#HarnessSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OBDHSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OBDHSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#StructureSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StructureSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#ThermalSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ThermalSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#2e7d32",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(46, 125, 50, 0.08)"
+        }
+      },
+      {
+        "selector": "cell[col === \"Completeness\" && value === \"100%\"]",
+        "target": "value",
+        "style": {
+          "color": "#1b5e20",
+          "background-color": "#c8e6c9",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Completeness\" && value === \"0%\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "selector": "cell[col === \"Completeness\" && value !== \"0%\" && value !== \"100%\"]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      }
+    ]
+  }
+}

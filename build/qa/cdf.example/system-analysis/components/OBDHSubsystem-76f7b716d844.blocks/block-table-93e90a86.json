@@ -1,0 +1,505 @@
+{
+  "blockId": "block-table-93e90a86",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Owner",
+      "Port",
+      "Direction",
+      "Peer",
+      "Item"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/system-analysis/connections#OBC.CAN_Out",
+        "Out",
+        "https://cdf.example/system-analysis/connections#Transceiver.CAN_In",
+        "https://cdf.example/system-analysis/connections#CANTraffic"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/system-analysis/connections#OBC.CAN_Out",
+        "Out",
+        "https://cdf.example/system-analysis/connections#GNSS.CAN_In",
+        "https://cdf.example/system-analysis/connections#CANTraffic"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/system-analysis/connections#OBC.CAN_Out",
+        "Out",
+        "https://cdf.example/system-analysis/connections#PCDU.CAN_In",
+        "https://cdf.example/system-analysis/connections#CANTraffic"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/system-analysis/connections#OBC.PPS_In",
+        "In",
+        "https://cdf.example/system-analysis/connections#GNSS.PPS_Out",
+        "https://cdf.example/system-analysis/connections#TimeSync"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/system-analysis/connections#OBC.Power_In",
+        "In",
+        "https://cdf.example/system-analysis/connections#PCDU.Bus_Out",
+        "https://cdf.example/system-analysis/connections#RegulatedPower"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/system-analysis/connections#OBC.RS422_Out",
+        "Out",
+        "https://cdf.example/system-analysis/connections#Processor.RS422_In",
+        "https://cdf.example/system-analysis/connections#PayloadCommands"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/system-analysis/connections#OBC.RS422_Out",
+        "Out",
+        "https://cdf.example/system-analysis/connections#XTransmitter.RS422_In",
+        "https://cdf.example/system-analysis/connections#DTSCommands"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC.CAN_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC.CAN_Out"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Out",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Out",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#Transceiver.CAN_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#Transceiver.CAN_In"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#CANTraffic",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#CANTraffic"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC.CAN_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC.CAN_Out"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Out",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Out",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#GNSS.CAN_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#GNSS.CAN_In"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#CANTraffic",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#CANTraffic"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC.CAN_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC.CAN_Out"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Out",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Out",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU.CAN_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU.CAN_In"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#CANTraffic",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#CANTraffic"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC.PPS_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC.PPS_In"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "In",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "In",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#GNSS.PPS_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#GNSS.PPS_Out"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#TimeSync",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#TimeSync"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC.Power_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC.Power_In"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "In",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "In",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU.Bus_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU.Bus_Out"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#RegulatedPower",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#RegulatedPower"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC.RS422_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC.RS422_Out"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Out",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Out",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#Processor.RS422_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#Processor.RS422_In"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PayloadCommands",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PayloadCommands"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC.RS422_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC.RS422_Out"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Out",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Out",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XTransmitter.RS422_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XTransmitter.RS422_In"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#DTSCommands",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#DTSCommands"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#00796b",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(0, 121, 107, 0.08)"
+        }
+      },
+      {
+        "selector": "cell[col === \"Peer\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      },
+      {
+        "selector": "cell[col === \"Direction\" && value === \"In\"]",
+        "target": "value",
+        "style": {
+          "color": "#0d47a1",
+          "background-color": "#bbdefb",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Direction\" && value === \"Out\"]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "blockId": "block-table-350d9639",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Description",
+      "Kind",
+      "Parent",
+      "ResponsibleDiscipline"
+    ],
+    "rows": [
+      [
+        "Runs command and data handling: collects telemetry, sets operating modes and controls the satellite bus.",
+        "Subsystem",
+        "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+        "https://cdf.example/mission-analysis/context#DataHandling"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Runs command and data handling: collects telemetry, sets operating modes and controls the satellite bus.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Runs command and data handling: collects telemetry, sets operating modes and controls the satellite bus.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"ResponsibleDiscipline\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      }
+    ]
+  }
+}

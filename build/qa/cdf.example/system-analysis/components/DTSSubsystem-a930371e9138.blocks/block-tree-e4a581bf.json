@@ -1,0 +1,165 @@
+{
+  "blockId": "block-tree-e4a581bf",
+  "kind": "tree",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "focus",
+      "Responsible discipline",
+      "contains"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#XBandAntenna",
+        "https://cdf.example/mission-analysis/context#Communications",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#DTSSubsystem",
+        "",
+        "https://cdf.example/system-analysis/components#XBandAntenna, https://cdf.example/system-analysis/components#XBandTransmitter"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/mission-analysis/context#Communications",
+        ""
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DTSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DTSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandAntenna, https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandAntenna"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "columns": {
+      "this": {
+        "label": "Element"
+      },
+      "responsibleDiscipline": {
+        "label": "Responsible discipline"
+      }
+    },
+    "containment": [
+      "base:contains"
+    ],
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"responsibleDiscipline\" && value === \"unassigned\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

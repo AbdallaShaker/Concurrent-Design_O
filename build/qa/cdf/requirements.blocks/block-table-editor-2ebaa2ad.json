@@ -1,0 +1,1118 @@
+{
+  "blockId": "block-table-editor-2ebaa2ad",
+  "kind": "table-editor",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "this",
+      "Requirement statement",
+      "Stakeholder",
+      "Concern",
+      "Responsible discipline",
+      "Addressing activity"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "The satellite shall operate for at least 5 years without degradation in performance",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#LifetimeConcern",
+        "https://cdf.example/mission-analysis/context#Reliability",
+        "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "The satellite shall comply with ECSS standards in debris mitigation standards, including end-of-life disposal",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#SustainabilityConcern",
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "The ground station shall provide authentication and confidentiality for the uplink commands of the control communication channel",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#SecurityConcern",
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "The satellite shall be launched in Q2 of 2030",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#LaunchConcern",
+        "https://cdf.example/mission-analysis/context#Systems",
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "The satellite shall have a mass of less than 350 kg",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#LaunchConcern",
+        "https://cdf.example/mission-analysis/context#Systems",
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "The satellite shall operate in Sun-Synchronous Low Earth Orbit",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#CoverageConcern",
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "The satellite revisit time shall be less than 5 days",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#CoverageConcern",
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "The satellite shall capture RGB images for the Egyptian territory",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#ImageQualityConcern",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "The satellite images shall be used in agriculture applications",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#ImageQualityConcern",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "The satellite shall provide images with illumination between 20 degrees and 80 degrees sun elevation angle",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#ImageQualityConcern",
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "The satellite shall support a TT&C communication subsystem for telemetry and telecommands in addition to a DTS for payload data downlink",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#DataDeliveryConcern",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "The satellite shall provide a payload image resolution with at least 2.5 meters",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#ImageQualityConcern",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "The ground station shall provide payload data and telemetry reception from satellite in addition to commands transmission to satellite",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#DataDeliveryConcern",
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_1"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall operate for at least 5 years without degradation in performance",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall operate for at least 5 years without degradation in performance",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#LifetimeConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#LifetimeConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Reliability",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Reliability"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_10"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall comply with ECSS standards in debris mitigation standards, including end-of-life disposal",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall comply with ECSS standards in debris mitigation standards, including end-of-life disposal",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#SustainabilityConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#SustainabilityConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_11"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The ground station shall provide authentication and confidentiality for the uplink commands of the control communication channel",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The ground station shall provide authentication and confidentiality for the uplink commands of the control communication channel",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#SecurityConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#SecurityConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_12"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall be launched in Q2 of 2030",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall be launched in Q2 of 2030",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#LaunchConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#LaunchConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Systems",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Systems"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_2"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall have a mass of less than 350 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall have a mass of less than 350 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#LaunchConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#LaunchConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Systems",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Systems"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_3"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall operate in Sun-Synchronous Low Earth Orbit",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall operate in Sun-Synchronous Low Earth Orbit",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#CoverageConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#CoverageConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_4"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite revisit time shall be less than 5 days",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite revisit time shall be less than 5 days",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#CoverageConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#CoverageConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_5"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall capture RGB images for the Egyptian territory",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall capture RGB images for the Egyptian territory",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ImageQualityConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ImageQualityConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_6"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite images shall be used in agriculture applications",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite images shall be used in agriculture applications",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ImageQualityConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ImageQualityConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_7"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall provide images with illumination between 20 degrees and 80 degrees sun elevation angle",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall provide images with illumination between 20 degrees and 80 degrees sun elevation angle",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ImageQualityConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ImageQualityConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall support a TT&C communication subsystem for telemetry and telecommands in addition to a DTS for payload data downlink",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall support a TT&C communication subsystem for telemetry and telecommands in addition to a DTS for payload data downlink",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataDeliveryConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataDeliveryConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_8"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall provide a payload image resolution with at least 2.5 meters",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall provide a payload image resolution with at least 2.5 meters",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ImageQualityConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ImageQualityConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_9"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The ground station shall provide payload data and telemetry reception from satellite in addition to commands transmission to satellite",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The ground station shall provide payload data and telemetry reception from satellite in addition to commands transmission to satellite",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataDeliveryConcern",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataDeliveryConcern"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ],
+    "rowTypes": [
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement",
+      "https://www.modelware.io/sierra/cdf#MissionRequirement"
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#1565c0",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(0, 0, 0, 0.04)"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,665 @@
+{
+  "blockId": "block-table-e1de0afb",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Requirement",
+      "Stakeholder",
+      "Discipline",
+      "Activity"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Reliability",
+        "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Systems",
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Systems",
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "https://cdf.example/mission-analysis/context#Customer",
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_1"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Reliability",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Reliability"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_10"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_11"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_12"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Systems",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Systems"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_2"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Systems",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Systems"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_3"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_4"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_5"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_6"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_7"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_8"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_9"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Customer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Customer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#1565c0",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(21, 101, 192, 0.08)"
+        }
+      },
+      {
+        "selector": "cell[(col === \"Discipline\" || col === \"Activity\" || col === \"Stakeholder\") && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      }
+    ]
+  }
+}

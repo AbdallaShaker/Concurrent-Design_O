@@ -1,0 +1,62 @@
+{
+  "blockId": "block-table-7d583214",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Owner",
+      "Port",
+      "Direction",
+      "Peer",
+      "Item"
+    ],
+    "rows": [],
+    "rowsTyped": []
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#00796b",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(0, 121, 107, 0.08)"
+        }
+      },
+      {
+        "selector": "cell[col === \"Peer\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      },
+      {
+        "selector": "cell[col === \"Direction\" && value === \"In\"]",
+        "target": "value",
+        "style": {
+          "color": "#0d47a1",
+          "background-color": "#bbdefb",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Direction\" && value === \"Out\"]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

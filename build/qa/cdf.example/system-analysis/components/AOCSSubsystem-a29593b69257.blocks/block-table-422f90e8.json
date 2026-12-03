@@ -1,0 +1,91 @@
+{
+  "blockId": "block-table-422f90e8",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Description",
+      "Kind",
+      "Parent",
+      "ResponsibleDiscipline"
+    ],
+    "rows": [
+      [
+        "Determines and controls attitude for nadir pointing and roll manoeuvres of up to 5 degrees.",
+        "Subsystem",
+        "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+        "https://cdf.example/mission-analysis/context#AttitudeControl"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Determines and controls attitude for nadir pointing and roll manoeuvres of up to 5 degrees.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Determines and controls attitude for nadir pointing and roll manoeuvres of up to 5 degrees.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#AttitudeControl",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#AttitudeControl"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"ResponsibleDiscipline\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      }
+    ]
+  }
+}

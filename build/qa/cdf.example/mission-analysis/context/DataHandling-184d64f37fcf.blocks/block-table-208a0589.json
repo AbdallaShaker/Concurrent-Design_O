@@ -1,0 +1,71 @@
+{
+  "blockId": "block-table-208a0589",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Activity",
+      "Expert",
+      "Requirement"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+        "https://cdf.example/mission-analysis/context#DataHandlingExpert",
+        ""
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandlingExpert",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandlingExpert"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#6a1b9a",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(106, 27, 154, 0.08)"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1643 @@
+{
+  "blockId": "block-matrix-f269233a",
+  "kind": "matrix",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "row",
+      "column",
+      "value"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "4"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "2"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "1"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "65"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "21"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "16"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "7"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Environment",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Environment",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Environment",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "2"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#GroundStation",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "5"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "3"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "5"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Orbit",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "6"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "3"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "16"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "14"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "17"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "4"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "1"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "3"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "2"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Reliability",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "1"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Reliability",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "11"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Reliability",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "1"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Structures",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Structures",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "18"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Structures",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "2"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Systems",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "2"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Systems",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Systems",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "3"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Thermal",
+        "https://www.modelware.io/sierra/cdf#MissionRequirement",
+        "0"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Thermal",
+        "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+        "11"
+      ],
+      [
+        "https://cdf.example/mission-analysis/context#Thermal",
+        "https://www.modelware.io/sierra/cdf#SystemRequirement",
+        "3"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#AttitudeControl",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#AttitudeControl"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#AttitudeControl",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#AttitudeControl"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "4",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "4",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#AttitudeControl",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#AttitudeControl"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "65",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "65",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "21",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "16",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "16",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "7",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "7",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Environment",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Environment"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Environment",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Environment"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Environment",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Environment"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStation",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStation"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "5",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "5",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "3",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "3",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "5",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "5",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Orbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Orbit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "6",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "6",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "3",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "3",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "16",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "16",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "17",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "17",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "4",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "4",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "3",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "3",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Reliability",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Reliability"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Reliability",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Reliability"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "11",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "11",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Reliability",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Reliability"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "18",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "18",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Systems",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Systems"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Systems",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Systems"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Systems",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Systems"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "3",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "3",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Thermal"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#MissionRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#MissionRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Thermal"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SubsystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "11",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "11",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Thermal"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://www.modelware.io/sierra/cdf#SystemRequirement",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://www.modelware.io/sierra/cdf#SystemRequirement"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "3",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "3",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "rowColumnLabel": "Discipline \\ Level",
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#00695c",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[value === \"0\"]",
+        "style": {
+          "background-color": "#ffcdd2",
+          "color": "#b71c1c"
+        }
+      },
+      {
+        "selector": "cell[value !== \"0\" && value !== \"\"]",
+        "style": {
+          "background-color": "#c8e6c9",
+          "color": "#1b5e20",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

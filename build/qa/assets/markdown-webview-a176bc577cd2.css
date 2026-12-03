@@ -1,0 +1,2630 @@
+/* Copyright (c) 2026 Modelware. All rights reserved. */
+
+html,
+body {
+  font-family: var(--markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", system-ui, "Ubuntu", "Droid Sans", sans-serif);
+  font-size: var(--markdown-font-size, 14px);
+  padding: 0 26px;
+  line-height: var(--markdown-line-height, 22px);
+  word-wrap: break-word;
+  color: var(--vscode-editor-foreground, var(--oml-static-foreground, #24292f));
+  background: var(--vscode-editor-background, var(--oml-static-background, #ffffff));
+}
+
+body {
+  padding-top: 1em;
+}
+
+/* Static-page theme tokens used by renderers when VS Code tokens are unavailable. */
+:root {
+  --oml-static-foreground: #24292f;
+  --oml-static-background: #ffffff;
+  --oml-static-muted: #57606a;
+  --oml-static-border: #d0d7de;
+  --oml-static-link: #0969da;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --oml-static-foreground: #e6edf3;
+    --oml-static-background: #0d1117;
+    --oml-static-muted: #8b949e;
+    --oml-static-border: #30363d;
+    --oml-static-link: #58a6ff;
+  }
+}
+
+/* Hide OML code blocks until they're replaced by rendered panels to prevent flash of code */
+pre > code.language-table,
+pre > code.language-tree,
+pre > code.language-graph,
+pre > code.language-chart,
+pre > code.language-diagram,
+pre > code.language-list,
+pre > code.language-text,
+pre > code.language-matrix,
+pre > code.language-table-editor,
+pre > code.language-js,
+pre > code.language-javascript,
+pre > code.language-python,
+pre > code.language-r {
+  display: none;
+}
+
+.oml-md-js-result {
+  margin: 1rem 0;
+}
+
+.oml-md-js-result:empty {
+  display: none;
+}
+
+pre.oml-md-js-text-output {
+  font-family: var(--vscode-editor-font-family, monospace);
+  font-size: 0.9em;
+  background: var(--vscode-textBlockQuote-background, var(--oml-static-background, #f6f8fa));
+  border: 1px solid var(--vscode-editorWidget-border, var(--oml-static-border, #d0d7de));
+  border-radius: 6px !important;
+  padding: 0.5rem 0.75rem !important;
+  margin: 0.25rem 0;
+  white-space: pre-wrap;
+  overflow: visible !important;
+  color: var(--vscode-editor-foreground, var(--oml-static-foreground, #24292f));
+}
+
+.oml-md-js-html-output {
+  margin: 0.25rem 0;
+  color: var(--vscode-editor-foreground, var(--oml-static-foreground, #24292f));
+}
+
+.oml-md-js-html-output ul,
+.oml-md-js-html-output ol {
+  padding-left: 2em;
+}
+
+.oml-md-js-html-output li {
+  color: var(--vscode-editor-foreground, var(--oml-static-foreground, #24292f));
+}
+
+.oml-md-js-error {
+  border: 1px solid var(--vscode-inputValidation-errorBorder, #f14c4c);
+  background: var(--vscode-inputValidation-errorBackground, rgba(241, 76, 76, 0.1));
+  color: var(--vscode-errorForeground, #f14c4c);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  margin: 0.25rem 0;
+  font-family: var(--vscode-editor-font-family, monospace);
+  font-size: 0.9em;
+  white-space: pre-wrap;
+}
+
+.oml-md-js-empty {
+  color: var(--vscode-descriptionForeground, #666);
+  font-style: italic;
+  margin: 0.25rem 0;
+}
+
+pre.oml-md-js-stderr {
+  font-family: var(--vscode-editor-font-family, monospace);
+  font-size: 0.85em;
+  color: var(--vscode-descriptionForeground, #888);
+  background: transparent;
+  border: none;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow: visible !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ol,
+ul,
+pre {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  line-height: 1.25;
+}
+
+#code-csp-warning {
+  position: fixed;
+  top: 0;
+  right: 0;
+  color: #fff;
+  margin: 16px;
+  text-align: center;
+  font-size: 12px;
+  font-family: sans-serif;
+  background-color: #444;
+  cursor: pointer;
+  padding: 6px;
+  box-shadow: 1px 1px 1px rgb(0 0 0 / 25%);
+}
+
+#code-csp-warning:hover {
+  text-decoration: none;
+  background-color: #007acc;
+  box-shadow: 2px 2px 2px rgb(0 0 0 / 25%);
+}
+
+body.scrollBeyondLastLine {
+  margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+  position: relative;
+}
+
+body.showEditorSelection :not(tr, ul, ol).code-active-line::before,
+body.showEditorSelection :not(tr, ul, ol).code-line:hover::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: -12px;
+  height: 100%;
+}
+
+.vscode-high-contrast.showEditorSelection :not(tr, ul, ol).code-line .code-line:hover::before {
+  border-left: none;
+}
+
+body.showEditorSelection li.code-active-line::before,
+body.showEditorSelection li.code-line:hover::before {
+  left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line::before {
+  border-left: 3px solid rgb(0 0 0 / 15%);
+}
+
+.vscode-light.showEditorSelection .code-line:hover::before {
+  border-left: 3px solid rgb(0 0 0 / 40%);
+}
+
+.vscode-dark.showEditorSelection .code-active-line::before {
+  border-left: 3px solid rgb(255 255 255 / 40%);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover::before {
+  border-left: 3px solid rgb(255 255 255 / 60%);
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line::before {
+  border-left: 3px solid rgb(255 160 0 / 70%);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover::before {
+  border-left: 3px solid rgb(255 160 0);
+}
+
+sub,
+sup {
+  line-height: 0;
+}
+
+ul ul:first-child,
+ul ol:first-child,
+ol ul:first-child,
+ol ol:first-child {
+  margin-bottom: 0;
+}
+
+img,
+video {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+a {
+  color: var(--vscode-textLink-foreground);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 1px solid -webkit-focus-ring-color;
+  outline-offset: -1px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+li p {
+  margin-bottom: 0.7em;
+}
+
+ul,
+ol {
+  margin-bottom: 0.7em;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  border-bottom: 1px solid;
+}
+
+h1 {
+  font-size: 2em;
+  margin-top: 0;
+  padding-bottom: 0.3em;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+}
+
+h2 {
+  font-size: 1.5em;
+  padding-bottom: 0.3em;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+}
+
+h3 {
+  font-size: 1.25em;
+}
+
+h4 {
+  font-size: 1em;
+}
+
+h5 {
+  font-size: 0.875em;
+}
+
+h6 {
+  font-size: 0.85em;
+}
+
+table {
+  border-collapse: collapse;
+  margin-bottom: 0.7em;
+}
+
+th {
+  text-align: left;
+  border-bottom: 1px solid;
+}
+
+th,
+td {
+  padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+  border-top: 1px solid;
+}
+
+blockquote {
+  margin: 0;
+  padding: 0 16px 0 10px;
+  border-left-width: 5px;
+  border-left-style: solid;
+  border-radius: 2px;
+}
+
+code {
+  font-family: var(--vscode-editor-font-family, "SF Mono", Monaco, Menlo, Consolas, "Ubuntu Mono", "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace);
+  font-size: 1em;
+  line-height: 1.357em;
+}
+
+body.wordWrap pre {
+  white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+  padding: 16px;
+  border-radius: 3px;
+  overflow: auto;
+}
+
+pre code {
+  display: inline-block;
+  color: var(--vscode-editor-foreground);
+  tab-size: 4;
+  background: none;
+}
+
+pre {
+  background-color: var(--vscode-textCodeBlock-background);
+  border: 1px solid var(--vscode-widget-border);
+}
+
+.vscode-high-contrast h1 {
+  border-color: #000;
+}
+
+.vscode-light th {
+  border-color: rgb(0 0 0 / 69%);
+}
+
+.oml-md-result {
+  margin-top: 8px;
+  margin-bottom: 18px;
+  border: 1px solid var(--vscode-editorWidget-border);
+  border-radius: 6px;
+  background: var(--vscode-editorWidget-background);
+  overflow: auto;
+}
+
+.oml-md-result-table {
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.oml-md-result-plain {
+  border: none;
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.oml-md-result-message {
+  padding: 10px 12px;
+  font-size: 12px;
+}
+
+.oml-md-result-error {
+  border-color: var(--vscode-inputValidation-errorBorder);
+  background: var(--vscode-inputValidation-errorBackground);
+}
+
+.oml-md-result-unimplemented {
+  border-color: var(--vscode-inputValidation-warningBorder);
+  background: var(--vscode-inputValidation-warningBackground);
+}
+
+/* A block that was deliberately not executed (a template previewed with no invocation context). Nothing
+   is wrong, so it keeps the plain result frame and only dims its text — deliberately not tinted like the
+   error/warning variants above. */
+.oml-md-result-placeholder .oml-md-result-message {
+  color: var(--vscode-descriptionForeground);
+  font-style: italic;
+}
+
+.oml-md-table-wrapper {
+  overflow: auto;
+  border: 1px solid var(--vscode-editorWidget-border);
+  border-radius: 4px;
+}
+
+.oml-md-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  margin: 0;
+  table-layout: auto;
+}
+
+.oml-md-table thead th {
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid var(--vscode-editorWidget-border);
+  border-right: 1px solid var(--vscode-editorWidget-border);
+  padding: 8px 10px;
+  background: var(--vscode-editor-background);
+  cursor: pointer;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  user-select: none;
+}
+
+.oml-md-table thead th:last-child {
+  border-right: none;
+}
+
+.oml-md-table tbody td {
+  border-bottom: 1px solid var(--vscode-editorWidget-border);
+  border-right: 1px solid var(--vscode-editorWidget-border);
+  padding: 6px 10px;
+  vertical-align: top;
+}
+
+.oml-md-table tbody td:last-child {
+  border-right: none;
+}
+
+.vscode-dark th {
+  border-color: rgb(255 255 255 / 69%);
+}
+
+.vscode-light h1,
+.vscode-light h2,
+.vscode-light hr,
+.vscode-light td {
+  border-color: rgb(0 0 0 / 18%);
+}
+
+.oml-md-result .table-root {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.oml-md-result .table-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+.oml-md-result .table-controls-left,
+.oml-md-result .table-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.oml-md-result .table-controls-right {
+  justify-content: flex-end;
+  flex: 1;
+  min-width: 0;
+  gap: 0.6rem;
+}
+
+.oml-md-result .table-editor-root .table-operations-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.oml-md-result .table-editor-root .table-operations-controls button {
+  width: 1.6rem;
+  height: 1.6rem;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid var(--vscode-dropdown-border, var(--vscode-editorWidget-border));
+  background: transparent;
+  color: var(--vscode-foreground);
+  line-height: 1;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.oml-md-result .table-editor-root .table-operations-controls button:hover {
+  background: var(--vscode-toolbar-hoverBackground);
+}
+
+.oml-md-result .table-editor-root .table-operations-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.oml-md-result .table-editor-root .table-operations-controls button:disabled:hover {
+  background: transparent;
+}
+
+.oml-md-result .table-editor-root .table-operations-remove { order: 0; }
+.oml-md-result .table-editor-root .table-operations-add { order: 1; }
+.oml-md-result .table-editor-root .table-operations-link { order: 2; }
+.oml-md-result .table-editor-root .table-operations-ai { order: 3; }
+.oml-md-result .table-editor-root .table-operations-undo { order: 4; }
+.oml-md-result .table-editor-root .table-operations-redo { order: 5; }
+.oml-md-result .table-editor-root .table-operations-validate { order: 6; }
+
+.oml-md-result .table-editor-root .table-validation-inline-status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.6rem;
+  margin-left: 0.2rem;
+  font-size: 0.85rem;
+  order: 7;
+}
+
+.oml-md-result .table-editor-root .table-validation-success {
+  color: var(--vscode-testing-iconPassed, var(--vscode-charts-green));
+  font-weight: 600;
+  margin-right: 0.4rem;
+}
+
+.oml-md-result .table-editor-root .table-validation-problems-link {
+  color: var(--vscode-inputValidation-errorForeground, var(--vscode-errorForeground));
+  text-decoration: underline;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Per-row conformance badge (sits in the first cell, after the row checkbox). */
+.oml-md-result .table-row-validation-badge {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  margin-right: 4px;
+  border-radius: 50%;
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 700;
+  cursor: default;
+}
+
+.oml-md-result .table-row-validation-badge.is-conform {
+  color: var(--vscode-charts-green, #3fb950);
+}
+
+.oml-md-result .table-row-validation-badge.is-info {
+  color: var(--vscode-charts-blue, #3794ff);
+  cursor: pointer;
+}
+
+.oml-md-result .table-row-validation-badge.is-warning {
+  color: var(--vscode-charts-yellow, #cca700);
+  cursor: pointer;
+}
+
+.oml-md-result .table-row-validation-badge.is-violation {
+  color: var(--vscode-errorForeground, #f14c4c);
+  cursor: pointer;
+}
+
+.oml-validation-dialog {
+  width: min(860px, 92vw);
+}
+
+.oml-validation-body {
+  max-height: 58vh;
+  overflow: auto;
+}
+
+.oml-validation-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.oml-validation-table th,
+.oml-validation-table td {
+  border: 1px solid var(--vscode-editorWidget-border);
+  padding: 6px 8px;
+  vertical-align: top;
+  text-align: left;
+}
+
+.oml-validation-table th {
+  background: var(--vscode-editor-inactiveSelectionBackground);
+}
+
+.oml-validation-description {
+  white-space: normal;
+}
+
+.oml-md-result .table-pagesize {
+  background: var(--vscode-dropdown-background);
+  color: var(--vscode-dropdown-foreground);
+  border: 1px solid var(--vscode-dropdown-border);
+  padding: 2px 4px;
+  border-radius: 0;
+  font-size: 0.875rem;
+  font-family: var(--markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", system-ui, "Ubuntu", "Droid Sans", sans-serif);
+}
+
+.oml-md-result .tree-filter {
+  /* Responsive but not greedy: grows/shrinks with the page (so it reacts to width and yields room
+     when other controls — e.g. the validate status text in the table editor — appear) yet caps out
+     so it never swallows the whole toolbar. */
+  flex: 1 1 auto;
+  min-width: 8ch;
+  max-width: 32rem;
+  padding: 4px 8px;
+  background: var(--vscode-input-background);
+  color: var(--vscode-input-foreground);
+  border: 1px solid var(--vscode-input-border, var(--vscode-editorWidget-border, #d0d7de));
+  border-radius: 2px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.oml-md-result .tree-filter:focus {
+  border-color: var(--vscode-focusBorder, var(--vscode-textLink-foreground, #0969da));
+}
+
+.oml-md-result .tree-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--vscode-foreground);
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.oml-md-result .tree-download-btn:hover {
+  background: var(--vscode-toolbar-hoverBackground);
+}
+
+.oml-md-result .table-results-table-container {
+  overflow: auto;
+  border: 1px solid var(--vscode-editorWidget-border, #d0d7de);
+}
+
+.oml-md-result .table-results-table {
+  display: flex;
+  flex-direction: column;
+  min-width: 100%;
+  width: fit-content;
+}
+
+.oml-md-result .table-header-row,
+.oml-md-result .table-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+}
+
+.oml-md-result .table-header-cell,
+.oml-md-result .table-cell {
+  display: block;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--vscode-editorWidget-border, #d0d7de);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+.oml-ref-indicator {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 4px;
+  opacity: 0.45;
+  vertical-align: middle;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.oml-md-result .table-header-row > .table-header-cell:not(:last-child),
+.oml-md-result .table-row > .table-cell:not(:last-child) {
+  border-right: 1px solid var(--vscode-editorWidget-border, #d0d7de);
+}
+
+/* Default zebra/hover for non-VS Code host pages (e.g. static HTML). */
+.oml-md-result .table-body .table-row:nth-child(even) .table-cell {
+  background: rgb(0 0 0 / 4%);
+}
+
+.oml-md-result .table-body .table-row:hover .table-cell {
+  background: rgb(173 216 230 / 45%);
+}
+
+.vscode-light .oml-md-result .table-body .table-row:nth-child(even) .table-cell,
+.vscode-high-contrast-light .oml-md-result .table-body .table-row:nth-child(even) .table-cell {
+  background: rgb(0 0 0 / 4%);
+}
+
+.vscode-dark .oml-md-result .table-body .table-row:nth-child(even) .table-cell,
+.vscode-high-contrast .oml-md-result .table-body .table-row:nth-child(even) .table-cell {
+  background: rgb(255 255 255 / 4%);
+}
+
+.oml-md-result .table-body .table-row .table-cell {
+  transition: background-color 120ms ease-in-out;
+}
+
+.vscode-light .oml-md-result .table-body .table-row:hover .table-cell,
+.vscode-high-contrast-light .oml-md-result .table-body .table-row:hover .table-cell {
+  background: rgb(173 216 230 / 45%);
+}
+
+.vscode-dark .oml-md-result .table-body .table-row:hover .table-cell,
+.vscode-high-contrast .oml-md-result .table-body .table-row:hover .table-cell {
+  background: rgb(135 206 250 / 22%);
+}
+
+/* Matrix values are pivoted into columns fixed by the row/column axes — they can't be widened
+   by resizing or paging the way a table's can — so long labels wrap rather than truncate with an
+   ellipsis (the shared table default). Authors can opt back into truncation with a `cell`/`header`
+   stylesheet rule (inline styles win over this). */
+.oml-md-result .matrix-root .table-cell,
+.oml-md-result .matrix-root .table-header-cell {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+}
+
+.oml-md-result .matrix-root .table-body .table-row:hover .table-cell {
+  background: transparent;
+}
+
+/* Matrix: highlight the hovered cell only. */
+.oml-md-result .matrix-root .table-body .table-row .table-cell:hover {
+  background: rgb(173 216 230 / 45%);
+}
+
+.vscode-light .oml-md-result .matrix-root .table-body .table-row .table-cell:hover,
+.vscode-high-contrast-light .oml-md-result .matrix-root .table-body .table-row .table-cell:hover {
+  background: rgb(173 216 230 / 45%);
+}
+
+.vscode-dark .oml-md-result .matrix-root .table-body .table-row .table-cell:hover,
+.vscode-high-contrast .oml-md-result .matrix-root .table-body .table-row .table-cell:hover {
+  background: rgb(135 206 250 / 22%);
+}
+
+.oml-md-result .table-cell.table-cell-span-start,
+.oml-md-result .table-cell.table-cell-span-mid {
+  border-bottom: none;
+}
+
+.oml-md-result .table-cell-continue {
+  color: var(--vscode-editorWidget-border, #d0d7de);
+  user-select: none;
+}
+
+.oml-md-result .table-header-cell {
+  font-weight: 600;
+  user-select: none;
+  cursor: pointer;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--vscode-editor-background);
+  padding-right: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.oml-md-result .table-header-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.oml-md-result .table-column-resize-handle {
+  position: absolute;
+  top: 0;
+  right: -3px;
+  width: 8px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 2;
+}
+
+.oml-md-result .table-column-resize-handle::before {
+  content: '';
+  position: absolute;
+  top: 20%;
+  bottom: 20%;
+  left: 50%;
+  width: 1px;
+  transform: translateX(-50%);
+  background: transparent;
+  transition: background-color 120ms ease-in-out;
+}
+
+.oml-md-result .table-header-cell:hover .table-column-resize-handle::before {
+  background: var(--vscode-editorWidget-border, #d0d7de);
+}
+
+.oml-md-result .table-resizing,
+.oml-md-result .table-resizing * {
+  cursor: col-resize !important;
+}
+
+.oml-md-result .table-value {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.oml-md-result .table-editor-root .table-row-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.oml-md-result .table-editor-root .table-select-all {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+/* Lay the select-all checkbox inline, to the left of the header label (not stacked above). */
+.oml-md-result .table-editor-root .table-header-cell--select-all {
+  display: flex;
+  align-items: center;
+}
+
+.oml-md-result .table-editor-root .table-row-checkbox > .table-value {
+  min-width: 0;
+}
+
+/*
+ * Row selection (clicking a row to focus it) is distinct from the checkbox checked
+ * state. These rules are placed after the zebra/hover rules so they win on ties; the
+ * --selected class highlights the whole (sub)tree, --active marks the focused row.
+ */
+/*
+ * Row click/Shift-click drives row selection (all interactive tables/trees, read-only and
+ * editor alike — scoped to .oml-md-selectable), so suppress native text selection on rows by
+ * default. Holding Alt/Option toggles body.oml-md-text-select, re-enabling text select/copy.
+ */
+.oml-md-result .oml-md-selectable .table-body .table-row {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body.oml-md-text-select .oml-md-result .oml-md-selectable .table-body .table-row {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+/*
+ * Selection tints use a deliberate saturated blue rather than --vscode-list-*SelectionBackground:
+ * many themes define those as a grey that's hard to tell apart from the zebra striping.
+ */
+.oml-md-result .oml-md-selectable .table-body .table-row--selected .table-cell {
+  background: rgb(0 122 204 / 28%);
+}
+
+.vscode-light .oml-md-result .oml-md-selectable .table-body .table-row--selected .table-cell,
+.vscode-high-contrast-light .oml-md-result .oml-md-selectable .table-body .table-row--selected .table-cell {
+  background: rgb(0 122 204 / 26%);
+}
+
+.vscode-dark .oml-md-result .oml-md-selectable .table-body .table-row--selected .table-cell,
+.vscode-high-contrast .oml-md-result .oml-md-selectable .table-body .table-row--selected .table-cell {
+  background: rgb(86 156 255 / 32%);
+}
+
+.oml-md-result .oml-md-selectable .table-body .table-row--active .table-cell {
+  background: rgb(0 122 204 / 44%);
+}
+
+.vscode-light .oml-md-result .oml-md-selectable .table-body .table-row--active .table-cell,
+.vscode-high-contrast-light .oml-md-result .oml-md-selectable .table-body .table-row--active .table-cell {
+  background: rgb(0 122 204 / 42%);
+}
+
+.vscode-dark .oml-md-result .oml-md-selectable .table-body .table-row--active .table-cell,
+.vscode-high-contrast .oml-md-result .oml-md-selectable .table-body .table-row--active .table-cell {
+  background: rgb(86 156 255 / 48%);
+}
+
+/* Drag-to-reparent: highlight the row the dragged node would be dropped under. (Editor only.) */
+.oml-md-result .table-editor-root .table-body .table-row--drop-target .table-cell {
+  background: var(--vscode-list-dropBackground, rgb(120 170 255 / 35%));
+}
+
+/* Keyboard focus ring on the focused (roving-tabindex) row. */
+.oml-md-result .oml-md-selectable .table-body .table-row:focus {
+  outline: none;
+}
+
+.oml-md-result .oml-md-selectable .table-body .table-row:focus-visible {
+  outline: 1px solid var(--vscode-focusBorder, #0078d4);
+  outline-offset: -1px;
+}
+
+/*
+ * Freeze the header row and first column (editor tables only). The container needs a bounded
+ * height to become the scroll region, otherwise position:sticky has nothing to pin against.
+ */
+.oml-md-result .table-editor-root .table-results-table-container {
+  max-height: 70vh;
+}
+
+/*
+ * Freeze the header ROW (not the cells): a sticky cell can't escape its one-row-tall parent,
+ * so it must be the row that sticks. Opaque background so body rows don't show through it.
+ */
+.oml-md-result .table-editor-root .table-header-row {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: var(--vscode-editor-background);
+}
+
+/* Freeze the first column. */
+.oml-md-result .table-editor-root .table-header-row > .table-header-cell:first-child,
+.oml-md-result .table-editor-root .table-body .table-row > .table-cell:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  /* Always opaque so horizontally-scrolled cells don't bleed under the frozen column. */
+  background: var(--vscode-editor-background);
+}
+
+/*
+ * The frozen first column shows row state via box-shadow (its background must stay opaque), while
+ * the other columns animate background-color over 120ms. Transition the box-shadow on the same
+ * timeline so the hover/selection tint moves across all columns together instead of lagging.
+ */
+.oml-md-result .table-editor-root .table-body .table-row > .table-cell:first-child {
+  transition: background-color 120ms ease-in-out, box-shadow 120ms ease-in-out;
+}
+
+/* The corner (first header cell) sits above everything. */
+.oml-md-result .table-editor-root .table-header-row > .table-header-cell:first-child {
+  z-index: 4;
+}
+
+/*
+ * Extend the zebra stripe to the frozen first column. Its background is opaque, so the even-row
+ * tint can't show through — re-apply it as an inset shadow. Declared before the state tints below
+ * so hover/selection still override it.
+ */
+.oml-md-result .table-editor-root .table-body .table-row:nth-child(even):not(.table-row--selected):not(.table-row--active) > .table-cell:first-child {
+  box-shadow: inset 0 0 0 9999px rgb(0 0 0 / 4%);
+}
+
+.vscode-dark .oml-md-result .table-editor-root .table-body .table-row:nth-child(even):not(.table-row--selected):not(.table-row--active) > .table-cell:first-child,
+.vscode-high-contrast .oml-md-result .table-editor-root .table-body .table-row:nth-child(even):not(.table-row--selected):not(.table-row--active) > .table-cell:first-child {
+  box-shadow: inset 0 0 0 9999px rgb(255 255 255 / 4%);
+}
+
+/*
+ * Re-apply the row state tints on the frozen first column via an inset shadow, which layers
+ * over the opaque background (so the highlight/hover still shows without letting content bleed).
+ */
+.oml-md-result .table-editor-root .table-body .table-row--selected > .table-cell:first-child {
+  box-shadow: inset 0 0 0 9999px rgb(0 122 204 / 28%);
+}
+
+.vscode-dark .oml-md-result .table-editor-root .table-body .table-row--selected > .table-cell:first-child,
+.vscode-high-contrast .oml-md-result .table-editor-root .table-body .table-row--selected > .table-cell:first-child {
+  box-shadow: inset 0 0 0 9999px rgb(86 156 255 / 32%);
+}
+
+.oml-md-result .table-editor-root .table-body .table-row--active > .table-cell:first-child {
+  box-shadow: inset 0 0 0 9999px rgb(0 122 204 / 44%);
+}
+
+.vscode-dark .oml-md-result .table-editor-root .table-body .table-row--active > .table-cell:first-child,
+.vscode-high-contrast .oml-md-result .table-editor-root .table-body .table-row--active > .table-cell:first-child {
+  box-shadow: inset 0 0 0 9999px rgb(86 156 255 / 48%);
+}
+
+/*
+ * Hover tint for the frozen first column. The `:not()` guards keep it from overriding the
+ * selected/active tint on a hovered selected row — otherwise this rule's higher specificity
+ * (it carries both :hover and :first-child) would beat the state rules above, so the first
+ * column would show blush while the other columns (where state wins by source order) don't.
+ */
+.oml-md-result .table-editor-root .table-body .table-row:hover:not(.table-row--selected):not(.table-row--active) > .table-cell:first-child {
+  box-shadow: inset 0 0 0 9999px rgb(173 216 230 / 45%);
+}
+
+.vscode-dark .oml-md-result .table-editor-root .table-body .table-row:hover:not(.table-row--selected):not(.table-row--active) > .table-cell:first-child,
+.vscode-high-contrast .oml-md-result .table-editor-root .table-body .table-row:hover:not(.table-row--selected):not(.table-row--active) > .table-cell:first-child {
+  box-shadow: inset 0 0 0 9999px rgb(135 206 250 / 22%);
+}
+
+.oml-md-result .table-value-part {
+  display: inline;
+}
+
+/* Separator between multiple values in one cell: a muted bullet with breathing room either side, so
+   distinct (possibly multi-word) values don't read as a single phrase. */
+.oml-md-result .table-value-sep {
+  color: var(--vscode-descriptionForeground, currentColor);
+  opacity: 0.5;
+  user-select: none;
+  margin: 0 0.15rem;
+}
+
+.oml-md-result .table-link,
+.oml-md-result .wikilink {
+  color: var(--table-link-foreground, var(--vscode-textLink-foreground));
+  text-decoration: none;
+  border-bottom: 1px dotted currentColor;
+}
+
+.oml-md-result .table-link:hover,
+.oml-md-result .wikilink:hover {
+  border-bottom-style: solid;
+}
+
+.oml-md-result .oml-md-inline-image {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+.oml-md-result .table-footer {
+  padding: 0 0.5rem 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.oml-md-result .table-info-bar {
+  font-size: 0.85rem;
+  color: var(--vscode-editorWidget-foreground);
+  text-align: left;
+  flex: 1;
+}
+
+.oml-md-result .table-footer-pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  font-family: var(--vscode-font-family, var(--markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", system-ui, "Ubuntu", "Droid Sans", sans-serif));
+  font-size: 0.85rem;
+}
+
+.oml-md-result .table-pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.oml-md-result .table-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--vscode-input-border);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--vscode-foreground);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.oml-md-result .table-page-btn:hover:not(:disabled) {
+  background: var(--vscode-toolbar-hoverBackground);
+}
+
+.oml-md-result .table-page-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.oml-md-result .table-page-label {
+  min-width: 36px;
+  text-align: center;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.oml-md-result .graph-canvas-root {
+  position: relative;
+  width: 100%;
+  resize: none;
+  overflow: auto;
+  max-height: none !important;
+  border: 1px solid var(--vscode-editorWidget-border);
+  background: var(--vscode-editor-background);
+}
+
+.oml-md-result .diagram-canvas-root {
+  height: var(--oml-diagram-height, 920px);
+  min-height: var(--oml-diagram-min-height, 220px);
+  max-height: none !important;
+  resize: none;
+}
+
+.oml-md-result .canvas-resize-handle {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  cursor: row-resize;
+  z-index: 20;
+  user-select: none;
+  touch-action: none;
+}
+
+.oml-md-result .canvas-resize-handle::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 36px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--vscode-scrollbarSlider-background, rgba(100, 100, 100, 0.4));
+  opacity: 0;
+  transition: opacity 120ms;
+}
+
+.oml-md-result .graph-canvas-root:hover .canvas-resize-handle::after,
+.oml-md-result .diagram-canvas-root:hover .canvas-resize-handle::after,
+.oml-md-result .canvas-resize-handle:hover::after {
+  opacity: 1;
+}
+
+.oml-md-result .diagram-canvas-root .x6-graph,
+.oml-md-result .diagram-canvas-root .x6-graph-svg,
+.oml-md-result .diagram-canvas-root .x6-svg-stage,
+.oml-md-result .diagram-canvas-root .x6-svg,
+.oml-md-result .diagram-canvas-root svg {
+  width: 100%;
+  height: 100%;
+  background: var(--vscode-editor-background);
+  overflow: visible !important;
+}
+
+.oml-md-result .diagram-canvas-root .x6-edge .x6-edge-path {
+  pointer-events: stroke;
+}
+
+.oml-md-result .graph-corner-hotspot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 220px;
+  height: 64px;
+  z-index: 4;
+}
+
+.oml-md-result .graph-corner-toolbar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid var(--vscode-editorWidget-border);
+  border-radius: 6px;
+  background: var(--vscode-editor-background);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 20%);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-4px);
+  transition: opacity 120ms ease, transform 120ms ease;
+  z-index: 5;
+}
+
+.oml-md-result .graph-canvas-root.graph-toolbar-visible .graph-corner-toolbar {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.oml-md-result .graph-corner-toolbar .graph-filter {
+  width: 170px;
+  max-width: 170px;
+  margin: 0;
+}
+
+.oml-md-result-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.oml-md-result-list > li + li {
+  margin-top: 0.35rem;
+}
+
+.oml-md-result-list > li {
+  overflow-wrap: anywhere;
+}
+
+.oml-md-result-list > li::marker {
+  color: var(--oml-list-marker-color, currentColor);
+  font-size: var(--oml-list-marker-font-size, inherit);
+  font-weight: var(--oml-list-marker-font-weight, inherit);
+  font-style: var(--oml-list-marker-font-style, inherit);
+}
+
+.oml-md-result-list > li .wikilink {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.oml-md-result-text > p {
+  margin: 0;
+}
+
+.oml-md-result-text > p + p {
+  margin-top: 0.5rem;
+}
+
+.vscode-dark h1,
+.vscode-dark h2,
+.vscode-dark hr,
+.vscode-dark td {
+  border-color: rgb(255 255 255 / 18%);
+}
+
+.oml-md-context-menu {
+  position: fixed;
+  z-index: 9999;
+  min-width: 172px;
+  padding: 4px;
+  border: 1px solid var(--vscode-menu-border, var(--vscode-editorWidget-border));
+  border-radius: 6px;
+  background: var(--vscode-menu-background, var(--vscode-editor-background));
+  box-shadow: 0 4px 12px rgb(0 0 0 / 28%);
+}
+
+.oml-md-context-item {
+  width: 100%;
+  border: 0;
+  border-radius: 4px;
+  padding: 6px 10px;
+  text-align: left;
+  background: transparent;
+  color: var(--vscode-menu-foreground, var(--vscode-editor-foreground));
+  cursor: pointer;
+  font: inherit;
+}
+
+.oml-md-context-item:hover:not(:disabled) {
+  background: var(--vscode-menu-selectionBackground, var(--vscode-list-hoverBackground));
+  color: var(--vscode-menu-selectionForeground, var(--vscode-editor-foreground));
+}
+
+.oml-md-context-item:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.oml-md-context-item.is-active {
+  background: var(--vscode-menu-selectionBackground, var(--vscode-list-hoverBackground));
+  color: var(--vscode-menu-selectionForeground, var(--vscode-editor-foreground));
+}
+
+/* Columns button: light up + show a count when columns are hidden. */
+.oml-md-result .table-columns-btn {
+  position: relative;
+}
+
+.oml-md-result .table-columns-btn.is-active {
+  color: var(--vscode-charts-blue, #3794ff);
+}
+
+.oml-md-result .table-columns-btn .table-columns-count {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 13px;
+  height: 13px;
+  padding: 0 3px;
+  border-radius: 7px;
+  background: var(--vscode-charts-blue, #3794ff);
+  color: var(--vscode-editor-background, #fff);
+  font-size: 9px;
+  line-height: 13px;
+  font-weight: 600;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Show/hide columns picker */
+.table-columns-popover {
+  position: fixed;
+  z-index: 9999;
+  min-width: 180px;
+  max-height: 60vh;
+  overflow-y: auto;
+  padding: 4px;
+  border: 1px solid var(--vscode-menu-border, var(--vscode-editorWidget-border));
+  border-radius: 6px;
+  background: var(--vscode-menu-background, var(--vscode-editor-background));
+  box-shadow: 0 4px 12px rgb(0 0 0 / 28%);
+}
+
+.table-columns-show-all {
+  width: 100%;
+  border: 0;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  padding: 6px 10px;
+  text-align: left;
+  background: transparent;
+  color: var(--vscode-menu-foreground, var(--vscode-editor-foreground));
+  cursor: pointer;
+  font: inherit;
+}
+
+.table-columns-show-all:hover:not(:disabled) {
+  background: var(--vscode-menu-selectionBackground, var(--vscode-list-hoverBackground));
+}
+
+.table-columns-show-all:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.table-columns-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--vscode-menu-foreground, var(--vscode-editor-foreground));
+}
+
+.table-columns-item:hover {
+  background: var(--vscode-menu-selectionBackground, var(--vscode-list-hoverBackground));
+}
+
+.table-columns-item input[type="checkbox"] {
+  margin: 0;
+  flex: none;
+}
+
+.table-columns-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Per-column autofilter */
+.table-filter-btn {
+  margin-left: auto;
+  margin-right: 6px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--vscode-foreground, inherit);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 100ms ease-in-out;
+}
+
+.table-header-cell:hover .table-filter-btn {
+  opacity: 0.65;
+}
+
+.table-filter-btn:hover {
+  opacity: 1;
+  background: var(--vscode-toolbar-hoverBackground, rgb(0 0 0 / 8%));
+}
+
+.table-filter-btn.is-active {
+  opacity: 1;
+  color: var(--vscode-charts-blue, #3794ff);
+}
+
+.table-filter-popover {
+  position: fixed;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  max-width: 320px;
+  padding: 6px;
+  border: 1px solid var(--vscode-menu-border, var(--vscode-editorWidget-border));
+  border-radius: 6px;
+  background: var(--vscode-menu-background, var(--vscode-editor-background));
+  box-shadow: 0 4px 12px rgb(0 0 0 / 28%);
+}
+
+.table-filter-search {
+  margin-bottom: 6px;
+  padding: 4px 6px;
+  border: 1px solid var(--vscode-input-border, var(--vscode-editorWidget-border));
+  border-radius: 4px;
+  background: var(--vscode-input-background, var(--vscode-editor-background));
+  color: var(--vscode-input-foreground, var(--vscode-editor-foreground));
+  font: inherit;
+}
+
+.table-filter-list {
+  max-height: 40vh;
+  overflow-y: auto;
+}
+
+.table-filter-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--vscode-menu-foreground, var(--vscode-editor-foreground));
+}
+
+.table-filter-item:hover {
+  background: var(--vscode-menu-selectionBackground, var(--vscode-list-hoverBackground));
+}
+
+.table-filter-item input[type="checkbox"] {
+  margin: 0;
+  flex: none;
+}
+
+.table-filter-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.table-filter-select-all {
+  border-bottom: 1px solid var(--vscode-editorWidget-border, #d0d7de);
+  border-radius: 0;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+/* Match editor-controller link/type picker styles */
+.oml-link-dropdown-container {
+  position: fixed;
+  z-index: 9999;
+  margin-top: 4px;
+  background: var(--vscode-editorWidget-background);
+  border: 1px solid var(--vscode-editorWidget-border);
+  border-radius: 6px;
+  box-shadow: 0 8px 16px rgb(0 0 0 / 25%);
+  display: flex;
+  flex-direction: column;
+  /* Size to the widest option (label + source) instead of a fixed 280px, so option labels aren't
+     truncated; capped so a very long IRI can't make the popover absurdly wide (then ellipsis kicks in). */
+  width: max-content;
+  min-width: 280px;
+  max-width: min(560px, 90vw);
+  padding: 8px;
+  gap: 6px;
+}
+
+.oml-link-input {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--vscode-input-background);
+  border: 1px solid var(--vscode-input-border);
+  border-radius: 4px;
+  color: var(--vscode-input-foreground);
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 4px 6px;
+}
+
+.oml-link-input:focus {
+  outline: 1px solid var(--vscode-focusBorder);
+  border-color: var(--vscode-focusBorder);
+}
+
+.table-operations-type-dropdown {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 6;
+  min-width: 160px;
+  background: var(--vscode-editorWidget-background);
+  border: 1px solid var(--vscode-editorWidget-border);
+  border-radius: 8px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.table-operations-type-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--vscode-foreground);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.table-operations-type-option:hover {
+  background: var(--vscode-toolbar-hoverBackground);
+}
+
+.table-operations-type-option.is-active {
+  background: var(--vscode-toolbar-hoverBackground);
+}
+
+.oml-properties-relation-dropdown {
+  position: absolute;
+  z-index: 10;
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 6px 0;
+  border-radius: 8px;
+  border: 1px solid var(--vscode-widget-border);
+  background: var(--vscode-editorWidget-background);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 20%);
+}
+
+.oml-properties-relation-option {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  padding: 6px 12px;
+  border: none;
+  background: transparent;
+  color: var(--vscode-editorWidget-foreground);
+  font-family: var(--vscode-font-family);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.oml-properties-relation-option-label,
+.oml-properties-relation-option-prefix {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.oml-properties-relation-option-label {
+  flex: 0 1 auto;
+}
+
+.oml-properties-relation-option-prefix {
+  flex: 0 0 auto;
+  color: var(--vscode-descriptionForeground);
+  font-size: 0.82rem;
+  text-align: right;
+}
+
+.oml-link-dropdown-container .oml-properties-relation-option {
+  border: none;
+}
+
+.oml-properties-relation-option:hover {
+  background: var(--vscode-list-hoverBackground);
+}
+
+.oml-properties-relation-option.is-active {
+  background: var(--vscode-list-activeSelectionBackground);
+  color: var(--vscode-list-activeSelectionForeground);
+}
+
+.oml-md-rename-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(0 0 0 / 28%);
+}
+
+.oml-md-rename-dialog {
+  min-width: 360px;
+  max-width: min(560px, calc(100vw - 36px));
+  padding: 14px;
+  border: 1px solid var(--vscode-editorWidget-border);
+  border-radius: 8px;
+  background: var(--vscode-editor-background);
+  box-shadow: 0 8px 30px rgb(0 0 0 / 35%);
+}
+
+.oml-md-rename-title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.oml-md-rename-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 8px;
+  border: 1px solid var(--vscode-input-border, var(--vscode-editorWidget-border));
+  border-radius: 5px;
+  background: var(--vscode-input-background, var(--vscode-editor-background));
+  color: var(--vscode-input-foreground, var(--vscode-editor-foreground));
+}
+
+.oml-md-rename-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.oml-md-rename-button {
+  padding: 6px 12px;
+  border: 1px solid var(--vscode-button-secondaryBorder, var(--vscode-editorWidget-border));
+  border-radius: 5px;
+  background: var(--vscode-button-secondaryBackground, transparent);
+  color: var(--vscode-button-secondaryForeground, var(--vscode-editor-foreground));
+  cursor: pointer;
+}
+
+.oml-md-rename-button.primary {
+  border-color: var(--vscode-button-border, transparent);
+  background: var(--vscode-button-background);
+  color: var(--vscode-button-foreground);
+}
+
+.oml-properties-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1002;
+}
+
+.oml-properties-dialog {
+  width: min(620px, 88vw);
+  min-width: min(520px, 88vw);
+  min-height: 280px;
+  max-width: 92vw;
+  max-height: 88vh;
+  background: var(--vscode-editorWidget-background);
+  border: 1px solid var(--vscode-editorWidget-border);
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  resize: both;
+}
+
+.oml-properties-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 10px 20px;
+  border-bottom: 1px solid var(--vscode-editorWidget-border);
+}
+
+.oml-properties-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.oml-properties-body {
+  padding: 16px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.oml-properties-actions {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.oml-properties-cancel,
+.oml-properties-confirm {
+  border-radius: 6px;
+  border: 1px solid var(--vscode-button-border, transparent);
+  padding: 6px 12px;
+  font-size: 0.85rem;
+}
+
+.oml-properties-cancel {
+  background: var(--vscode-button-secondaryBackground);
+  color: var(--vscode-button-secondaryForeground);
+}
+
+.oml-properties-confirm {
+  background: var(--vscode-button-background);
+  color: var(--vscode-button-foreground);
+}
+
+.oml-properties-empty {
+  color: var(--vscode-descriptionForeground);
+  font-size: 0.85rem;
+}
+
+.oml-properties-row {
+  display: grid;
+  grid-template-columns: minmax(96px, 130px) 1fr;
+  gap: 4px;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.oml-properties-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--vscode-foreground);
+  font-weight: 500;
+  opacity: 0.85;
+  font-family: var(--vscode-font-family);
+  font-size: 1rem;
+}
+
+.oml-properties-required {
+  color: var(--vscode-errorForeground);
+  font-weight: 700;
+}
+
+.oml-properties-value {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+}
+
+.oml-properties-value > * {
+  flex: 1 1 100%;
+  align-self: stretch;
+  min-width: 0;
+}
+
+.oml-properties-input,
+.oml-properties-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid var(--vscode-input-border);
+  background: var(--vscode-input-background);
+  color: var(--vscode-foreground);
+  padding: 8px 10px;
+  font-family: var(--vscode-font-family);
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.oml-input-field {
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+.oml-input-field > .oml-properties-input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.oml-input-invalid {
+  border-color: var(--vscode-input-border);
+}
+
+.oml-input-squiggle {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  top: 9px;
+  pointer-events: none;
+  color: transparent;
+  white-space: pre;
+  font-family: var(--vscode-font-family);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow: hidden;
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--vscode-errorForeground);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+}
+
+.oml-md-rename-button:disabled,
+.oml-properties-confirm:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.oml-properties-static {
+  width: 100%;
+  color: var(--vscode-foreground);
+  padding: 8px 10px;
+  font-family: var(--vscode-font-family);
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.oml-properties-select {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid var(--vscode-input-border);
+  background: var(--vscode-input-background);
+  color: var(--vscode-foreground);
+  padding: 6px 8px;
+  font-family: var(--vscode-font-family);
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.oml-scalar-candidate-field {
+  width: 100%;
+  min-width: 0;
+}
+
+.oml-properties-checkbox {
+  width: 18px;
+  height: 18px;
+}
+
+.oml-properties-textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.oml-properties-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1 1 100%;
+  min-width: 0;
+  gap: 6px;
+}
+
+.oml-properties-relation {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+  min-height: 38px;
+  padding: 5px 7px;
+  border-radius: 8px;
+  border: 1px solid var(--vscode-input-border);
+  background: var(--vscode-input-background);
+}
+
+.oml-properties-relation-input {
+  border: none;
+  background: transparent;
+  color: var(--vscode-foreground);
+  font-family: var(--vscode-font-family);
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.85;
+  flex: 1;
+  min-width: 160px;
+}
+
+.oml-properties-relation-input:focus {
+  outline: none;
+}
+
+.oml-properties-chip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 4px;
+  padding: 4px 8px;
+  min-width: 0;
+  max-width: 100%;
+  overflow: visible;
+  border-radius: 999px;
+  background: var(--vscode-badge-background, color-mix(in srgb, var(--vscode-editor-background) 78%, var(--vscode-foreground) 22%));
+  border: 1px solid var(--vscode-contrastBorder, color-mix(in srgb, var(--vscode-foreground) 30%, transparent));
+  /* Pair the text with the badge background's intended foreground so it always contrasts.
+     Using textLink-foreground here made the label invisible in themes where the link color
+     matches badge-background (e.g. the default vscode.dev theme). */
+  color: var(--vscode-badge-foreground, var(--vscode-textLink-foreground));
+  font-weight: 500;
+  font-size: 0.8rem;
+  user-select: text;
+}
+
+.oml-properties-chip:focus {
+  outline: 1px solid var(--vscode-focusBorder);
+  outline-offset: 2px;
+}
+
+.oml-properties-link {
+  display: block;
+  grid-column: 1;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  color: inherit;
+  cursor: text;
+  user-select: text;
+}
+
+.oml-properties-chip-close-btn {
+  grid-column: 2;
+  align-self: start;
+  flex: 0 0 auto;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* ============================== quiz block ============================== */
+
+.oml-md-result-quiz .quiz-root {
+  border: 1px solid var(--vscode-editorWidget-border, #454545);
+  border-radius: 6px;
+  padding: 12px 16px;
+  background: var(--vscode-editorWidget-background, transparent);
+}
+
+.oml-md-result-quiz .quiz-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.oml-md-result-quiz .quiz-title {
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+.oml-md-result-quiz .quiz-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+.oml-md-result-quiz .quiz-mode-chip,
+.oml-md-result-flashcard .flashcard-mode-chip {
+  border: 1px solid var(--vscode-badge-background, #4d4d4d);
+  background: var(--vscode-badge-background, #4d4d4d);
+  color: var(--vscode-badge-foreground, #ffffff);
+  border-radius: 10px;
+  padding: 1px 8px;
+  font-size: 0.85em;
+}
+
+.oml-md-result-quiz .quiz-timer {
+  font-variant-numeric: tabular-nums;
+}
+
+.oml-md-result-quiz .quiz-timer.quiz-timer-low {
+  color: var(--vscode-errorForeground, #f48771);
+  font-weight: 600;
+}
+
+.oml-md-result-quiz .quiz-section-heading {
+  margin: 14px 0 6px;
+  font-weight: 600;
+  border-bottom: 1px solid var(--vscode-editorWidget-border, #454545);
+  padding-bottom: 3px;
+}
+
+.oml-md-result-quiz .quiz-question {
+  margin: 10px 0 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--vscode-editorWidget-border, #454545);
+  border-radius: 5px;
+}
+
+.oml-md-result-quiz .quiz-stem {
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.oml-md-result-quiz .quiz-question-number {
+  margin-right: 6px;
+  opacity: 0.7;
+}
+
+.oml-md-result-quiz .quiz-multi-hint {
+  margin-left: 8px;
+  font-size: 0.85em;
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.oml-md-result-quiz .quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.oml-md-result-quiz .quiz-option {
+  display: block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.oml-md-result-quiz .quiz-option:hover {
+  background: var(--vscode-list-hoverBackground, rgba(128, 128, 128, 0.1));
+}
+
+.oml-md-result-quiz .quiz-option input {
+  margin-right: 8px;
+}
+
+.oml-md-result-quiz .quiz-question-graded .quiz-option {
+  cursor: default;
+}
+
+.oml-md-result-quiz .quiz-question-graded .quiz-option-correct {
+  background: color-mix(in srgb, var(--vscode-testing-iconPassed, #2ea043) 18%, transparent);
+}
+
+.oml-md-result-quiz .quiz-question-graded .quiz-option-incorrect {
+  background: color-mix(in srgb, var(--vscode-errorForeground, #f48771) 18%, transparent);
+}
+
+.oml-md-result-quiz .quiz-rationale {
+  margin: 4px 0 2px 26px;
+  font-size: 0.9em;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+.oml-md-result-quiz .quiz-explanation {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-left: 3px solid var(--vscode-textBlockQuote-border, #007acc);
+  background: var(--vscode-textBlockQuote-background, rgba(128, 128, 128, 0.08));
+  font-size: 0.92em;
+}
+
+.oml-md-result-quiz .quiz-question-actions,
+.oml-md-result-quiz .quiz-footer {
+  margin-top: 8px;
+}
+
+.quiz-button {
+  border: 1px solid var(--vscode-button-border, transparent);
+  border-radius: 3px;
+  padding: 3px 12px;
+  background: var(--vscode-button-background, #0e639c);
+  color: var(--vscode-button-foreground, #ffffff);
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.quiz-button:hover:not(:disabled) {
+  background: var(--vscode-button-hoverBackground, #1177bb);
+}
+
+.quiz-button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.oml-md-result-quiz .quiz-summary {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--vscode-editorWidget-border, #454545);
+  border-radius: 5px;
+}
+
+.oml-md-result-quiz .quiz-summary-score {
+  font-size: 1.05em;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.oml-md-result-quiz .quiz-pass-badge {
+  margin-left: 10px;
+  border-radius: 3px;
+  padding: 1px 8px;
+  font-size: 0.85em;
+}
+
+.oml-md-result-quiz .quiz-pass-badge.quiz-pass {
+  background: color-mix(in srgb, var(--vscode-testing-iconPassed, #2ea043) 25%, transparent);
+  color: var(--vscode-testing-iconPassed, #2ea043);
+}
+
+.oml-md-result-quiz .quiz-pass-badge.quiz-fail {
+  background: color-mix(in srgb, var(--vscode-errorForeground, #f48771) 25%, transparent);
+  color: var(--vscode-errorForeground, #f48771);
+}
+
+.oml-md-result-quiz .quiz-group-table {
+  border-collapse: collapse;
+  margin: 6px 0 10px;
+}
+
+.oml-md-result-quiz .quiz-group-table th,
+.oml-md-result-quiz .quiz-group-table td {
+  border: 1px solid var(--vscode-editorWidget-border, #454545);
+  padding: 3px 10px;
+  font-size: 0.9em;
+  text-align: left;
+}
+
+.oml-md-result-quiz .quiz-running-score {
+  font-weight: 600;
+}
+
+/* ============================ flashcard block ============================ */
+
+.oml-md-result-flashcard .flashcard-root {
+  border: 1px solid var(--vscode-editorWidget-border, #454545);
+  border-radius: 6px;
+  padding: 12px 16px;
+  background: var(--vscode-editorWidget-background, transparent);
+  max-width: 560px;
+}
+
+.oml-md-result-flashcard .flashcard-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.oml-md-result-flashcard .flashcard-title {
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+.oml-md-result-flashcard .flashcard-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9em;
+}
+
+.oml-md-result-flashcard .flashcard-card {
+  min-height: 100px;
+  padding: 16px;
+  border: 1px solid var(--vscode-editorWidget-border, #454545);
+  border-radius: 5px;
+  text-align: center;
+}
+
+.oml-md-result-flashcard .flashcard-group {
+  font-size: 0.8em;
+  opacity: 0.7;
+  margin-bottom: 8px;
+}
+
+.oml-md-result-flashcard .flashcard-front {
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+.oml-md-result-flashcard .flashcard-divider {
+  border: none;
+  border-top: 1px solid var(--vscode-editorWidget-border, #454545);
+  margin: 12px 0;
+}
+
+.oml-md-result-flashcard .flashcard-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.oml-md-result-flashcard .flashcard-rate-again {
+  background: color-mix(in srgb, var(--vscode-errorForeground, #f48771) 60%, var(--vscode-button-background, #0e639c));
+}
+
+.oml-md-result-flashcard .flashcard-rate-easy {
+  background: color-mix(in srgb, var(--vscode-testing-iconPassed, #2ea043) 60%, var(--vscode-button-background, #0e639c));
+}
+
+.oml-md-result-flashcard .flashcard-done {
+  text-align: center;
+  padding: 14px 0 4px;
+}
+
+.oml-md-result-flashcard .flashcard-done-message {
+  margin-bottom: 10px;
+}
+
+/* ============================ progress block ============================ */
+
+.oml-md-result-progress .progress-root {
+  border: 1px solid var(--vscode-editorWidget-border, #454545);
+  border-radius: 6px;
+  padding: 12px 16px;
+  background: var(--vscode-editorWidget-background, transparent);
+}
+
+.oml-md-result-progress .progress-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.oml-md-result-progress .progress-title {
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
+.oml-md-result-progress .progress-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.9em;
+}
+
+.oml-md-result-progress .progress-view-chip {
+  border-radius: 10px;
+  padding: 1px 8px;
+  font-size: 0.85em;
+  background: var(--vscode-badge-background, #4d4d4d);
+  color: var(--vscode-badge-foreground, #ffffff);
+}
+
+.oml-md-result-progress .progress-readiness {
+  border-radius: 3px;
+  padding: 1px 8px;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.oml-md-result-progress .progress-readiness.progress-ready {
+  background: color-mix(in srgb, var(--vscode-testing-iconPassed, #2ea043) 25%, transparent);
+  color: var(--vscode-testing-iconPassed, #2ea043);
+}
+
+.oml-md-result-progress .progress-readiness.progress-not-ready {
+  background: color-mix(in srgb, var(--vscode-errorForeground, #f48771) 20%, transparent);
+  color: var(--vscode-errorForeground, #f48771);
+}
+
+.oml-md-result-progress .progress-empty {
+  padding: 10px 0;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+.oml-md-result-progress .progress-table {
+  border-collapse: collapse;
+}
+
+.oml-md-result-progress .progress-table th,
+.oml-md-result-progress .progress-table td {
+  border: 1px solid var(--vscode-editorWidget-border, #454545);
+  padding: 3px 10px;
+  font-size: 0.9em;
+  text-align: left;
+}
+
+.oml-md-result-progress .progress-row-untested td {
+  background: color-mix(in srgb, var(--vscode-errorForeground, #f48771) 12%, transparent);
+}
+
+.oml-md-result-progress .progress-row-mastered td:last-child {
+  color: var(--vscode-testing-iconPassed, #2ea043);
+}
+
+.oml-md-result-progress .progress-mastery {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.oml-md-result-progress .progress-mastery-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 220px) 1fr 70px;
+  align-items: center;
+  gap: 10px;
+}
+
+.oml-md-result-progress .progress-mastery-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.92em;
+}
+
+.oml-md-result-progress .progress-bar-track {
+  position: relative;
+  display: block;
+  height: 12px;
+  border-radius: 6px;
+  background: var(--vscode-progressBar-background, rgba(128, 128, 128, 0.15));
+  overflow: visible;
+}
+
+.oml-md-result-progress .progress-bar-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 6px;
+}
+
+.oml-md-result-progress .progress-bar-fill.progress-bar-mastered {
+  background: var(--vscode-testing-iconPassed, #2ea043);
+}
+
+.oml-md-result-progress .progress-bar-fill.progress-bar-low {
+  background: var(--vscode-editorWarning-foreground, #cca700);
+}
+
+.oml-md-result-progress .progress-bar-fill.progress-bar-untested {
+  background: transparent;
+}
+
+.oml-md-result-progress .progress-bar-mark {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 2px;
+  background: var(--vscode-editor-foreground, #cccccc);
+  opacity: 0.5;
+}
+
+.oml-md-result-progress .progress-mastery-value {
+  font-size: 0.85em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.oml-md-result-progress .progress-trend-svg {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  display: block;
+}
+
+.oml-md-result-progress .progress-trend-line {
+  stroke: var(--vscode-charts-blue, #3794ff);
+  stroke-width: 2;
+}
+
+.oml-md-result-progress .progress-trend-dot {
+  fill: var(--vscode-charts-blue, #3794ff);
+}
+
+.oml-md-result-progress .progress-trend-caption {
+  font-size: 0.85em;
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+.oml-md-result-progress .progress-weak {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.oml-md-result-progress .progress-weak-item {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.oml-md-result-progress .progress-weak-score {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.oml-md-result-progress .progress-weak-low .progress-weak-score {
+  color: var(--vscode-errorForeground, #f48771);
+}
+
+.oml-md-result-progress .progress-weak-misses {
+  font-size: 0.85em;
+  opacity: 0.75;
+}
+
+
+
+/* Prevent first-paint flicker before static runtime hydration restores content. */
+body { visibility: hidden; }
+
+.oml-md-result { margin: 1rem 0; }
+.oml-md-result-message {
+  border: 1px solid #e5b567;
+  background: #fff8e8;
+  color: #6b4c15;
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.95rem;
+}
+.oml-md-table-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+.oml-md-table-controls-left,
+.oml-md-table-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.oml-md-table-filter,
+.oml-md-table-page-size {
+  font: inherit;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 0.35rem 0.55rem;
+  background: #fff;
+}
+.oml-md-table-action-btn {
+  font: inherit;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 0.35rem 0.55rem;
+  background: #fff;
+  cursor: pointer;
+}
+.oml-md-table-action-btn:hover {
+  background: #f6f8fa;
+}
+.oml-md-table-wrap {
+  overflow: auto;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+}
+.oml-md-static-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.oml-md-static-table thead th {
+  position: sticky;
+  top: 0;
+  background: #f6f8fa;
+  z-index: 1;
+}
+.oml-md-static-table th,
+.oml-md-static-table td {
+  text-align: left;
+  border-bottom: 1px solid #eaeef2;
+  padding: 0.45rem 0.55rem;
+  vertical-align: top;
+}
+.oml-md-static-table tbody tr:nth-child(even) {
+  background: #fafbfc;
+}
+.oml-md-table-sortable {
+  cursor: pointer;
+  user-select: none;
+}
+.oml-md-table-pager {
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.oml-md-table-pager-btn {
+  font: inherit;
+  border: 1px solid #d0d7de;
+  background: #fff;
+  border-radius: 6px;
+  padding: 0.2rem 0.55rem;
+  cursor: pointer;
+}
+.oml-md-table-pager-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.oml-md-table-page-info {
+  color: #57606a;
+  font-size: 0.9rem;
+}
+.oml-md-tree-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.tree-toggle-button {
+  width: 1rem;
+  height: 1rem;
+  padding: 0;
+  line-height: 1;
+  font-size: 0.85rem;
+  border: 1px solid var(--vscode-editorWidget-border);
+  background: var(--vscode-editor-background);
+  color: var(--vscode-foreground);
+  cursor: pointer;
+  border-radius: 2px;
+}
+.tree-toggle-spacer {
+  display: inline-block;
+  width: 1rem;
+}
+
+/* Browser fallback theme values for static render (outside VS Code webview). */
+.oml-md-result .tree-filter {
+  background: var(--vscode-input-background, #ffffff);
+  color: var(--vscode-input-foreground, #24292f);
+  border: 1px solid var(--vscode-input-border, #d0d7de);
+}
+
+.oml-md-result .tree-filter:focus {
+  border-color: var(--vscode-focusBorder, #0969da);
+}
+
+.oml-md-result .table-pagesize {
+  background: var(--vscode-dropdown-background, #ffffff);
+  color: var(--vscode-dropdown-foreground, #24292f);
+  border: 1px solid var(--vscode-dropdown-border, #d0d7de);
+}
+
+.oml-md-result .table-results-table-container {
+  border: 1px solid var(--vscode-editorWidget-border, #d0d7de);
+}
+
+.oml-md-result .table-header-cell,
+.oml-md-result .table-cell,
+.oml-md-result .table-header-row > .table-header-cell:not(:last-child),
+.oml-md-result .table-row > .table-cell:not(:last-child) {
+  border-color: var(--vscode-editorWidget-border, #d0d7de);
+}
+
+.oml-md-result .oml-md-static-table,
+.oml-md-result .oml-md-static-table th,
+.oml-md-result .oml-md-static-table td {
+  border-color: var(--vscode-editorWidget-border, #d0d7de);
+}
+
+.oml-md-result .oml-md-static-table th:not(:last-child),
+.oml-md-result .oml-md-static-table td:not(:last-child) {
+  border-right: 1px solid var(--vscode-editorWidget-border, #d0d7de);
+}
+
+/* Static fallback framing for canvas widgets (graph/diagram/chart). */
+.oml-md-result .graph-canvas-root {
+  border: 1px solid var(--vscode-editorWidget-border, #b8c2cc);
+  border-radius: 6px;
+  background: var(--vscode-editor-background, var(--oml-static-background, #ffffff));
+}
+
+.oml-md-result .diagram-canvas-root .x6-graph,
+.oml-md-result .diagram-canvas-root .x6-graph-svg,
+.oml-md-result .diagram-canvas-root .x6-svg-stage,
+.oml-md-result .diagram-canvas-root .x6-svg,
+.oml-md-result .diagram-canvas-root svg {
+  background: var(--vscode-editor-background, var(--oml-static-background, #ffffff));
+}
+
+

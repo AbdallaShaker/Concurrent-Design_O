@@ -1,0 +1,31 @@
+{
+  "blockId": "block-table-9c9bf22f",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Component",
+      "Parent"
+    ],
+    "rows": [],
+    "rowsTyped": []
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#3949ab",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(57, 73, 171, 0.08)"
+        }
+      }
+    ]
+  }
+}

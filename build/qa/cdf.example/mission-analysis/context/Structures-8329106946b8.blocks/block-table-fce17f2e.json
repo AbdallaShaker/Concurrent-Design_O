@@ -1,0 +1,71 @@
+{
+  "blockId": "block-table-fce17f2e",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Activity",
+      "Expert",
+      "Requirement"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+        "https://cdf.example/mission-analysis/context#StructuresExpert",
+        ""
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#StructuresExpert",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#StructuresExpert"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#6a1b9a",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(106, 27, 154, 0.08)"
+        }
+      }
+    ]
+  }
+}

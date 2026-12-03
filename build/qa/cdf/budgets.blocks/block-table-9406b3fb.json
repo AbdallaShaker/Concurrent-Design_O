@@ -1,0 +1,1154 @@
+{
+  "blockId": "block-table-9406b3fb",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Subsystem",
+      "MassAllocation",
+      "MassEstimate",
+      "MassStatus",
+      "PowerAllocation",
+      "ReliabilityTarget"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#StructureSubsystem",
+        "77 kg",
+        "not entered",
+        "No estimate yet",
+        "none",
+        "0.997950372"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#AOCSSubsystem",
+        "70 kg",
+        "not entered",
+        "No estimate yet",
+        "35 W",
+        "0.992335529"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PowerSubsystem",
+        "49 kg",
+        "not entered",
+        "No estimate yet",
+        "28 W",
+        "0.993863709"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PayloadSubsystem",
+        "42 kg",
+        "not entered",
+        "No estimate yet",
+        "105 W",
+        "0.995904944"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#DTSSubsystem",
+        "21 kg",
+        "not entered",
+        "No estimate yet",
+        "35 W",
+        "0.993863709"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+        "14 kg",
+        "not entered",
+        "No estimate yet",
+        "28 W",
+        "0.993863709"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#HarnessSubsystem",
+        "14 kg",
+        "not entered",
+        "No estimate yet",
+        "none",
+        "none"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+        "14 kg",
+        "not entered",
+        "No estimate yet",
+        "none",
+        "0.997950372"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OBDHSubsystem",
+        "14 kg",
+        "not entered",
+        "No estimate yet",
+        "21 W",
+        "0.997950372"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PropulsionSubsystem",
+        "14 kg",
+        "not entered",
+        "No estimate yet",
+        "56 W",
+        "0.993354054"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GNSSSubsystem",
+        "7 kg",
+        "not entered",
+        "No estimate yet",
+        "7 W",
+        "0.994373625"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#ThermalSubsystem",
+        "7 kg",
+        "not entered",
+        "No estimate yet",
+        "21 W",
+        "0.997438621"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#StructureSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StructureSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "77 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "77 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "none",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "none",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.997950372",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.997950372",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AOCSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AOCSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "70 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "70 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "35 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "35 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.992335529",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.992335529",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "49 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "49 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "28 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "28 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.993863709",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.993863709",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "42 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "42 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "105 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "105 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.995904944",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.995904944",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DTSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DTSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "21 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "35 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "35 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.993863709",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.993863709",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "14 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "28 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "28 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.993863709",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.993863709",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#HarnessSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#HarnessSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "14 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "none",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "none",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "none",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "none",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "14 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "none",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "none",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.997950372",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.997950372",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OBDHSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OBDHSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "14 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "21 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.997950372",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.997950372",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "14 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "56 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "56 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.993354054",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.993354054",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "7 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "7 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "7 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "7 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.994373625",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.994373625",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#ThermalSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ThermalSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "7 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "7 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "not entered",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "not entered",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "No estimate yet",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No estimate yet",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "21 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.997438621",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.997438621",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#2e7d32",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(46, 125, 50, 0.08)"
+        }
+      },
+      {
+        "selector": "cell[col === \"MassStatus\" && value === \"Within allocation\"]",
+        "target": "value",
+        "style": {
+          "color": "#1b5e20",
+          "background-color": "#c8e6c9",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "selector": "cell[col === \"MassStatus\" && value === \"Over allocation\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"MassStatus\" && value === \"No estimate yet\"]",
+        "target": "value",
+        "style": {
+          "color": "#455a64",
+          "background-color": "#eceff1",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "selector": "cell[value === \"none\"]",
+        "style": {
+          "color": "#9e9e9e"
+        }
+      }
+    ]
+  }
+}

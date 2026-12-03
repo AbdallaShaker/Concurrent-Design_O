@@ -1,0 +1,319 @@
+{
+  "blockId": "block-table-58b98637",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Level",
+      "Requirements",
+      "WithParent",
+      "BrokenDown",
+      "WithBudgetValue",
+      "OpenTBDorTBR"
+    ],
+    "rows": [
+      [
+        "1. Mission",
+        "13",
+        "0",
+        "13",
+        "0",
+        "0"
+      ],
+      [
+        "2. System",
+        "70",
+        "70",
+        "56",
+        "24",
+        "1"
+      ],
+      [
+        "3. Subsystem",
+        "166",
+        "152",
+        "5",
+        "61",
+        "27"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "1. Mission",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1. Mission",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "13",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "13",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "13",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "13",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "2. System",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2. System",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "70",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "70",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "70",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "70",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "56",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "56",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "24",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "24",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "3. Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "3. Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "166",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "166",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "152",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "152",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "5",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "5",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "61",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "61",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "27",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "27",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#1565c0",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(21, 101, 192, 0.06)"
+        }
+      }
+    ]
+  }
+}

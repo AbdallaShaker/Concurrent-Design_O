@@ -1,0 +1,124 @@
+{
+  "blockId": "block-tree-4a7656a8",
+  "kind": "tree",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "focus",
+      "Responsible discipline",
+      "contains"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#CableHarness",
+        "https://cdf.example/mission-analysis/context#Power",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#HarnessSubsystem",
+        "",
+        "https://cdf.example/system-analysis/components#CableHarness"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CableHarness",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CableHarness"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#HarnessSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#HarnessSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CableHarness",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CableHarness"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "columns": {
+      "this": {
+        "label": "Element"
+      },
+      "responsibleDiscipline": {
+        "label": "Responsible discipline"
+      }
+    },
+    "containment": [
+      "base:contains"
+    ],
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"responsibleDiscipline\" && value === \"unassigned\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

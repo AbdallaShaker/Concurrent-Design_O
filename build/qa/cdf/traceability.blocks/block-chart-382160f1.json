@@ -1,0 +1,112 @@
+{
+  "blockId": "block-chart-382160f1",
+  "kind": "chart",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Status",
+      "Findings"
+    ],
+    "rows": [
+      [
+        "Open",
+        "13"
+      ],
+      [
+        "Resolved",
+        "0"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "13",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "13",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Resolved",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Resolved",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "type": "doughnut",
+    "data": {
+      "labels": "Status",
+      "datasets": [
+        {
+          "label": "Findings",
+          "data": "Findings",
+          "backgroundColor": [
+            "#ffa726",
+            "#66bb6a"
+          ]
+        }
+      ]
+    },
+    "canvasHeight": "240px",
+    "chartOptions": {
+      "plugins": {
+        "legend": {
+          "position": "right"
+        },
+        "title": {
+          "display": true,
+          "text": "Review findings by status"
+        }
+      }
+    }
+  }
+}

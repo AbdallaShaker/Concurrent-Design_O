@@ -1,0 +1,2219 @@
+{
+  "blockId": "block-table-ddbfb3a2",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Requirement",
+      "Problem",
+      "Detail"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "Identifier used more than once",
+        "PILOT1-MREQ-7"
+      ],
+      [
+        "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "Identifier used more than once",
+        "PILOT1-MREQ-7"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14",
+        "Identifier used more than once",
+        "PILOT1-DTSREQ-14"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14_Polarization",
+        "Identifier used more than once",
+        "PILOT1-DTSREQ-14"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1",
+        "Identifier used more than once",
+        "PILOT1-MechEQ-1"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass",
+        "Identifier used more than once",
+        "PILOT1-MechEQ-1"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_2",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#PWRREQ_2",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#STREQ_15",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_10",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_4",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_5",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_6",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_7",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_8",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_9",
+        "No parent given",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_19",
+        "Parent written in the source does not exist",
+        "PILOT1-SPCREQ-17"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_18",
+        "Parent written in the source does not exist",
+        "PILOT1-SPCREQ-17"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_6",
+        "Parent written in the source does not exist",
+        "PILOT1-RELREQ-44"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_26",
+        "Parent written in the source does not exist",
+        "PILOT1-SPCREQ-17"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_13",
+        "Value still open (TBD or TBR)",
+        "The DTS subsystem volume shall be not more than 170 x 160 x 100 mm3 (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14",
+        "Value still open (TBD or TBR)",
+        "The DTS subsystem shall operate with an unregulated voltage in the range of 20:36 V (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_15",
+        "Value still open (TBD or TBR)",
+        "The mass of the DTS subsystem antenna shall be not more than 1 kg (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_16",
+        "Value still open (TBD or TBR)",
+        "The DTS subsystem antenna volume shall be not more than 120 x 120 x 20 mm3 (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_9",
+        "Value still open (TBD or TBR)",
+        "The DTS subsystem antenna's Field of View shall be not more than (TBD) degrees"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_11",
+        "Value still open (TBD or TBR)",
+        "The GNSS RX subsystem volume shall be not more than 94 x 62 x 31 mm3 (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_12",
+        "Value still open (TBD or TBR)",
+        "The mass of the GNSS RX subsystem antenna shall be not more than 0.1 kg (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_13",
+        "Value still open (TBD or TBR)",
+        "The GNSS RX subsystem antenna volume shall be not more than 5 X 5 X 0.2 cm3 (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_17",
+        "Value still open (TBD or TBR)",
+        "The GNSS RX subsystem antenna's Field of View shall be not more than (TBD) degrees"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass",
+        "Value still open (TBD or TBR)",
+        "the mechanism subsystem mass shall be no more than 9.5 kg (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_2",
+        "Value still open (TBD or TBR)",
+        "the mechanism subsystem shall be fully deployed with 10 sec (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_04",
+        "Value still open (TBD or TBR)",
+        "OBC shall have volume less than or equal TDB"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_06",
+        "Value still open (TBD or TBR)",
+        "OBC shall collect real-time telemetry (TBR) data from other subsystems every 90 Seconds (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#STREQ_15",
+        "Value still open (TBD or TBR)",
+        "the satellite strcture shall avoid the lancher resonance (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_10",
+        "Value still open (TBD or TBR)",
+        "the thermal subsystem shall keep the Propulsion subsystem within operating temprature (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_3",
+        "Value still open (TBD or TBR)",
+        "the thermal subsystem shall keep the ADCS subsystem within operating temprature (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_4",
+        "Value still open (TBD or TBR)",
+        "the thermal subsystem shall keep the Power subsystem within operating temprature (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_5",
+        "Value still open (TBD or TBR)",
+        "the thermal subsystem shall keep the OBC subsystem within operating temprature (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_6",
+        "Value still open (TBD or TBR)",
+        "the thermal subsystem shall keep the Payload subsystem within operating temprature (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_7",
+        "Value still open (TBD or TBR)",
+        "the thermal subsystem shall keep the TT&C subsystem within operating temprature (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_8",
+        "Value still open (TBD or TBR)",
+        "the thermal subsystem shall keep the GNSS subsystem within operating temprature (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#THEQ_9",
+        "Value still open (TBD or TBR)",
+        "the thermal subsystem shall keep the DTS subsystem within operating temprature (TBD)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_10",
+        "Value still open (TBD or TBR)",
+        "The TTC subsystem antenna's Field of View shall be not more than (TBD) degrees"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_18",
+        "Value still open (TBD or TBR)",
+        "The TT&C subsystem volume shall be not more than 95 x 91 x 32 mm3 (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_19",
+        "Value still open (TBD or TBR)",
+        "The TT&C subsystem shall operate with a voltage of 5 V (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_20",
+        "Value still open (TBD or TBR)",
+        "The mass of the TT&C subsystem antenna shall be not more than 0.3 kg (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_21",
+        "Value still open (TBD or TBR)",
+        "The TT&C subsystem antenna volume shall be not more than 14 cm diameter and 11 cm height (TBR)"
+      ],
+      [
+        "https://cdf.example/system-analysis/system-requirements#SYSREQ_12",
+        "Value still open (TBD or TBR)",
+        "The satellite shall have a thermal control system to maintain the required operational temperatures (TBD) for the satellite subsystems"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_7"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Identifier used more than once",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Identifier used more than once",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-MREQ-7",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-MREQ-7",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Identifier used more than once",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Identifier used more than once",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-MREQ-7",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-MREQ-7",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Identifier used more than once",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Identifier used more than once",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-DTSREQ-14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-DTSREQ-14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14_Polarization",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14_Polarization"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Identifier used more than once",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Identifier used more than once",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-DTSREQ-14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-DTSREQ-14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Identifier used more than once",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Identifier used more than once",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-MechEQ-1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-MechEQ-1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Identifier used more than once",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Identifier used more than once",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-MechEQ-1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-MechEQ-1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_2",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_2"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#PWRREQ_2",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PWRREQ_2"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#STREQ_15",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#STREQ_15"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_10",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_10"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_4",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_4"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_5",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_5"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_6",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_6"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_7",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_7"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_8",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_8"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_9",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_9"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No parent given",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No parent given",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_19",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_19"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Parent written in the source does not exist",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Parent written in the source does not exist",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SPCREQ-17",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SPCREQ-17",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_18",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_18"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Parent written in the source does not exist",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Parent written in the source does not exist",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SPCREQ-17",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SPCREQ-17",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_6",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_6"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Parent written in the source does not exist",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Parent written in the source does not exist",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-RELREQ-44",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-RELREQ-44",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_26",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_26"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Parent written in the source does not exist",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Parent written in the source does not exist",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SPCREQ-17",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SPCREQ-17",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_13",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_13"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The DTS subsystem volume shall be not more than 170 x 160 x 100 mm3 (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The DTS subsystem volume shall be not more than 170 x 160 x 100 mm3 (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_14"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The DTS subsystem shall operate with an unregulated voltage in the range of 20:36 V (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The DTS subsystem shall operate with an unregulated voltage in the range of 20:36 V (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_15",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_15"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The mass of the DTS subsystem antenna shall be not more than 1 kg (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The mass of the DTS subsystem antenna shall be not more than 1 kg (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_16",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_16"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The DTS subsystem antenna volume shall be not more than 120 x 120 x 20 mm3 (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The DTS subsystem antenna volume shall be not more than 120 x 120 x 20 mm3 (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_9",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_9"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The DTS subsystem antenna's Field of View shall be not more than (TBD) degrees",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The DTS subsystem antenna's Field of View shall be not more than (TBD) degrees",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_11",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_11"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The GNSS RX subsystem volume shall be not more than 94 x 62 x 31 mm3 (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The GNSS RX subsystem volume shall be not more than 94 x 62 x 31 mm3 (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_12",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_12"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The mass of the GNSS RX subsystem antenna shall be not more than 0.1 kg (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The mass of the GNSS RX subsystem antenna shall be not more than 0.1 kg (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_13",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_13"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The GNSS RX subsystem antenna volume shall be not more than 5 X 5 X 0.2 cm3 (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The GNSS RX subsystem antenna volume shall be not more than 5 X 5 X 0.2 cm3 (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_17",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_17"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The GNSS RX subsystem antenna's Field of View shall be not more than (TBD) degrees",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The GNSS RX subsystem antenna's Field of View shall be not more than (TBD) degrees",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the mechanism subsystem mass shall be no more than 9.5 kg (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the mechanism subsystem mass shall be no more than 9.5 kg (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_2",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_2"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the mechanism subsystem shall be fully deployed with 10 sec (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the mechanism subsystem shall be fully deployed with 10 sec (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_04",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_04"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "OBC shall have volume less than or equal TDB",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "OBC shall have volume less than or equal TDB",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_06",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_06"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "OBC shall collect real-time telemetry (TBR) data from other subsystems every 90 Seconds (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "OBC shall collect real-time telemetry (TBR) data from other subsystems every 90 Seconds (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#STREQ_15",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#STREQ_15"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the satellite strcture shall avoid the lancher resonance (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the satellite strcture shall avoid the lancher resonance (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_10",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_10"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the thermal subsystem shall keep the Propulsion subsystem within operating temprature (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the thermal subsystem shall keep the Propulsion subsystem within operating temprature (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_3",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_3"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the thermal subsystem shall keep the ADCS subsystem within operating temprature (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the thermal subsystem shall keep the ADCS subsystem within operating temprature (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_4",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_4"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the thermal subsystem shall keep the Power subsystem within operating temprature (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the thermal subsystem shall keep the Power subsystem within operating temprature (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_5",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_5"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the thermal subsystem shall keep the OBC subsystem within operating temprature (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the thermal subsystem shall keep the OBC subsystem within operating temprature (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_6",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_6"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the thermal subsystem shall keep the Payload subsystem within operating temprature (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the thermal subsystem shall keep the Payload subsystem within operating temprature (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_7",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_7"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the thermal subsystem shall keep the TT&C subsystem within operating temprature (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the thermal subsystem shall keep the TT&C subsystem within operating temprature (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_8",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_8"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the thermal subsystem shall keep the GNSS subsystem within operating temprature (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the thermal subsystem shall keep the GNSS subsystem within operating temprature (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_9",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_9"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "the thermal subsystem shall keep the DTS subsystem within operating temprature (TBD)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "the thermal subsystem shall keep the DTS subsystem within operating temprature (TBD)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_10",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_10"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The TTC subsystem antenna's Field of View shall be not more than (TBD) degrees",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The TTC subsystem antenna's Field of View shall be not more than (TBD) degrees",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_18",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_18"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The TT&C subsystem volume shall be not more than 95 x 91 x 32 mm3 (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The TT&C subsystem volume shall be not more than 95 x 91 x 32 mm3 (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_19",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_19"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The TT&C subsystem shall operate with a voltage of 5 V (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The TT&C subsystem shall operate with a voltage of 5 V (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_20",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_20"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The mass of the TT&C subsystem antenna shall be not more than 0.3 kg (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The mass of the TT&C subsystem antenna shall be not more than 0.3 kg (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_21",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_21"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The TT&C subsystem antenna volume shall be not more than 14 cm diameter and 11 cm height (TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The TT&C subsystem antenna volume shall be not more than 14 cm diameter and 11 cm height (TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/system-requirements#SYSREQ_12",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/system-requirements#SYSREQ_12"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Value still open (TBD or TBR)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Value still open (TBD or TBR)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall have a thermal control system to maintain the required operational temperatures (TBD) for the satellite subsystems",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall have a thermal control system to maintain the required operational temperatures (TBD) for the satellite subsystems",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#e65100",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"Problem\" && (value === \"Identifier used more than once\" || value === \"Parent written in the source does not exist\")]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Problem\" && (value === \"No parent given\" || value === \"Mission requirement not broken down\")]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      },
+      {
+        "selector": "cell[col === \"Problem\" && value === \"Value still open (TBD or TBR)\"]",
+        "target": "value",
+        "style": {
+          "color": "#455a64",
+          "background-color": "#eceff1",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      }
+    ]
+  }
+}

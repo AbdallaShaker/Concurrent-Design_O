@@ -1,0 +1,1306 @@
+{
+  "blockId": "block-tree-d5ef8a31",
+  "kind": "tree",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "focus",
+      "Responsible discipline",
+      "contains"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#PropulsionModule",
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PropulsionSubsystem",
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        "https://cdf.example/system-analysis/components#PropulsionModule"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#DeploymentMechanism",
+        "https://cdf.example/mission-analysis/context#Structures",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+        "https://cdf.example/mission-analysis/context#Structures",
+        "https://cdf.example/system-analysis/components#DeploymentMechanism"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#CableHarness",
+        "https://cdf.example/mission-analysis/context#Power",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#HarnessSubsystem",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#CableHarness"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#Heaters",
+        "https://cdf.example/mission-analysis/context#Thermal",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#ThermalSubsystem",
+        "https://cdf.example/mission-analysis/context#Thermal",
+        "https://cdf.example/system-analysis/components#Heaters"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GNSSAntenna",
+        "https://cdf.example/mission-analysis/context#Communications",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GNSSSubsystem",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://cdf.example/system-analysis/components#GNSSAntenna, https://cdf.example/system-analysis/components#GNSSReceiver"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#GNSSReceiver",
+        "https://cdf.example/mission-analysis/context#Communications",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#CommunicationAntenna",
+        "https://cdf.example/mission-analysis/context#Communications",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://cdf.example/system-analysis/components#CommunicationAntenna, https://cdf.example/system-analysis/components#Transceiver"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#Transceiver",
+        "https://cdf.example/mission-analysis/context#Communications",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+        "",
+        "https://cdf.example/system-analysis/components#HarnessSubsystem, https://cdf.example/system-analysis/components#MechanismsSubsystem, https://cdf.example/system-analysis/components#StructureSubsystem, https://cdf.example/system-analysis/components#ThermalSubsystem, https://cdf.example/system-analysis/components#PropulsionSubsystem, https://cdf.example/system-analysis/components#AOCSSubsystem, https://cdf.example/system-analysis/components#GNSSSubsystem, https://cdf.example/system-analysis/components#DTSSubsystem, https://cdf.example/system-analysis/components#CommunicationSubsystem, https://cdf.example/system-analysis/components#PowerSubsystem, https://cdf.example/system-analysis/components#OBDHSubsystem, https://cdf.example/system-analysis/components#PayloadSubsystem"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#StructureSubsystem",
+        "https://cdf.example/mission-analysis/context#Structures",
+        "https://cdf.example/system-analysis/components#PrimaryStructure"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#AOCSSubsystem",
+        "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "https://cdf.example/system-analysis/components#ReactionWheel, https://cdf.example/system-analysis/components#StarTracker"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#DTSSubsystem",
+        "https://cdf.example/mission-analysis/context#Communications",
+        "https://cdf.example/system-analysis/components#XBandAntenna, https://cdf.example/system-analysis/components#XBandTransmitter"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PowerSubsystem",
+        "https://cdf.example/mission-analysis/context#Power",
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit, https://cdf.example/system-analysis/components#SolarArray, https://cdf.example/system-analysis/components#BatteryUnit"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OBDHSubsystem",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        "https://cdf.example/system-analysis/components#OnBoardComputer"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PayloadSubsystem",
+        "https://cdf.example/mission-analysis/context#Payload",
+        "https://cdf.example/system-analysis/components#PayloadDataProcessor, https://cdf.example/system-analysis/components#MultispectralCamera"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PayloadDataProcessor",
+        "https://cdf.example/mission-analysis/context#Payload",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#MultispectralCamera",
+        "https://cdf.example/mission-analysis/context#Payload",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#SolarArray",
+        "https://cdf.example/mission-analysis/context#Power",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#BatteryUnit",
+        "https://cdf.example/mission-analysis/context#Power",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#OnBoardComputer",
+        "https://cdf.example/mission-analysis/context#DataHandling",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandAntenna",
+        "https://cdf.example/mission-analysis/context#Communications",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/mission-analysis/context#Communications",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PrimaryStructure",
+        "https://cdf.example/mission-analysis/context#Structures",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#ReactionWheel",
+        "https://cdf.example/mission-analysis/context#AttitudeControl",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#StarTracker",
+        "https://cdf.example/mission-analysis/context#AttitudeControl",
+        ""
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionModule",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionModule"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionModule",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionModule"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DeploymentMechanism",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DeploymentMechanism"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DeploymentMechanism",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DeploymentMechanism"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CableHarness",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CableHarness"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#HarnessSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#HarnessSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CableHarness",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CableHarness"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#Heaters",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Heaters"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Thermal"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#ThermalSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ThermalSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Thermal",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Thermal"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#Heaters",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Heaters"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSAntenna, https://cdf.example/system-analysis/components#GNSSReceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSAntenna"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSReceiver"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSReceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSReceiver"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationAntenna, https://cdf.example/system-analysis/components#Transceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationAntenna"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Transceiver"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#Transceiver",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#Transceiver"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#HarnessSubsystem, https://cdf.example/system-analysis/components#MechanismsSubsystem, https://cdf.example/system-analysis/components#StructureSubsystem, https://cdf.example/system-analysis/components#ThermalSubsystem, https://cdf.example/system-analysis/components#PropulsionSubsystem, https://cdf.example/system-analysis/components#AOCSSubsystem, https://cdf.example/system-analysis/components#GNSSSubsystem, https://cdf.example/system-analysis/components#DTSSubsystem, https://cdf.example/system-analysis/components#CommunicationSubsystem, https://cdf.example/system-analysis/components#PowerSubsystem, https://cdf.example/system-analysis/components#OBDHSubsystem, https://cdf.example/system-analysis/components#PayloadSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#HarnessSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StructureSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ThermalSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AOCSSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DTSSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OBDHSubsystem"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadSubsystem"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#StructureSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StructureSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PrimaryStructure",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PrimaryStructure"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AOCSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AOCSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#AttitudeControl",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#AttitudeControl"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#ReactionWheel, https://cdf.example/system-analysis/components#StarTracker",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ReactionWheel"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StarTracker"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#DTSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#DTSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandAntenna, https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandAntenna"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit, https://cdf.example/system-analysis/components#SolarArray, https://cdf.example/system-analysis/components#BatteryUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#SolarArray"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#BatteryUnit"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OBDHSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OBDHSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor, https://cdf.example/system-analysis/components#MultispectralCamera",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MultispectralCamera"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadDataProcessor"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#MultispectralCamera",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MultispectralCamera"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Payload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Payload"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PowerConditioningUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#SolarArray",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#SolarArray"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#BatteryUnit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#BatteryUnit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Power",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Power"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OnBoardComputer",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OnBoardComputer"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#DataHandling",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#DataHandling"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Communications",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Communications"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PrimaryStructure",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PrimaryStructure"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Structures",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Structures"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#ReactionWheel",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ReactionWheel"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#AttitudeControl",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#AttitudeControl"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#StarTracker",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StarTracker"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#AttitudeControl",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#AttitudeControl"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "columns": {
+      "this": {
+        "label": "Element"
+      },
+      "responsibleDiscipline": {
+        "label": "Responsible discipline"
+      }
+    },
+    "containment": [
+      "base:contains"
+    ],
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"responsibleDiscipline\" && value === \"unassigned\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

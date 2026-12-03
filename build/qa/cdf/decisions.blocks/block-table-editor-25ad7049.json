@@ -1,0 +1,334 @@
+{
+  "blockId": "block-table-editor-25ad7049",
+  "kind": "table-editor",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "this",
+      "Session",
+      "Accountable expert",
+      "Decision rationale",
+      "Assumption disposition",
+      "Supporting assumptions",
+      "Affected elements"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/decisions#ReviewGround",
+        "https://cdf.example/mission-analysis/context#ReviewSession",
+        "https://cdf.example/mission-analysis/context#GroundStationExpert",
+        "Retain this concept for the next study iteration; performance remains unverified.",
+        "Recorded",
+        "https://cdf.example/mission-analysis/context#OrbitAssumption",
+        "https://cdf.example/mission-analysis/requirements#MREQ_9"
+      ],
+      [
+        "https://cdf.example/mission-analysis/decisions#ReviewOrbit",
+        "https://cdf.example/mission-analysis/context#ReviewSession",
+        "https://cdf.example/mission-analysis/context#OrbitExpert",
+        "Retain this concept for the next study iteration; performance remains unverified.",
+        "Recorded",
+        "https://cdf.example/mission-analysis/context#OrbitAssumption",
+        "https://cdf.example/mission-analysis/requirements#MREQ_4"
+      ],
+      [
+        "https://cdf.example/mission-analysis/decisions#ReviewPayload",
+        "https://cdf.example/mission-analysis/context#ReviewSession",
+        "https://cdf.example/mission-analysis/context#PayloadExpert",
+        "Retain this concept for the next study iteration; performance remains unverified.",
+        "Recorded",
+        "https://cdf.example/mission-analysis/context#OrbitAssumption",
+        "https://cdf.example/mission-analysis/requirements#MREQ_8"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/decisions#ReviewGround",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/decisions#ReviewGround"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ReviewSession",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ReviewSession"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#GroundStationExpert",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#GroundStationExpert"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Retain this concept for the next study iteration; performance remains unverified.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Retain this concept for the next study iteration; performance remains unverified.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Recorded",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recorded",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitAssumption",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#OrbitAssumption"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_9"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/decisions#ReviewOrbit",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/decisions#ReviewOrbit"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ReviewSession",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ReviewSession"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitExpert",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#OrbitExpert"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Retain this concept for the next study iteration; performance remains unverified.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Retain this concept for the next study iteration; performance remains unverified.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Recorded",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recorded",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitAssumption",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#OrbitAssumption"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_4"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/decisions#ReviewPayload",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/decisions#ReviewPayload"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#ReviewSession",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#ReviewSession"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#PayloadExpert",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#PayloadExpert"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Retain this concept for the next study iteration; performance remains unverified.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Retain this concept for the next study iteration; performance remains unverified.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Recorded",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Recorded",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#OrbitAssumption",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#OrbitAssumption"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/requirements#MREQ_8"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ],
+    "rowTypes": [
+      "https://www.modelware.io/sierra/cdf#DesignDecision",
+      "https://www.modelware.io/sierra/cdf#DesignDecision",
+      "https://www.modelware.io/sierra/cdf#DesignDecision"
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#4e342e",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(0, 0, 0, 0.04)"
+        }
+      }
+    ]
+  }
+}

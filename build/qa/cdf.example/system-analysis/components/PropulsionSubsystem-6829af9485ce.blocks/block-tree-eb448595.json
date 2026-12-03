@@ -1,0 +1,124 @@
+{
+  "blockId": "block-tree-eb448595",
+  "kind": "tree",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "focus",
+      "Responsible discipline",
+      "contains"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#PropulsionModule",
+        "https://cdf.example/mission-analysis/context#Propulsion",
+        ""
+      ],
+      [
+        "https://cdf.example/system-analysis/components#PropulsionSubsystem",
+        "",
+        "https://cdf.example/system-analysis/components#PropulsionModule"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionModule",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionModule"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/context#Propulsion",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/context#Propulsion"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "value": "",
+          "values": [
+            {
+              "kind": "unknown",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PropulsionModule",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PropulsionModule"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "columns": {
+      "this": {
+        "label": "Element"
+      },
+      "responsibleDiscipline": {
+        "label": "Responsible discipline"
+      }
+    },
+    "containment": [
+      "base:contains"
+    ],
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#37474f",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"responsibleDiscipline\" && value === \"unassigned\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

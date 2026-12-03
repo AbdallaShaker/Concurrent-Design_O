@@ -1,0 +1,635 @@
+{
+  "blockId": "block-chart-f53b2c97",
+  "kind": "chart",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Subsystem",
+      "Mass",
+      "Power"
+    ],
+    "rows": [
+      [
+        "Structure Subsystem",
+        "77",
+        "0"
+      ],
+      [
+        "Attitude Determination and Control Subsystem (ADCS)",
+        "70",
+        "35"
+      ],
+      [
+        "Electrical Power Subsystem",
+        "49",
+        "28"
+      ],
+      [
+        "Payload Subsystem",
+        "42",
+        "105"
+      ],
+      [
+        "Data Transmission Subsystem (DTS)",
+        "21",
+        "35"
+      ],
+      [
+        "Harness",
+        "14",
+        "0"
+      ],
+      [
+        "Mechanisms",
+        "14",
+        "0"
+      ],
+      [
+        "Propulsion Subsystem",
+        "14",
+        "56"
+      ],
+      [
+        "TT&C Subsystem",
+        "14",
+        "28"
+      ],
+      [
+        "On Board Computer Subsystem",
+        "14",
+        "21"
+      ],
+      [
+        "Thermal Control Subsystem",
+        "7",
+        "21"
+      ],
+      [
+        "GNSS Receiver Subsystem",
+        "7",
+        "7"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Structure Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Structure Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "77",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "77",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Attitude Determination and Control Subsystem (ADCS)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Attitude Determination and Control Subsystem (ADCS)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "70",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "70",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "35",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "35",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Electrical Power Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Electrical Power Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "49",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "49",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "28",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "28",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Payload Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Payload Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "42",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "42",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "105",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "105",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Data Transmission Subsystem (DTS)",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Data Transmission Subsystem (DTS)",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "21",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "35",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "35",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Harness",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Harness",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Mechanisms",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Mechanisms",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0",
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Propulsion Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Propulsion Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "56",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "56",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "TT&C Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "TT&C Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "28",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "28",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "On Board Computer Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "On Board Computer Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "21",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Thermal Control Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Thermal Control Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "7",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "7",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "21",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "GNSS Receiver Subsystem",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "GNSS Receiver Subsystem",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "7",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "7",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "7",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "7",
+              "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "type": "bar",
+    "data": {
+      "labels": "Subsystem",
+      "datasets": [
+        {
+          "label": "Mass allocation (kg)",
+          "data": "Mass",
+          "backgroundColor": "#66bb6a"
+        },
+        {
+          "label": "Power allocation (W)",
+          "data": "Power",
+          "backgroundColor": "#ffa726"
+        }
+      ]
+    },
+    "canvasHeight": "320px",
+    "chartOptions": {
+      "plugins": {
+        "legend": {
+          "position": "top"
+        },
+        "title": {
+          "display": true,
+          "text": "Mass and power allocated to each subsystem"
+        }
+      }
+    }
+  }
+}

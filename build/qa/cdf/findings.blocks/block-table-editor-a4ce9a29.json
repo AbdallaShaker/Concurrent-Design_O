@@ -1,0 +1,1080 @@
+{
+  "blockId": "block-table-editor-a4ce9a29",
+  "kind": "table-editor",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "this",
+      "What is wrong",
+      "Applies to",
+      "Proposed correction",
+      "Status"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_01",
+        "Most Payload sheet traces point one system requirement too early: PAYREQ-5 (RGB bands) cites SYSREQ-35 (imaging preparation), PAYREQ-10 (120 s imaging) cites SYSREQ-36, PAYREQ-11 (600 s warm-up) cites SYSREQ-34, PAYREQ-12 (swath) cites SYSREQ-45, PAYREQ-15 (RS422) cites SYSREQ-46 and PAYREQ-16 (LVDS) cites SYSREQ-47.",
+        "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_16, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_15, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_12, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_11, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_10, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_5",
+        "Trace PAYREQ-5 to SYSREQ-36, PAYREQ-10 to SYSREQ-37, PAYREQ-11 to SYSREQ-35, PAYREQ-12 to SYSREQ-46, PAYREQ-15 to SYSREQ-47 and PAYREQ-16 to SYSREQ-48.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_02",
+        "PAYREQ-13 asks for an SNR of 0.15 and PAYREQ-14 for an MTF above 77. The system requirements ask for MTF of at least 0.15 (SYSREQ-39) and SNR of at least 77 per channel (SYSREQ-40 to 42). The two values are swapped, and both traces point at the wrong rows.",
+        "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_14, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_13",
+        "PAYREQ-13: SNR of at least 77 per channel, traced to SYSREQ-40, 41 and 42. PAYREQ-14: MTF of at least 0.15, traced to SYSREQ-39.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_03",
+        "PAYREQ-3 allows 105 W in standby and PAYREQ-4 34 W in operation. Standby normally draws less than operation, and 0.3 x 105 W is 31.5 W, not 34 W.",
+        "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_4, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_3",
+        "Payload team to confirm which mode gets 105 W and correct the arithmetic.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_04",
+        "PAYREQ-8 (payload lifetime) cites RELREQ-1, which is the ADCS reliability; PAYREQ-6 (focal length for 2.5 m) cites RELREQ-44, which does not exist; PAYREQ-2 (volume, 42 U) cites the mass requirement SYSREQ-14.",
+        "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_2, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_6, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_8",
+        "Trace PAYREQ-8 to RELREQ-8 and PAYREQ-6 to SYSREQ-45. Add a system volume requirement for PAYREQ-2 or mark it as a payload-level constraint.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_05",
+        "MAREQ-2 (non-repeating ground track) cites SYSREQ-32 (altitude), MAREQ-3 (ground track inside Egypt's latitudes) cites SYSREQ-37 (imaging duration), MAREQ-4 (local time for 20 to 80 degree sun elevation) cites SYSREQ-43 (radiometric resolution) and MAREQ-5 (altitude) cites SYSREQ-31 (sun-synchronous orbit).",
+        "https://cdf.example/system-analysis/subsystem-requirements#MAREQ_5, https://cdf.example/system-analysis/subsystem-requirements#MAREQ_4, https://cdf.example/system-analysis/subsystem-requirements#MAREQ_3, https://cdf.example/system-analysis/subsystem-requirements#MAREQ_2",
+        "Trace MAREQ-2 to SYSREQ-33, MAREQ-3 to SYSREQ-38, MAREQ-4 to SYSREQ-44 and MAREQ-5 to SYSREQ-32.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_06",
+        "GNSSREQ-9 (time accuracy) cites SYSREQ-62, the DTS LVDS interface; TTCREQ-16 (S-band antenna) cites SYSREQ-27, the CAN bus speed; ADCSREQ-4 (600 s slew) cites SYSREQ-34, the coverage area.",
+        "https://cdf.example/system-analysis/subsystem-requirements#ADCSREQ_4, https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_16, https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_9",
+        "Trace GNSSREQ-9 to SYSREQ-57, TTCREQ-16 to SYSREQ-49 and ADCSREQ-4 to SYSREQ-35.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_07",
+        "The justification of TTCREQ-2 talks about downloading AIS packets to monitor ships. PILOT1 is an imaging mission and has no AIS payload.",
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_2",
+        "Rewrite the justification: telemetry reflects the state of the satellite subsystems.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_08",
+        "TTCREQ-5 and TTCREQ-9 both require at least 37 dBm transmitted power. TTCREQ-9 sits in the uplink group, where a receiver sensitivity would be expected.",
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_9, https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_5",
+        "Replace TTCREQ-9 with the uplink receiver sensitivity from the link budget.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_09",
+        "OBCREQ-08 sends telemetry to the TT&C over RS485, while TTCREQ-13 and SYSREQ-26 give the TT&C a CAN interface. The model follows the CAN definition.",
+        "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_13, https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_08",
+        "OBC and Communications teams to agree on one bus for TT&C telemetry and update the other requirement.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_10",
+        "STREQ-7 repeats the TT&C mass (14 kg) but cites SYSREQ-19, which is the DTS mass of 21 kg. STREQ-14 (launcher loads, factor of safety 1.25) cites SYSREQ-69, the uplink encryption requirement.",
+        "https://cdf.example/system-analysis/subsystem-requirements#STREQ_14, https://cdf.example/system-analysis/subsystem-requirements#STREQ_7",
+        "STREQ-7: DTS mass of at most 21 kg. STREQ-14: add a system requirement for launcher compatibility and trace to it.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_11",
+        "THEQ-11 (thermal mass) cites SYSREQ-21, the GNSS mass. The mechanism mass (the second MechEQ-1) cites SYSREQ-13, the total satellite mass, instead of the mechanisms allocation.",
+        "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass, https://cdf.example/system-analysis/subsystem-requirements#THEQ_11",
+        "Trace THEQ-11 to SYSREQ-23 and the mechanism mass to SYSREQ-24.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_12",
+        "TTCREQ-26, DTSREQ-19 and GNSSREQ-18 cite SPCREQ-17 for the 563300 rad dose, but the document has no space environment sheet.",
+        "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_18, https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_19, https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_26",
+        "Add the space environment requirements (from the Environment discipline) to the document.",
+        "Open"
+      ],
+      [
+        "https://cdf.example/system-analysis/review-findings#RID_13",
+        "No requirement defines how the ADCS exchanges data with the OBC, although every other subsystem has a bus requirement. The star tracker output is therefore not connected in the model.",
+        "https://cdf.example/system-analysis/components#AOCSSubsystem",
+        "Add an ADCS interface requirement (CAN at 500 kbps, like the other subsystems, unless the ADCS team needs more).",
+        "Open"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_01",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_01"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Most Payload sheet traces point one system requirement too early: PAYREQ-5 (RGB bands) cites SYSREQ-35 (imaging preparation), PAYREQ-10 (120 s imaging) cites SYSREQ-36, PAYREQ-11 (600 s warm-up) cites SYSREQ-34, PAYREQ-12 (swath) cites SYSREQ-45, PAYREQ-15 (RS422) cites SYSREQ-46 and PAYREQ-16 (LVDS) cites SYSREQ-47.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Most Payload sheet traces point one system requirement too early: PAYREQ-5 (RGB bands) cites SYSREQ-35 (imaging preparation), PAYREQ-10 (120 s imaging) cites SYSREQ-36, PAYREQ-11 (600 s warm-up) cites SYSREQ-34, PAYREQ-12 (swath) cites SYSREQ-45, PAYREQ-15 (RS422) cites SYSREQ-46 and PAYREQ-16 (LVDS) cites SYSREQ-47.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_16, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_15, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_12, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_11, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_10, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_5",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_16"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_15"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_12"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_11"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_10"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_5"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Trace PAYREQ-5 to SYSREQ-36, PAYREQ-10 to SYSREQ-37, PAYREQ-11 to SYSREQ-35, PAYREQ-12 to SYSREQ-46, PAYREQ-15 to SYSREQ-47 and PAYREQ-16 to SYSREQ-48.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Trace PAYREQ-5 to SYSREQ-36, PAYREQ-10 to SYSREQ-37, PAYREQ-11 to SYSREQ-35, PAYREQ-12 to SYSREQ-46, PAYREQ-15 to SYSREQ-47 and PAYREQ-16 to SYSREQ-48.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_02",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_02"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "PAYREQ-13 asks for an SNR of 0.15 and PAYREQ-14 for an MTF above 77. The system requirements ask for MTF of at least 0.15 (SYSREQ-39) and SNR of at least 77 per channel (SYSREQ-40 to 42). The two values are swapped, and both traces point at the wrong rows.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PAYREQ-13 asks for an SNR of 0.15 and PAYREQ-14 for an MTF above 77. The system requirements ask for MTF of at least 0.15 (SYSREQ-39) and SNR of at least 77 per channel (SYSREQ-40 to 42). The two values are swapped, and both traces point at the wrong rows.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_14, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_13",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_14"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_13"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PAYREQ-13: SNR of at least 77 per channel, traced to SYSREQ-40, 41 and 42. PAYREQ-14: MTF of at least 0.15, traced to SYSREQ-39.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PAYREQ-13: SNR of at least 77 per channel, traced to SYSREQ-40, 41 and 42. PAYREQ-14: MTF of at least 0.15, traced to SYSREQ-39.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_03",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_03"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "PAYREQ-3 allows 105 W in standby and PAYREQ-4 34 W in operation. Standby normally draws less than operation, and 0.3 x 105 W is 31.5 W, not 34 W.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PAYREQ-3 allows 105 W in standby and PAYREQ-4 34 W in operation. Standby normally draws less than operation, and 0.3 x 105 W is 31.5 W, not 34 W.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_4, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_3",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_4"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_3"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Payload team to confirm which mode gets 105 W and correct the arithmetic.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Payload team to confirm which mode gets 105 W and correct the arithmetic.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_04",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_04"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "PAYREQ-8 (payload lifetime) cites RELREQ-1, which is the ADCS reliability; PAYREQ-6 (focal length for 2.5 m) cites RELREQ-44, which does not exist; PAYREQ-2 (volume, 42 U) cites the mass requirement SYSREQ-14.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PAYREQ-8 (payload lifetime) cites RELREQ-1, which is the ADCS reliability; PAYREQ-6 (focal length for 2.5 m) cites RELREQ-44, which does not exist; PAYREQ-2 (volume, 42 U) cites the mass requirement SYSREQ-14.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_2, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_6, https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_8",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_2"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_6"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#PAYREQ_8"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Trace PAYREQ-8 to RELREQ-8 and PAYREQ-6 to SYSREQ-45. Add a system volume requirement for PAYREQ-2 or mark it as a payload-level constraint.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Trace PAYREQ-8 to RELREQ-8 and PAYREQ-6 to SYSREQ-45. Add a system volume requirement for PAYREQ-2 or mark it as a payload-level constraint.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_05",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_05"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "MAREQ-2 (non-repeating ground track) cites SYSREQ-32 (altitude), MAREQ-3 (ground track inside Egypt's latitudes) cites SYSREQ-37 (imaging duration), MAREQ-4 (local time for 20 to 80 degree sun elevation) cites SYSREQ-43 (radiometric resolution) and MAREQ-5 (altitude) cites SYSREQ-31 (sun-synchronous orbit).",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "MAREQ-2 (non-repeating ground track) cites SYSREQ-32 (altitude), MAREQ-3 (ground track inside Egypt's latitudes) cites SYSREQ-37 (imaging duration), MAREQ-4 (local time for 20 to 80 degree sun elevation) cites SYSREQ-43 (radiometric resolution) and MAREQ-5 (altitude) cites SYSREQ-31 (sun-synchronous orbit).",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#MAREQ_5, https://cdf.example/system-analysis/subsystem-requirements#MAREQ_4, https://cdf.example/system-analysis/subsystem-requirements#MAREQ_3, https://cdf.example/system-analysis/subsystem-requirements#MAREQ_2",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MAREQ_5"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MAREQ_4"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MAREQ_3"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MAREQ_2"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Trace MAREQ-2 to SYSREQ-33, MAREQ-3 to SYSREQ-38, MAREQ-4 to SYSREQ-44 and MAREQ-5 to SYSREQ-32.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Trace MAREQ-2 to SYSREQ-33, MAREQ-3 to SYSREQ-38, MAREQ-4 to SYSREQ-44 and MAREQ-5 to SYSREQ-32.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_06",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_06"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "GNSSREQ-9 (time accuracy) cites SYSREQ-62, the DTS LVDS interface; TTCREQ-16 (S-band antenna) cites SYSREQ-27, the CAN bus speed; ADCSREQ-4 (600 s slew) cites SYSREQ-34, the coverage area.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "GNSSREQ-9 (time accuracy) cites SYSREQ-62, the DTS LVDS interface; TTCREQ-16 (S-band antenna) cites SYSREQ-27, the CAN bus speed; ADCSREQ-4 (600 s slew) cites SYSREQ-34, the coverage area.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#ADCSREQ_4, https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_16, https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_9",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#ADCSREQ_4"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_16"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_9"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Trace GNSSREQ-9 to SYSREQ-57, TTCREQ-16 to SYSREQ-49 and ADCSREQ-4 to SYSREQ-35.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Trace GNSSREQ-9 to SYSREQ-57, TTCREQ-16 to SYSREQ-49 and ADCSREQ-4 to SYSREQ-35.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_07",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_07"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "The justification of TTCREQ-2 talks about downloading AIS packets to monitor ships. PILOT1 is an imaging mission and has no AIS payload.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The justification of TTCREQ-2 talks about downloading AIS packets to monitor ships. PILOT1 is an imaging mission and has no AIS payload.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_2",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_2"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Rewrite the justification: telemetry reflects the state of the satellite subsystems.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Rewrite the justification: telemetry reflects the state of the satellite subsystems.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_08",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_08"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "TTCREQ-5 and TTCREQ-9 both require at least 37 dBm transmitted power. TTCREQ-9 sits in the uplink group, where a receiver sensitivity would be expected.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "TTCREQ-5 and TTCREQ-9 both require at least 37 dBm transmitted power. TTCREQ-9 sits in the uplink group, where a receiver sensitivity would be expected.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_9, https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_5",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_9"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_5"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Replace TTCREQ-9 with the uplink receiver sensitivity from the link budget.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Replace TTCREQ-9 with the uplink receiver sensitivity from the link budget.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_09",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_09"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "OBCREQ-08 sends telemetry to the TT&C over RS485, while TTCREQ-13 and SYSREQ-26 give the TT&C a CAN interface. The model follows the CAN definition.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "OBCREQ-08 sends telemetry to the TT&C over RS485, while TTCREQ-13 and SYSREQ-26 give the TT&C a CAN interface. The model follows the CAN definition.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_13, https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_08",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_13"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#OBCREQ_08"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "OBC and Communications teams to agree on one bus for TT&C telemetry and update the other requirement.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "OBC and Communications teams to agree on one bus for TT&C telemetry and update the other requirement.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_10",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_10"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "STREQ-7 repeats the TT&C mass (14 kg) but cites SYSREQ-19, which is the DTS mass of 21 kg. STREQ-14 (launcher loads, factor of safety 1.25) cites SYSREQ-69, the uplink encryption requirement.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "STREQ-7 repeats the TT&C mass (14 kg) but cites SYSREQ-19, which is the DTS mass of 21 kg. STREQ-14 (launcher loads, factor of safety 1.25) cites SYSREQ-69, the uplink encryption requirement.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#STREQ_14, https://cdf.example/system-analysis/subsystem-requirements#STREQ_7",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#STREQ_14"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#STREQ_7"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "STREQ-7: DTS mass of at most 21 kg. STREQ-14: add a system requirement for launcher compatibility and trace to it.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "STREQ-7: DTS mass of at most 21 kg. STREQ-14: add a system requirement for launcher compatibility and trace to it.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_11",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_11"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "THEQ-11 (thermal mass) cites SYSREQ-21, the GNSS mass. The mechanism mass (the second MechEQ-1) cites SYSREQ-13, the total satellite mass, instead of the mechanisms allocation.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "THEQ-11 (thermal mass) cites SYSREQ-21, the GNSS mass. The mechanism mass (the second MechEQ-1) cites SYSREQ-13, the total satellite mass, instead of the mechanisms allocation.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass, https://cdf.example/system-analysis/subsystem-requirements#THEQ_11",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#MechEQ_1_Mass"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#THEQ_11"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Trace THEQ-11 to SYSREQ-23 and the mechanism mass to SYSREQ-24.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Trace THEQ-11 to SYSREQ-23 and the mechanism mass to SYSREQ-24.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_12",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_12"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "TTCREQ-26, DTSREQ-19 and GNSSREQ-18 cite SPCREQ-17 for the 563300 rad dose, but the document has no space environment sheet.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "TTCREQ-26, DTSREQ-19 and GNSSREQ-18 cite SPCREQ-17 for the 563300 rad dose, but the document has no space environment sheet.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_18, https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_19, https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_26",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#GNSSREQ_18"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#DTSREQ_19"
+            },
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/subsystem-requirements#TTCREQ_26"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Add the space environment requirements (from the Environment discipline) to the document.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Add the space environment requirements (from the Environment discipline) to the document.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/review-findings#RID_13",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/review-findings#RID_13"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "No requirement defines how the ADCS exchanges data with the OBC, although every other subsystem has a bus requirement. The star tracker output is therefore not connected in the model.",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "No requirement defines how the ADCS exchanges data with the OBC, although every other subsystem has a bus requirement. The star tracker output is therefore not connected in the model.",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AOCSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AOCSSubsystem"
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Add an ADCS interface requirement (CAN at 500 kbps, like the other subsystems, unless the ADCS team needs more).",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Add an ADCS interface requirement (CAN at 500 kbps, like the other subsystems, unless the ADCS team needs more).",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Open",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Open",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ],
+    "rowTypes": [
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding",
+      "https://www.modelware.io/sierra/cdf#ReviewFinding"
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#6a1b9a",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(106, 27, 154, 0.06)"
+        }
+      }
+    ]
+  }
+}

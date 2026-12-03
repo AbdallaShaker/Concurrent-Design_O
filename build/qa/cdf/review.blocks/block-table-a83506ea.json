@@ -1,0 +1,36 @@
+{
+  "blockId": "block-table-a83506ea",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Requirement",
+      "Gap"
+    ],
+    "rows": [],
+    "rowsTyped": []
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#c62828",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"Gap\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

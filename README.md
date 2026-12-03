@@ -45,7 +45,7 @@ node scripts/check-business-rules.mjs http://127.0.0.1:YOUR_OML_PORT
 node scripts/check-templates.mjs http://127.0.0.1:YOUR_OML_PORT
 ```
 
-Use the port printed by oml start. The mutation test restores the source in a finally block. Do not edit those same files while it runs. It tests validation, not UI use. A development-only notebook composition check can use oml render with output build/qa, which is ignored and excluded from the Module 4/5 submission.
+Use the port printed by oml start. The mutation test restores the source in a finally block. Do not edit those same files while it runs. It tests validation, not UI use. The rendered dashboards are kept in `build/qa` (`oml render -b build/qa`) so they can be browsed without OML. Open `build/qa/index.html` through a local web server. JavaScript blocks such as the reliability roll-up only run in the editor.
 
 ## Provenance and current limits
 

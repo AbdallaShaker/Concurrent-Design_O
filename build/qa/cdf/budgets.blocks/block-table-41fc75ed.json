@@ -1,0 +1,337 @@
+{
+  "blockId": "block-table-41fc75ed",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Budget",
+      "System",
+      "Requirement",
+      "Limit",
+      "Margin",
+      "Usable",
+      "Allocated",
+      "Share",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Mass",
+        "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+        "PILOT1-SYSREQ-13",
+        "350 kg",
+        "5%",
+        "332.5 kg",
+        "343 kg",
+        "98%",
+        "Margin not kept"
+      ],
+      [
+        "Power",
+        "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+        "PILOT1-SYSREQ-2",
+        "350 W",
+        "5%",
+        "332.5 W",
+        "336 W",
+        "96%",
+        "Margin not kept"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "Mass",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Mass",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-13",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-13",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "350 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "350 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "5%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "5%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "332.5 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "332.5 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "343 kg",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "343 kg",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "98%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "98%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Margin not kept",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Margin not kept",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "Power",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Power",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#AgriculturalSatellite"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "350 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "350 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "5%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "5%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "332.5 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "332.5 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "336 W",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "336 W",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "96%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "96%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Margin not kept",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Margin not kept",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#283593",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"Status\" && value === \"Within margin\"]",
+        "target": "value",
+        "style": {
+          "color": "#1b5e20",
+          "background-color": "#c8e6c9",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Status\" && value === \"Margin not kept\"]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Status\" && value === \"Over the limit\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

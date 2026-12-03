@@ -1,0 +1,199 @@
+{
+  "blockId": "block-table-6566afbc",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Activity",
+      "Gap"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+        "Input has no modeled producer"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "Input has no modeled producer"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "Input has no modeled producer"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+        "Input has no modeled producer"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "Input has no modeled producer"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Input has no modeled producer",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Input has no modeled producer",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Input has no modeled producer",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Input has no modeled producer",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Input has no modeled producer",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Input has no modeled producer",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Input has no modeled producer",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Input has no modeled producer",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Input has no modeled producer",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Input has no modeled producer",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#2e7d32",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"Gap\" && value === \"No accountable expert\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Gap\" && value !== \"No accountable expert\"]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

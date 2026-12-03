@@ -1,0 +1,442 @@
+{
+  "blockId": "block-table-aa2b8a36",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Owner",
+      "Port",
+      "Direction",
+      "Peer",
+      "Item"
+    ],
+    "rows": [
+      [
+        "https://cdf.example/system-analysis/components#XBandAntenna",
+        "https://cdf.example/system-analysis/connections#XAntenna.Downlink_Out",
+        "Out",
+        "https://cdf.example/system-analysis/connections#XGround.Downlink_In",
+        "https://cdf.example/system-analysis/connections#PayloadImagery"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandAntenna",
+        "https://cdf.example/system-analysis/connections#XAntenna.RF_In",
+        "In",
+        "https://cdf.example/system-analysis/connections#XTransmitter.RF_Out",
+        "https://cdf.example/system-analysis/connections#XBandRF"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/system-analysis/connections#XTransmitter.LVDS_In",
+        "In",
+        "https://cdf.example/system-analysis/connections#Processor.LVDS_Out",
+        "https://cdf.example/system-analysis/connections#ProcessedImageData"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/system-analysis/connections#XTransmitter.Power_In",
+        "In",
+        "https://cdf.example/system-analysis/connections#PCDU.Bus_Out",
+        "https://cdf.example/system-analysis/connections#RegulatedPower"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/system-analysis/connections#XTransmitter.RF_Out",
+        "Out",
+        "https://cdf.example/system-analysis/connections#XAntenna.RF_In",
+        "https://cdf.example/system-analysis/connections#XBandRF"
+      ],
+      [
+        "https://cdf.example/system-analysis/components#XBandTransmitter",
+        "https://cdf.example/system-analysis/connections#XTransmitter.RS422_In",
+        "In",
+        "https://cdf.example/system-analysis/connections#OBC.RS422_Out",
+        "https://cdf.example/system-analysis/connections#DTSCommands"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XAntenna.Downlink_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XAntenna.Downlink_Out"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Out",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Out",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XGround.Downlink_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XGround.Downlink_In"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PayloadImagery",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PayloadImagery"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandAntenna",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandAntenna"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XAntenna.RF_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XAntenna.RF_In"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "In",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "In",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XTransmitter.RF_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XTransmitter.RF_Out"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XBandRF",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XBandRF"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XTransmitter.LVDS_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XTransmitter.LVDS_In"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "In",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "In",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#Processor.LVDS_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#Processor.LVDS_Out"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#ProcessedImageData",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#ProcessedImageData"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XTransmitter.Power_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XTransmitter.Power_In"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "In",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "In",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#PCDU.Bus_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#PCDU.Bus_Out"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#RegulatedPower",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#RegulatedPower"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XTransmitter.RF_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XTransmitter.RF_Out"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Out",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Out",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XAntenna.RF_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XAntenna.RF_In"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XBandRF",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XBandRF"
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#XBandTransmitter",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#XBandTransmitter"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#XTransmitter.RS422_In",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#XTransmitter.RS422_In"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "In",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "In",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#OBC.RS422_Out",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#OBC.RS422_Out"
+            }
+          ]
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/connections#DTSCommands",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/connections#DTSCommands"
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#00796b",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "row[index % 2 === 1]",
+        "style": {
+          "background-color": "rgba(0, 121, 107, 0.08)"
+        }
+      },
+      {
+        "selector": "cell[col === \"Peer\" && value === \"\"]",
+        "style": {
+          "background-color": "#ffcdd2"
+        }
+      },
+      {
+        "selector": "cell[col === \"Direction\" && value === \"In\"]",
+        "target": "value",
+        "style": {
+          "color": "#0d47a1",
+          "background-color": "#bbdefb",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Direction\" && value === \"Out\"]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#ffe0b2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

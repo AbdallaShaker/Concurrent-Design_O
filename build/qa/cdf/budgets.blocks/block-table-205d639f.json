@@ -1,0 +1,84 @@
+{
+  "blockId": "block-table-205d639f",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Requirement",
+      "Value",
+      "Statement"
+    ],
+    "rows": [
+      [
+        "PILOT1-SYSREQ-18",
+        "14",
+        "The satellite shall have a TT&C subsystem with mass not more than 10 kg with margin 5%"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-18",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-18",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "The satellite shall have a TT&C subsystem with mass not more than 10 kg with margin 5%",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "The satellite shall have a TT&C subsystem with mass not more than 10 kg with margin 5%",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#bf360c",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"Value\"]",
+        "style": {
+          "color": "#b71c1c",
+          "font-weight": 600
+        }
+      }
+    ]
+  }
+}

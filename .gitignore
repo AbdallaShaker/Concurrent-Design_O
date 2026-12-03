@@ -1,4 +1,6 @@
-build/
+build/*
+# The rendered dashboards are published so they can be browsed on GitHub
+!build/qa/
 *.log
 .DS_Store
 .claude/settings.local.json

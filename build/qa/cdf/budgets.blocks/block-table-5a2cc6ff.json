@@ -1,0 +1,998 @@
+{
+  "blockId": "block-table-5a2cc6ff",
+  "kind": "table",
+  "status": "ok",
+  "format": "table",
+  "payload": {
+    "columns": [
+      "Requirement",
+      "AppliesTo",
+      "Budget",
+      "Value",
+      "Allocation",
+      "AllocatedBy",
+      "Verdict"
+    ],
+    "rows": [
+      [
+        "PILOT1-OBCREQ-01",
+        "https://cdf.example/system-analysis/components#OBDHSubsystem",
+        "Reliability",
+        "0.98",
+        "0.997950372",
+        "PILOT1-RELREQ-5",
+        "Looser than the allocation"
+      ],
+      [
+        "PILOT1-GNSSREQ-10",
+        "https://cdf.example/system-analysis/components#GNSSSubsystem",
+        "Mass",
+        "2",
+        "7",
+        "PILOT1-SYSREQ-21",
+        "Tighter than the allocation"
+      ],
+      [
+        "PILOT1-MechEQ-1",
+        "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+        "Mass",
+        "9.5",
+        "14",
+        "PILOT1-SYSREQ-24",
+        "Tighter than the allocation"
+      ],
+      [
+        "PILOT1-OBCREQ-05",
+        "https://cdf.example/system-analysis/components#OBDHSubsystem",
+        "Power",
+        "10",
+        "21",
+        "PILOT1-SYSREQ-8",
+        "Tighter than the allocation"
+      ],
+      [
+        "PILOT1-PAYREQ-4",
+        "https://cdf.example/system-analysis/components#PayloadSubsystem",
+        "Power",
+        "34",
+        "105",
+        "PILOT1-SYSREQ-3",
+        "Tighter than the allocation"
+      ],
+      [
+        "PILOT1-STREQ-3",
+        "https://cdf.example/system-analysis/components#StructureSubsystem",
+        "Mass",
+        "70",
+        "77",
+        "PILOT1-SYSREQ-15",
+        "Tighter than the allocation"
+      ],
+      [
+        "PILOT1-THEQ-1",
+        "https://cdf.example/system-analysis/components#ThermalSubsystem",
+        "Reliability",
+        "0.997950372",
+        "0.997438621",
+        "PILOT1-RELREQ-6",
+        "Tighter than the allocation"
+      ],
+      [
+        "PILOT1-TTCREQ-17",
+        "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+        "Mass",
+        "2",
+        "14",
+        "PILOT1-SYSREQ-18",
+        "Tighter than the allocation"
+      ],
+      [
+        "PILOT1-TTCREQ-27",
+        "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+        "Power",
+        "10",
+        "28",
+        "PILOT1-SYSREQ-6",
+        "Tighter than the allocation"
+      ]
+    ],
+    "rowsTyped": [
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-OBCREQ-01",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-OBCREQ-01",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OBDHSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OBDHSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Reliability",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Reliability",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.98",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.98",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.997950372",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.997950372",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-RELREQ-5",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-RELREQ-5",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Looser than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Looser than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-GNSSREQ-10",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-GNSSREQ-10",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#GNSSSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#GNSSSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Mass",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Mass",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "7",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "7",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-21",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-21",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Tighter than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Tighter than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-MechEQ-1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-MechEQ-1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#MechanismsSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Mass",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Mass",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "9.5",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "9.5",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-24",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-24",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Tighter than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Tighter than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-OBCREQ-05",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-OBCREQ-05",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#OBDHSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#OBDHSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Power",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Power",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "10",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "10",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "21",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "21",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-8",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-8",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Tighter than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Tighter than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-PAYREQ-4",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-PAYREQ-4",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#PayloadSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#PayloadSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Power",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Power",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "34",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "34",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "105",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "105",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-3",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-3",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Tighter than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Tighter than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-STREQ-3",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-STREQ-3",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#StructureSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#StructureSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Mass",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Mass",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "70",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "70",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "77",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "77",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-15",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-15",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Tighter than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Tighter than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-THEQ-1",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-THEQ-1",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#ThermalSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#ThermalSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Reliability",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Reliability",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.997950372",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.997950372",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "0.997438621",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "0.997438621",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-RELREQ-6",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-RELREQ-6",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Tighter than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Tighter than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-TTCREQ-17",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-TTCREQ-17",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Mass",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Mass",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "2",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "2",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "14",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "14",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-18",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-18",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Tighter than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Tighter than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ],
+      [
+        {
+          "kind": "literal",
+          "value": "PILOT1-TTCREQ-27",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-TTCREQ-27",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "iri",
+          "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem",
+          "values": [
+            {
+              "kind": "iri",
+              "value": "https://cdf.example/system-analysis/components#CommunicationSubsystem"
+            }
+          ]
+        },
+        {
+          "kind": "literal",
+          "value": "Power",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Power",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "10",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "10",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "28",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "28",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "PILOT1-SYSREQ-6",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "PILOT1-SYSREQ-6",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        },
+        {
+          "kind": "literal",
+          "value": "Tighter than the allocation",
+          "values": [
+            {
+              "kind": "literal",
+              "value": "Tighter than the allocation",
+              "datatype": "http://www.w3.org/2001/XMLSchema#string",
+              "language": ""
+            }
+          ],
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "language": ""
+        }
+      ]
+    ]
+  },
+  "options": {
+    "stylesheet": [
+      {
+        "selector": "header",
+        "style": {
+          "background-color": "#bf360c",
+          "color": "#ffffff"
+        }
+      },
+      {
+        "selector": "cell[col === \"Verdict\" && value === \"Looser than the allocation\"]",
+        "target": "value",
+        "style": {
+          "color": "#b71c1c",
+          "background-color": "#ffcdd2",
+          "padding": "2px 8px",
+          "border-radius": "8px",
+          "font-weight": 600
+        }
+      },
+      {
+        "selector": "cell[col === \"Verdict\" && value === \"Tighter than the allocation\"]",
+        "target": "value",
+        "style": {
+          "color": "#e65100",
+          "background-color": "#fff3e0",
+          "padding": "2px 8px",
+          "border-radius": "8px"
+        }
+      }
+    ]
+  }
+}
