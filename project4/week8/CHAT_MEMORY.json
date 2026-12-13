@@ -18,15 +18,12 @@
     "q5": 0
   },
   "pending": [
-    "Verify release entry and live site",
-    "Complete screenshot appendix",
-    "Merge badge PR",
-    "School submission"
+    "School platform submission"
   ],
   "project": "CDF Project 4",
   "current_model_query_run": "2026-12-13",
   "updated_on": "2026-12-13",
-  "week8_status": "PR 2 merged. Annotated tag v1.0.0 pushed. CI and Pages deployment passed.",
+  "week8_status": "Published v1.0.0. Confirmed live Space Concurrent Design Method site and successful CI/CD. See FINAL_REPORT.md for evidence.",
   "repository": "https://github.com/AbdallaShaker/Concurrent-Design_O",
   "scope": "Weeks 6, 7, and 8 only",
   "github_ci_run": "https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49047958289",

@@ -68,3 +68,63 @@ I would next require each data exchange to name an accountable supplier and cons
 
 For a real mission, the method would need named owners, a governed repository, an agreed review cadence, traceable source documents, access to actual discipline analysis outputs and a way to approve changes. The present scenario supports coordination and teaching. It does not certify mission feasibility, verify requirements or replace technical review. The release identifies a reproducible baseline for the next engineering review.
 
+## Evidence appendix
+
+### secret
+
+![secret](evidence/secret.png)
+
+### rule
+
+![rule](evidence/rule.png)
+
+### lint
+
+![lint](evidence/lint.png)
+
+### validation
+
+![validation](evidence/validation.png)
+
+### reason
+
+![reason](evidence/reason.png)
+
+### pass
+
+![pass](evidence/pass.png)
+
+### review
+
+![review](evidence/review.png)
+
+### merged
+
+![merged](evidence/merged.png)
+
+### release
+
+![release](evidence/release.png)
+
+### cd
+
+![cd](evidence/cd.png)
+
+### site
+
+![site](evidence/site.png)
+
+### Direct push to main
+
+~~~text
+remote: error: GH013: Repository rule violations found for refs/heads/main.
+remote: Review all repository rules at https://github.com/AbdallaShaker/Concurrent-Design_O/rules?ref=refs%2Fheads%2Fmain
+remote:
+remote: - Changes must be made through a pull request.
+remote:
+remote: - Required status check "build" is expected.
+remote:
+To https://github.com/AbdallaShaker/Concurrent-Design_O.git
+ ! [remote rejected] 2a6a9f42bef37ecf25806975d875c6aca49870a2 -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/AbdallaShaker/Concurrent-Design_O.git'
+~~~
