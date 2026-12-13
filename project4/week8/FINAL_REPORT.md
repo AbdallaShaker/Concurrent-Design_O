@@ -2,8 +2,10 @@
 
 **Status:** This is a release candidate, based on the checked-in model and the 13 December 2026 query rerun. It must be rerun at the final `v1.0.0` commit before submission. The tag, CI results, Pages site and approval are not yet evidenced here.
 
-**Project:** Space Concurrent Design Facility mission-analysis methodology.  
-**Approved question baseline:** [SCOPE.md](../../SCOPE.md), approved 22 November 2026. These are the revised Project 1 questions; the repository does not claim they are a recovered historical submission.  
+**Project:** Space Concurrent Design Facility mission-analysis methodology.
+
+**Approved question baseline:** [SCOPE.md](../../SCOPE.md), approved 22 November 2026. These are the revised Project 1 questions; the repository does not claim they are a recovered historical submission.
+
 **Model boundary:** The CDF coordination records are illustrative. The current mission-analysis bundle also includes the later PILOT1 requirements and system-analysis descriptions. The queries have now been rerun on the expanded bundle.
 
 ## Questions and evidence

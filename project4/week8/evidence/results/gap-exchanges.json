@@ -1,0 +1,111 @@
+{
+  "head": {
+    "vars": [
+      "Exchange",
+      "Gap"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#DataHandlingToCommunications"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#EnvironmentToCommunications"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#GroundToCommunications"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#PowerToCommunications"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToCommunications"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ReliabilityToDataHandling"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#StructuresToCommunications"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#SystemsToCommunications"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      },
+      {
+        "Exchange": {
+          "type": "uri",
+          "value": "https://cdf.example/mission-analysis/exchanges#ThermalToPower"
+        },
+        "Gap": {
+          "type": "literal",
+          "value": "Recipient does not declare needing data",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string"
+        }
+      }
+    ]
+  }
+}

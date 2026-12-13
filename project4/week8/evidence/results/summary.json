@@ -1,0 +1,1216 @@
+{
+  "generatedAt": "2026-12-13T00:54:08.866Z",
+  "context": "https://cdf.example/mission-analysis/bundle",
+  "queries": {
+    "coverage": [
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#AttitudeControl",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Communications",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#DataHandling",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Environment",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#GroundStation",
+        "value": "1"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Orbit",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Payload",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Power",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Propulsion",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Reliability",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Structures",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Systems",
+        "value": "0"
+      },
+      {
+        "row": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "column": "https://cdf.example/mission-analysis/context#Thermal",
+        "value": "0"
+      }
+    ],
+    "gap-activities": [
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+        "Gap": "Input has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "Gap": "Input has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "Gap": "Input has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+        "Gap": "Input has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "Gap": "Input has no modeled producer"
+      }
+    ],
+    "gap-decisions": [],
+    "gap-exchanges": [
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#DataHandlingToCommunications",
+        "Gap": "Recipient does not declare needing data"
+      },
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#EnvironmentToCommunications",
+        "Gap": "Recipient does not declare needing data"
+      },
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#GroundToCommunications",
+        "Gap": "Recipient does not declare needing data"
+      },
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#PowerToCommunications",
+        "Gap": "Recipient does not declare needing data"
+      },
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#ReliabilityToCommunications",
+        "Gap": "Recipient does not declare needing data"
+      },
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#ReliabilityToDataHandling",
+        "Gap": "Recipient does not declare needing data"
+      },
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#StructuresToCommunications",
+        "Gap": "Recipient does not declare needing data"
+      },
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#SystemsToCommunications",
+        "Gap": "Recipient does not declare needing data"
+      },
+      {
+        "Exchange": "https://cdf.example/mission-analysis/exchanges#ThermalToPower",
+        "Gap": "Recipient does not declare needing data"
+      }
+    ],
+    "gap-requirements": [],
+    "q1-allocation": [
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_1",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Reliability",
+        "Activity": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_10",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Propulsion",
+        "Activity": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_11",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#GroundStation",
+        "Activity": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_12",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Systems",
+        "Activity": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_2",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Systems",
+        "Activity": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_3",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Orbit",
+        "Activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_4",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Orbit",
+        "Activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_5",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Payload",
+        "Activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_6",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Payload",
+        "Activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_7",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Orbit",
+        "Activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_7_Comms",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Communications",
+        "Activity": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_8",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#Payload",
+        "Activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      },
+      {
+        "Requirement": "https://cdf.example/mission-analysis/requirements#MREQ_9",
+        "Stakeholder": "https://cdf.example/mission-analysis/context#Customer",
+        "Discipline": "https://cdf.example/mission-analysis/context#GroundStation",
+        "Activity": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      }
+    ],
+    "q2-input-gaps": [
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MissionNeeds",
+        "Expert": "https://cdf.example/mission-analysis/context#DataHandlingExpert",
+        "Gap": "Required data has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MissionNeeds",
+        "Expert": "https://cdf.example/mission-analysis/context#OrbitExpert",
+        "Gap": "Required data has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MissionNeeds",
+        "Expert": "https://cdf.example/mission-analysis/context#PayloadExpert",
+        "Gap": "Required data has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MissionNeeds",
+        "Expert": "https://cdf.example/mission-analysis/context#ReliabilityExpert",
+        "Gap": "Required data has no modeled producer"
+      },
+      {
+        "Activity": "https://cdf.example/mission-analysis/activities#SystemsAnalysis",
+        "Input": "https://cdf.example/mission-analysis/context#MissionNeeds",
+        "Expert": "https://cdf.example/mission-analysis/context#SystemsExpert",
+        "Gap": "Required data has no modeled producer"
+      }
+    ],
+    "q3-impact": [
+      {
+        "ChangedData": "https://cdf.example/mission-analysis/context#OrbitProfile",
+        "DirectConsumer": "https://cdf.example/mission-analysis/activities#AttitudeControlAnalysis",
+        "AffectedActivity": "https://cdf.example/mission-analysis/activities#AttitudeControlAnalysis",
+        "Discipline": "https://cdf.example/mission-analysis/context#AttitudeControl"
+      },
+      {
+        "ChangedData": "https://cdf.example/mission-analysis/context#OrbitProfile",
+        "DirectConsumer": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+        "AffectedActivity": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+        "Discipline": "https://cdf.example/mission-analysis/context#Environment"
+      },
+      {
+        "ChangedData": "https://cdf.example/mission-analysis/context#OrbitProfile",
+        "DirectConsumer": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "AffectedActivity": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "Discipline": "https://cdf.example/mission-analysis/context#Power"
+      },
+      {
+        "ChangedData": "https://cdf.example/mission-analysis/context#OrbitProfile",
+        "DirectConsumer": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis",
+        "AffectedActivity": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis",
+        "Discipline": "https://cdf.example/mission-analysis/context#Propulsion"
+      },
+      {
+        "ChangedData": "https://cdf.example/mission-analysis/context#OrbitProfile",
+        "DirectConsumer": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "AffectedActivity": "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+        "Discipline": "https://cdf.example/mission-analysis/context#Thermal"
+      }
+    ],
+    "q4-dependencies": [
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#AttitudeControlAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#GroundStationAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#OrbitAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#PayloadAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#PropulsionAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#StructuresAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#ThermalAnalysis",
+        "prerequisite": "https://cdf.example/mission-analysis/activities#PowerAnalysis"
+      },
+      {
+        "activity": "https://cdf.example/mission-analysis/activities#ThermalReviewActivity"
+      }
+    ],
+    "q5-decisions": []
+  },
+  "computed": {
+    "groups": [
+      [
+        "https://cdf.example/mission-analysis/activities#AttitudeControlAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+      ],
+      [
+        "https://cdf.example/mission-analysis/activities#ThermalReviewActivity"
+      ]
+    ],
+    "cycles": [
+      [
+        "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+        "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+      ]
+    ],
+    "stages": [
+      [
+        [
+          "https://cdf.example/mission-analysis/activities#PowerAnalysis",
+          "https://cdf.example/mission-analysis/activities#ThermalAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#SystemsAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#ThermalReviewActivity"
+        ]
+      ],
+      [
+        [
+          "https://cdf.example/mission-analysis/activities#DataHandlingAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#OrbitAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#PayloadAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#ReliabilityAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#StructuresAnalysis"
+        ]
+      ],
+      [
+        [
+          "https://cdf.example/mission-analysis/activities#AttitudeControlAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#CommunicationsAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#EnvironmentAnalysis"
+        ],
+        [
+          "https://cdf.example/mission-analysis/activities#PropulsionAnalysis"
+        ]
+      ],
+      [
+        [
+          "https://cdf.example/mission-analysis/activities#GroundStationAnalysis"
+        ]
+      ]
+    ]
+  }
+}
