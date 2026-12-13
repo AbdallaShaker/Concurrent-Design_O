@@ -32,5 +32,7 @@
     "week8_status":  "Local gates pass; CI/CD workflows pushed; GitHub CI confirms missing OML secret; release blocked",
     "repository":  "https://github.com/AbdallaShaker/Concurrent-Design_O",
     "scope":  "Weeks 6, 7, and 8 only",
-    "github_ci_run":  "https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49047958289"
+    "github_ci_run":  "https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49047958289",
+    "preparation_branch":  "week8-preparation",
+    "preparation_commit":  "139b34326ec2d24666f584e9e8b8a93cd1356b85"
 }
