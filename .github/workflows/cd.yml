@@ -38,10 +38,18 @@ jobs:
       - name: Version Oml
         run: oml -v
 
+      - name: Check OML secret
+        run: |
+          if [ -z "$OML_PLATFORM_API_KEY" ]; then
+            echo "OML_PLATFORM_API_KEY repository secret is missing" >&2
+            exit 1
+          fi
+
       - name: Checking authentication
         run: oml whoami
 
       - name: Starting server
+        timeout-minutes: 2
         run: oml start
 
       - name: Rendering
