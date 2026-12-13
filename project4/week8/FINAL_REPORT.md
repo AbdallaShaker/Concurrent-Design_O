@@ -1,4 +1,27 @@
-# Project 4 final report — release candidate
+# Project 4 | Space Concurrent Design Facility
+
+[Methodology repository](https://github.com/AbdallaShaker/Concurrent-Design_O) · [Consumer repository](https://github.com/AbdallaShaker/CDF-Example)
+
+## Week 6 | Improving the modeling assistant
+
+The third round exposed a failure when the OML server was unavailable. The assistant edited model text directly. The [adjusted skill](https://github.com/AbdallaShaker/Concurrent-Design_O/commit/9e7ce19b98b7eac3aa6fda4872f2128d0ee0c8ff) requires a server restart and a checked model update. The fourth round recorded zero direct model edits, down from seven in round three. The update still lost source comments, so reviewers should inspect the diff after saving.
+
+| Round | Conversation | Evidence |
+| --- | --- | --- |
+| 1 | [Log](../round1/CHAT_LOG.md) | [Git changes](../round1/git-changes.png) |
+| 2 | [Log](../round2/CHAT_LOG.md) | [Git changes](../round2/git-changes.png) |
+| 3 | [Log](../round3/CHAT_LOG.md) | [Git changes](../round3/git-changes.png) |
+| 4 | [Log](../round4/CHAT_LOG.md) | [Rerun report](../round4/REPORT.md) |
+
+## Week 7 | Reusing the CDF method
+
+The [methodology commit](https://github.com/AbdallaShaker/Concurrent-Design_O/commit/07a32887769a2683b42e01f8b0111eb6e4729eac) packages the vocabulary, editors and generators as @abdallashaker/cdf-mission-method 0.2.1. The interface generator follows ports to their owners and governing requirements. The second generator groups requirements and unresolved traces by discipline. The [package and registry evidence](../week7/README.md) documents publication to a local registry.
+
+The [consumer commit](https://github.com/AbdallaShaker/CDF-Example/commit/984ba12f88d584b1594f0658b432a28c2979358e) applies the installed method to NileWQSat. Its [interface document](../week7/generated/NileWQSat-ICD.md) shows 6.45 kg allocated against 8 kg. The first consumer model placed allocations at the subsystem requirement level. The generator missed them. The method now explains the system-level convention and the consumer uses it.
+
+## Week 8 | Release candidate
+
+[Local checks](evidence/LOCAL_VERIFICATION.md) · [Current query snapshot](evidence/results/summary.json) · [CI setup evidence](evidence/GITHUB_CI.md) · [Release checklist](README.md)
 
 **Status:** This is a release candidate, based on the checked-in model and the 13 December 2026 query rerun. It must be rerun at the final `v1.0.0` commit before submission. The tag, CI results, Pages site and approval are not yet evidenced here.
 

@@ -1,38 +1,38 @@
-﻿{
-    "schema_version":  1,
-    "files_added":  [
-                        ".github/workflows/ci.yml",
-                        ".github/workflows/cd.yml",
-                        "project4/week8/README.md",
-                        "project4/week8/FINAL_REPORT.md",
-                        "project4/week8/REVIEW.md",
-                        "project4/week8/evidence/results"
-                    ],
-    "query_results":  {
-                          "q3":  5,
-                          "q2":  5,
-                          "exchange_gaps":  9,
-                          "q1":  13,
-                          "q4_groups":  13,
-                          "q4_stages":  4,
-                          "q5":  0
-                      },
-    "pending":  [
-                    "Receive course-provided API key and set as GitHub Actions secret without committing it",
-                    "CI run",
-                    "branch protection",
-                    "four CI commits",
-                    "reviewed PR",
-                    "v1.0.0 release",
-                    "Pages deployment"
-                ],
-    "project":  "CDF Project 4",
-    "current_model_query_run":  "2026-12-13",
-    "updated_on":  "2026-12-13",
-    "week8_status":  "Local gates pass; CI/CD workflows pushed; GitHub CI confirms missing OML secret; release blocked",
-    "repository":  "https://github.com/AbdallaShaker/Concurrent-Design_O",
-    "scope":  "Weeks 6, 7, and 8 only",
-    "github_ci_run":  "https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49047958289",
-    "preparation_branch":  "week8-preparation",
-    "preparation_commit":  "139b34326ec2d24666f584e9e8b8a93cd1356b85"
+{
+  "schema_version": 1,
+  "files_added": [
+    ".github/workflows/ci.yml",
+    ".github/workflows/cd.yml",
+    "project4/week8/README.md",
+    "project4/week8/FINAL_REPORT.md",
+    "project4/week8/REVIEW.md",
+    "project4/week8/evidence/results"
+  ],
+  "query_results": {
+    "q3": 5,
+    "q2": 5,
+    "exchange_gaps": 9,
+    "q1": 13,
+    "q4_groups": 13,
+    "q4_stages": 4,
+    "q5": 0
+  },
+  "pending": [
+    "Receive course-provided API key and set as GitHub Actions secret without committing it",
+    "CI run",
+    "branch protection",
+    "four CI commits",
+    "reviewed PR",
+    "v1.0.0 release",
+    "Pages deployment"
+  ],
+  "project": "CDF Project 4",
+  "current_model_query_run": "2026-12-13",
+  "updated_on": "2026-12-13",
+  "week8_status": "Cumulative report assembled. GitHub baseline failed before lint. Release evidence pending.",
+  "repository": "https://github.com/AbdallaShaker/Concurrent-Design_O",
+  "scope": "Weeks 6, 7, and 8 only",
+  "github_ci_run": "https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49047958289",
+  "preparation_branch": "week8-preparation",
+  "preparation_commit": "139b34326ec2d24666f584e9e8b8a93cd1356b85"
 }
