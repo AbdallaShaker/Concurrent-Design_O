@@ -18,22 +18,16 @@
     "q5": 0
   },
   "pending": [
-    "Confirm course secret and green CI",
-    "Verify Pages source and deployment tag policy",
-    "Verify protect-main and capture rejection",
-    "Merge preparation evidence through review before updating release branch",
-    "Four gate commits and review",
-    "Tag merge commit and publish release",
-    "Verify Pages and add badges through separate PR",
-    "Complete screenshot evidence and final report"
+    "School platform submission"
   ],
   "project": "CDF Project 4",
   "current_model_query_run": "2026-12-13",
   "updated_on": "2026-12-13",
-  "week8_status": "Demo transcript reviewed. Published release-1.0.0 from 5282b3c. Chrome extension conflict prevented settings verification.",
+  "week8_status": "Published v1.0.0. Confirmed live Space Concurrent Design Method site and successful CI/CD. See FINAL_REPORT.md for evidence.",
   "repository": "https://github.com/AbdallaShaker/Concurrent-Design_O",
   "scope": "Weeks 6, 7, and 8 only",
   "github_ci_run": "https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49047958289",
   "preparation_branch": "week8-preparation",
-  "preparation_commit": "139b34326ec2d24666f584e9e8b8a93cd1356b85"
+  "preparation_commit": "139b34326ec2d24666f584e9e8b8a93cd1356b85",
+  "release_commit": "7b6809980abb9085b2b604572b234c845a111a54"
 }
