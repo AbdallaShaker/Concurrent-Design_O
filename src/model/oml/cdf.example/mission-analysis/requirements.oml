@@ -14,7 +14,6 @@ description <https://cdf.example/mission-analysis/requirements#> as requirements
     instance MREQ_1 : cdf:MissionRequirement [
         base:expression "The satellite shall operate for at least 5 years without degradation in performance"
         cdf:sourceId "PILOT1-MREQ-1"
-        base:priority "Low"
         base:priority "High"
         stakeholder:isStatedBy ctx:Customer
         req:satisfies ctx:LifetimeConcern
