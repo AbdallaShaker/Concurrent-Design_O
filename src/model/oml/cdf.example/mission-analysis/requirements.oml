@@ -17,8 +17,8 @@ description <https://cdf.example/mission-analysis/requirements#> as requirements
         base:priority "High"
         stakeholder:isStatedBy ctx:Customer
         req:satisfies ctx:LifetimeConcern
-        cdf:allocatedTo ctx:Reliability
-        cdf:addressedBy act:MissingWeek8Activity
+        // Missing allocation for the BR1 test
+        cdf:addressedBy act:ReliabilityAnalysis
         cdf:provenance "Requirements_03_08_2026.xlsx, sheet 'Mission Reqs and System Reqs', row 6"
     ]
 
