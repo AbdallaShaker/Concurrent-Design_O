@@ -18,18 +18,19 @@
     "q5": 0
   },
   "pending": [
-    "Receive course-provided API key and set as GitHub Actions secret without committing it",
-    "CI run",
-    "branch protection",
-    "four CI commits",
-    "reviewed PR",
-    "v1.0.0 release",
-    "Pages deployment"
+    "Confirm course secret and green CI",
+    "Verify Pages source and deployment tag policy",
+    "Verify protect-main and capture rejection",
+    "Merge preparation evidence through review before updating release branch",
+    "Four gate commits and review",
+    "Tag merge commit and publish release",
+    "Verify Pages and add badges through separate PR",
+    "Complete screenshot evidence and final report"
   ],
   "project": "CDF Project 4",
   "current_model_query_run": "2026-12-13",
   "updated_on": "2026-12-13",
-  "week8_status": "Cumulative report assembled. GitHub baseline failed before lint. Release evidence pending.",
+  "week8_status": "Demo transcript reviewed. Published release-1.0.0 from 5282b3c. Chrome extension conflict prevented settings verification.",
   "repository": "https://github.com/AbdallaShaker/Concurrent-Design_O",
   "scope": "Weeks 6, 7, and 8 only",
   "github_ci_run": "https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49047958289",
