@@ -1,5 +1,10 @@
 # Space Concurrent Design Facility methodology
 
+[![Release](https://img.shields.io/github/v/release/AbdallaShaker/Concurrent-Design_O)](https://github.com/AbdallaShaker/Concurrent-Design_O/releases/latest)
+[![Live Site](https://img.shields.io/badge/Live-Site-brightgreen)](https://abdallashaker.github.io/Concurrent-Design_O/)
+
+[Project 4 report](project4/week8/FINAL_REPORT.md)
+
 An OML methodology for coordinating mission analysis across Orbit, Space Environment, Power, Communications, Systems Engineering, Payload, Ground Station, Structures and Thermal, extended with Attitude Control, Data Handling, Propulsion and Reliability.
 
 The reference study is PILOT1, an Egyptian agricultural Earth observation satellite. Its 13 mission, 70 system and 166 subsystem requirements, its mass, power and reliability allocations and its interfaces come from the PILOT1 requirements workbook (`Requirements_03_08_2026.xlsx`, not included in this repository). The requirements are kept as the workbook writes them. Problems found in them are recorded as review findings instead of being corrected silently.

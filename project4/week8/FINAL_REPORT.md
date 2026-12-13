@@ -19,11 +19,11 @@ The [methodology commit](https://github.com/AbdallaShaker/Concurrent-Design_O/co
 
 The [consumer commit](https://github.com/AbdallaShaker/CDF-Example/commit/984ba12f88d584b1594f0658b432a28c2979358e) applies the installed method to NileWQSat. Its [interface document](../week7/generated/NileWQSat-ICD.md) shows 6.45 kg allocated against 8 kg. The first consumer model placed allocations at the subsystem requirement level. The generator missed them. The method now explains the system-level convention and the consumer uses it.
 
-## Week 8 | Release candidate
+## Week 8 | Verified release 1.0.0
 
 [Local checks](evidence/LOCAL_VERIFICATION.md) · [Current query snapshot](evidence/results/summary.json) · [CI setup evidence](evidence/GITHUB_CI.md) · [Release checklist](README.md)
 
-**Status:** This is a release candidate, based on the checked-in model and the 13 December 2026 query rerun. It must be rerun at the final `v1.0.0` commit before submission. The tag, CI results, Pages site and approval are not yet evidenced here.
+The released model passed all three CI gates.
 
 **Project:** Space Concurrent Design Facility mission-analysis methodology.
 
@@ -33,9 +33,9 @@ The [consumer commit](https://github.com/AbdallaShaker/CDF-Example/commit/984ba1
 
 ## Questions and evidence
 
-Each link below is intended to resolve at `v1.0.0` after the tag is published. The queries were rerun against the current OML Code server on 13 December 2026 after the Week 7 PILOT1 additions, and the result snapshot is isolated under project4/week8/evidence/results. These are **pre-release findings**. Rerun or verify them at the tagged merge commit before calling them approved release answers.
+The release checkout reproduced all query rows and computed groups in the tagged snapshot.
 
-| Question and stakeholder | Released query / analysis | Candidate answer or diagnosed gap |
+| Question and stakeholder | Released query / analysis | Answer or diagnosed gap |
 | --- | --- | --- |
 | Q1. Which requirements lack a responsible discipline or supporting activity? Mission customer and systems engineer. | [Allocation query](https://github.com/AbdallaShaker/Concurrent-Design_O/blob/v1.0.0/analysis/queries/q1-allocation.rq), [requirement gap query](https://github.com/AbdallaShaker/Concurrent-Design_O/blob/v1.0.0/analysis/queries/gap-requirements.rq), [saved results](https://github.com/AbdallaShaker/Concurrent-Design_O/blob/v1.0.0/project4/week8/evidence/results/q1-allocation.json) | The current query returns 13 mission requirements. Each has Customer, a responsible discipline and an addressing activity; the requirement-gap query returns zero rows. This is recorded allocation completeness, not proof that the requirements are sufficient or verified. |
 | Q2. Which activities lack required inputs or an identified supplier? Systems engineer and discipline experts. | [Input-gap query](https://github.com/AbdallaShaker/Concurrent-Design_O/blob/v1.0.0/analysis/queries/q2-input-gaps.rq), [saved results](https://github.com/AbdallaShaker/Concurrent-Design_O/blob/v1.0.0/project4/week8/evidence/results/q2-input-gaps.json) | The current query returns five activities with no modeled producer for MissionNeeds: Data Handling, Orbit, Payload, Reliability and Systems. MissionNeeds comes from the customer side of the boundary, so its handoff needs either an external-source statement or a modeled supplier. |
@@ -47,13 +47,16 @@ An additional [exchange gap query](https://github.com/AbdallaShaker/Concurrent-D
 
 ## Release identity and verification
 
-- Release tag: **pending**
-- Tagged merge commit SHA: **pending**
-- Release URL: **pending**
-- CI PR and four commit hashes: **pending**
-- GitHub Pages URL: **pending verification** (expected path: https://abdallashaker.github.io/Concurrent-Design_O/)
-- Local gate rerun on the tagged commit: **pending**
-- Week 8 evidence index: [README.md](README.md)
+[Release v1.0.0](https://github.com/AbdallaShaker/Concurrent-Design_O/releases/tag/v1.0.0) · [Merge commit 7b6809980abb9085b2b604572b234c845a111a54](https://github.com/AbdallaShaker/Concurrent-Design_O/commit/7b6809980abb9085b2b604572b234c845a111a54) · [Review and merge](https://github.com/AbdallaShaker/Concurrent-Design_O/pull/2) · [Deployment](https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49105148540) · [Live notebook](https://abdallashaker.github.io/Concurrent-Design_O/)
+
+The default branch requires a pull request and a passing build. GitHub rejected the [direct push](evidence/rejection.txt) with GH013. The release review used a comment with zero approvals, as required for individual coursework.
+
+| Commit | Controlled change | Observed CI result |
+| --- | --- | --- |
+| 49def9bb826a78fc1ce5bca7445c3f96a0dd256e | Referenced a nonexistent activity | [Lint failed](https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49101856829) |
+| 43a53b697555e5c74477c1908eb60fa509ff132c | Restored the reference and removed the discipline allocation | [Validation failed at BR1](https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49101992542) |
+| b7004ce8110514e446678f7ec5d957adf07b35c7 | Restored allocation and assigned two priorities to one requirement | [Reasoning failed](https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49104291758) |
+| a58ec6d5c71731e4a9e4d62d5d6b50c73dbef48c | Restored the original model and set version 1.0.0 | [All gates passed](https://github.com/AbdallaShaker/Concurrent-Design_O/actions/runs/49104940641) |
 
 ## Reflection
 
@@ -63,4 +66,5 @@ The most useful capability is **analysis tied to a shared vocabulary**. The voca
 
 I would next require each data exchange to name an accountable supplier and consumer review state. That would reduce ambiguity around external inputs and the ThermalCase discrepancy. I would also distinguish model version, approved parameter value and evidence source, so change impact could be tied to a controlled baseline. These changes should be added to the pattern and editor, then tried with real discipline leads before being treated as mandatory.
 
-For a real mission, the method would need named owners, a governed repository, an agreed review cadence, traceable source documents, access to actual discipline analysis outputs and a way to approve changes. The present scenario supports coordination and teaching. It does not certify mission feasibility, verify requirements or replace technical review. A `v1.0.0` label will identify a reproducible model release only after its gates, review and deployed site are observed.
+For a real mission, the method would need named owners, a governed repository, an agreed review cadence, traceable source documents, access to actual discipline analysis outputs and a way to approve changes. The present scenario supports coordination and teaching. It does not certify mission feasibility, verify requirements or replace technical review. The release identifies a reproducible baseline for the next engineering review.
+

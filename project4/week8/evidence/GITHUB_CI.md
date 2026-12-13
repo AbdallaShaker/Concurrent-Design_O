@@ -8,3 +8,4 @@
 - Result: `build` failed at "Check OML secret"; lint, validation and reasoning were skipped.
 
 This is an environment setup failure, not one of the required deliberate lint/validation/reasoning failures. Do not count it among the four release-branch gate commits. After the course key is set as a GitHub Actions secret, rerun CI and require a green baseline before protecting `main`.
+The initial setup failure was resolved when the repository secret was added. The new baseline passed. See [the final run table](../FINAL_REPORT.md).
