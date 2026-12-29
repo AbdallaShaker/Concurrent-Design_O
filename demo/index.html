@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<title>MisrSat Study · CDF System</title>
+<meta name="description" content="Interactive demo of an OML-driven concurrent design system, on a remote sensing satellite study.">
+<style>
+:root{color-scheme:light;--bg:#fff;--panel:#f2f5f8;--panel2:#f2f5f8;--line:#d9dee5;--ink:#1b2a41;--mute:#4a5568;--teal:#0e7c86;--or:#d9731e;--good:#3f7324;--bad:#b3261e;--nav:64px;--head:Cambria,Caladea,Georgia,serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 Calibri,Carlito,"Segoe UI",Roboto,system-ui,-apple-system,sans-serif}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+h1,h2,h3,p{margin:0}
+[hidden]{display:none!important}
+header{padding:14px 18px;padding-top:max(14px,env(safe-area-inset-top));display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--line)}
+header b{font-family:var(--head);font-size:20px}
+header span{color:var(--mute);font-size:13px;text-align:right}
+main{max-width:1120px;margin:0 auto;padding:18px 18px calc(var(--nav) + 40px + env(safe-area-inset-bottom))}
+h2{font-family:var(--head);font-size:27px;line-height:1.2;font-weight:700;text-wrap:balance}
+.lead{color:var(--mute);margin:6px 0 16px;max-width:62ch}
+nav{position:fixed;z-index:5;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{background:none;border:0;border-top:3px solid transparent;height:var(--nav);color:var(--mute);font-size:12.5px;display:grid;place-items:center;align-content:center;gap:3px;padding:0}
+nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+nav button[aria-current]{color:var(--teal);border-top-color:var(--teal)}
+.split{display:grid;gap:18px}
+.stage{position:relative;background:#1b2a41;border:1px solid #1b2a41;border-radius:12px;overflow:hidden}
+canvas{display:block;width:100%;touch-action:pan-y}
+.hud{position:absolute;left:12px;top:10px;font-size:14px;color:#c9d1db;pointer-events:none}
+.hud b{display:block;color:#fff;font-size:15px}
+.hud .on{color:#ffb36b!important}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{background:var(--panel2);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:8px 16px}
+.btn.main{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:650}
+.next{margin-top:22px;width:100%;text-align:center}
+label.sl{display:flex;justify-content:space-between;align-items:baseline;margin-top:4px}
+label.sl output{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:36px;background:none;margin:0;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--fill,var(--teal)) var(--p),#d9dee5 var(--p))}
+input[type=range]::-moz-range-track{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--fill,var(--teal)) var(--p),#d9dee5 var(--p))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-7px;border-radius:50%;background:#fff;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--fill,var(--teal))}
+input[type=range]::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:#fff;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--fill,var(--teal))}
+dl.facts{margin:14px 0 0;display:grid;grid-template-columns:1fr auto;row-gap:0}
+dl.facts dt,dl.facts dd{margin:0;padding:9px 0;border-bottom:1px solid #d9dee5}
+dl.facts dt{color:var(--mute)}
+dl.facts dd{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ok{color:var(--good)}.no{color:var(--bad)}
+.note{color:var(--mute);font-size:13.5px;margin-top:14px;max-width:65ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:6px 13px;font-size:14.5px}
+.chip[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:650}
+#satsvg{display:block;width:100%;height:auto}
+#satsvg [data-s]{cursor:pointer;transition:opacity .2s}
+#satsvg.sel [data-s]{opacity:.28}
+#satsvg.sel [data-s].on{opacity:1;filter:drop-shadow(0 0 5px #ffb36b)}
+.info h3{font-family:var(--head);font-size:21px;line-height:1.25}
+.info p{color:var(--mute);margin-top:4px}
+.info ul{margin:8px 0 0;padding:0;list-style:none}
+.info li{padding:8px 0;border-top:1px solid #d9dee5;font-size:15px}
+.info li small{display:block;color:var(--mute);font-size:13.5px}
+.grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:26px 14px}
+.grid svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.tile{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:58px;display:grid;place-items:center;align-content:center;text-align:center;padding:5px 4px;font-size:14px;line-height:1.2;color:var(--mute);transition:background .3s,color .3s,border-color .3s}
+.tile small{font-size:12px}
+.tile.src{background:var(--or);border-color:var(--or);color:#1b2a41;font-weight:650}
+.tile.d1{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+.tile.d2{background:#fff;border:2px dashed var(--teal);color:var(--ink);font-weight:600}
+.result{margin-top:18px;font-size:18px;line-height:1.45;min-height:80px}
+.result b{color:var(--teal)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:14px}
+.seg button{background:none;border:0;min-height:44px;padding:0 18px}
+.seg button[aria-pressed=true]{background:var(--teal);font-weight:650;color:#fff}
+.total{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.total .big{font-family:var(--head);font-size:38px;font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums}
+.total .big small{font-size:16px;color:var(--mute);font-weight:400}
+.bar{position:relative;height:16px;background:#d9dee5;border-radius:4px;margin:26px 0 8px}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:4px 0 0 4px;background:var(--teal);max-width:100%}
+.bar u{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--or)}
+.bar span{position:absolute;top:-25px;transform:translateX(-88%);font-size:12.5px;color:var(--ink);white-space:nowrap}
+.status{font-weight:600}
+.bud{display:grid;grid-template-columns:1fr auto;align-items:baseline;border-top:1px solid #d9dee5;padding-top:8px;margin-top:4px;font-size:15px}
+.bud input{grid-column:1/-1}
+.bud output{font-variant-numeric:tabular-nums;font-weight:600}
+.paper{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:18px;max-height:64vh;overflow:auto;font-size:14.5px}
+.paper h3{font-size:19px;line-height:1.25;margin:20px 0 6px}.paper h3:first-child{margin-top:0}.paper h4{font-size:16px;margin:18px 0 4px}
+.paper p{margin:0 0 8px}
+.paper .tw{overflow-x:auto;margin:6px 0 12px}
+.paper table{border-collapse:collapse;font-size:13px;min-width:460px}
+.paper th,.paper td{border:1px solid #d9dee5;padding:5px 7px;text-align:left;vertical-align:top}
+.paper th{background:#f2f5f8}
+details{border-top:1px solid var(--line)}
+summary{padding:12px 0;min-height:44px;cursor:pointer;font-weight:600}
+details p{color:var(--mute);font-size:15px;padding-bottom:12px;overflow-wrap:anywhere}
+details p b{color:var(--ink)}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:13.5px}
+footer a{color:var(--teal);display:inline-block;padding:8px 18px 8px 0}
+@media(min-width:860px){
+ .split{grid-template-columns:1.25fr 1fr;align-items:start;gap:32px}
+ nav{top:0;bottom:auto;left:auto;right:18px;width:520px;background:none;border:0;--nav:56px}
+ header{padding-right:560px;height:57px;align-items:center;justify-content:flex-start}
+ main{padding-top:30px;padding-bottom:40px}
+ h2{font-size:32px}.next{width:auto}
+ .grid{gap:34px 30px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><b>MisrSat Study</b><span>CDF System · reference design study</span></header>
+<main>
+
+<section id="v-orbit">
+ <h2>A satellite that photographs Egypt’s farmland</h2>
+ <p class="lead">Change the altitude and see which requirements still hold.</p>
+ <div class="split">
+  <div>
+   <div class="stage"><canvas id="globe" role="img" aria-label="Animated globe with the satellite’s orbit passing over Egypt"></canvas>
+    <div class="hud"><b id="h1"></b><span id="h2"></span></div></div>
+   <div class="row"><button class="btn main" id="jump">Next daylight pass</button><button class="btn" id="play">Pause</button></div>
+  </div>
+  <div>
+   <label class="sl" for="alt"><span>Orbit altitude</span><output id="altv"></output></label>
+   <input type="range" id="alt" min="500" max="600" step="10" value="550">
+   <dl class="facts" id="facts"></dl>
+   <p class="note">Assumes a camera sized for 2.5 m detail and a 20 km swath at 550 km, and a 10:30 local-time orbit. The motion is simplified physics for this demo; the CDF model stores the requirements, not the orbit calculation.</p>
+   <button class="btn main next" data-go="impact">The orbit changed. Who needs to know?</button>
+  </div>
+ </div>
+</section>
+
+<section id="v-impact" hidden>
+ <h2>One change, and the model says who it reaches</h2>
+ <p class="lead">Pick what changed. The answer follows the dependencies each discipline recorded.</p>
+ <div class="split">
+  <div><div class="chips" id="changes" style="margin:0 0 20px"></div><div class="grid" id="grid"></div></div>
+  <div><p class="result" id="reachtext" aria-live="polite"></p>
+   <p class="note">Solid blue: uses the changed data directly. Dashed: waits for one of those disciplines.</p>
+   <button class="btn main next" data-go="sat">Look inside the satellite</button></div>
+ </div>
+</section>
+
+<section id="v-sat" hidden>
+ <h2>Every part has an owner</h2>
+ <p class="lead" id="satlead"></p>
+ <div class="split">
+  <div><div class="stage" id="satstage"></div><div class="chips" id="subs"></div></div>
+  <div class="info" id="info" aria-live="polite"></div>
+ </div>
+ <button class="btn main next" data-go="budget">Does it all fit the budget?</button>
+</section>
+
+<section id="v-budget" hidden>
+ <h2>Can you recover the 5% margin?</h2>
+ <p class="lead">These are the shares written in the requirements. Move them until the margin is kept.</p>
+ <div class="seg" role="group" aria-label="Budget"><button data-k="mass" aria-pressed="true">Mass</button><button data-k="power" aria-pressed="false">Power</button></div>
+ <div class="split"><div class="total"><div class="big"><span id="tot"></span> <small id="lim"></small></div>
+   <div class="bar"><i id="fill"></i><u id="mark"></u><span id="markt"></span></div>
+   <p class="status" id="stat" aria-live="polite"></p>
+   <button class="btn" id="reset" style="margin-top:12px">Reset to the requirements</button></div>
+  <div id="buds"></div></div>
+ <button class="btn main next" data-go="docs">See the documents it writes</button>
+</section>
+
+<section id="v-docs" hidden>
+ <h2>Documents come out of the model</h2>
+ <p class="lead" id="doclead"></p>
+ <div class="seg" role="group" aria-label="Document"><button data-d="icd" aria-pressed="true">Interface document</button><button data-d="rid" aria-pressed="false">Review findings</button></div>
+ <div class="paper" id="d-icd" tabindex="0"><h3>Interface Control Document: MisrSat Study</h3>
+<p>Images any location in Egypt within 5 days of request, under suitable illumination, and delivers RGB imagery at 2.5 m resolution for agriculture. Five-year lifetime with end-of-life disposal.</p>
+<p>System owner: <b>Systems discipline</b>. This document is generated from the CDF model; edit the model, not this file.</p>
+<div class="tw"><table><tr><th>Subsystems</th><th>Parts</th><th>Total mass</th><th>Interfaces</th><th>Open ports</th><th>Elements without an owner</th></tr><tr><td>12</td><td>19</td><td>not entered (0 of 19 parts weighed)</td><td>24</td><td>1</td><td>0</td></tr></table></div>
+<p>Mass limit: <b>350 kg</b>, of which <b>343 kg</b> is allocated to the subsystems by the system requirements.</p>
+<h3>1. Product breakdown</h3>
+<h4>Attitude Determination and Control Subsystem (ADCS)</h4>
+<p>Determines and controls attitude for nadir pointing and roll manoeuvres of up to 5 degrees.</p>
+<p>Responsible discipline: <b>Attitude control discipline</b>. Subsystem mass: <b>not entered</b> (0 of 2 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 70 kg, power at most 35 W, reliability at least 0.992335529.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>Reaction Wheel</td><td>Attitude control discipline</td><td>not entered</td><td>none</td></tr><tr><td>Star Tracker</td><td>Attitude control discipline</td><td>not entered</td><td>StarTracker.Attitude_Out (Out)</td></tr></table></div>
+<h4>TT&amp;C Subsystem</h4>
+<p>S-band telemetry, tracking and command link with the ground control station.</p>
+<p>Responsible discipline: <b>Communications discipline</b>. Subsystem mass: <b>not entered</b> (0 of 2 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 14 kg, power at most 28 W, reliability at least 0.993863709.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>S-band Antenna</td><td>Communications discipline</td><td>not entered</td><td>SAntenna.Downlink_Out (Out), SAntenna.RF_In (In), SAntenna.RF_Out (Out), SAntenna.Uplink_In (In)</td></tr><tr><td>S-band Transceiver</td><td>Communications discipline</td><td>not entered</td><td>Transceiver.CAN_In (In), Transceiver.Power_In (In), Transceiver.RF_In (In), Transceiver.RF_Out (Out)</td></tr></table></div>
+<h4>Data Transmission Subsystem (DTS)</h4>
+<p>X-band downlink of payload imagery to the data reception station.</p>
+<p>Responsible discipline: <b>Communications discipline</b>. Subsystem mass: <b>not entered</b> (0 of 2 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 21 kg, power at most 35 W, reliability at least 0.993863709.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>X-band Antenna</td><td>Communications discipline</td><td>not entered</td><td>XAntenna.Downlink_Out (Out), XAntenna.RF_In (In)</td></tr><tr><td>X-band Transmitter</td><td>Communications discipline</td><td>not entered</td><td>XTransmitter.LVDS_In (In), XTransmitter.Power_In (In), XTransmitter.RF_Out (Out), XTransmitter.RS422_In (In)</td></tr></table></div>
+<h4>GNSS Receiver Subsystem</h4>
+<p>Determines position, velocity and time from GNSS constellations.</p>
+<p>Responsible discipline: <b>Communications discipline</b>. Subsystem mass: <b>not entered</b> (0 of 2 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 7 kg, power at most 7 W, reliability at least 0.994373625.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>GNSS Antenna</td><td>Communications discipline</td><td>not entered</td><td>GNSSAntenna.RF_Out (Out)</td></tr><tr><td>GNSS Receiver</td><td>Communications discipline</td><td>not entered</td><td>GNSS.CAN_In (In), GNSS.Power_In (In), GNSS.PPS_Out (Out), GNSS.RF_In (In)</td></tr></table></div>
+<h4>Harness</h4>
+<p>Cabling that connects the satellite's equipment.</p>
+<p>Responsible discipline: <b>Power discipline</b>. Subsystem mass: <b>not entered</b> (0 of 1 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 14 kg, power not allocated, reliability not allocated.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>Cable Harness</td><td>Power discipline</td><td>not entered</td><td>none</td></tr></table></div>
+<h4>Mechanisms</h4>
+<p>Deployment mechanisms of the satellite.</p>
+<p>Responsible discipline: <b>Structures discipline</b>. Subsystem mass: <b>not entered</b> (0 of 1 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 14 kg, power not allocated, reliability at least 0.997950372.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>Deployment Mechanism</td><td>Structures discipline</td><td>not entered</td><td>none</td></tr></table></div>
+<h4>On Board Computer Subsystem</h4>
+<p>Runs command and data handling: collects telemetry, sets operating modes and controls the satellite bus.</p>
+<p>Responsible discipline: <b>Data handling discipline</b>. Subsystem mass: <b>not entered</b> (0 of 1 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 14 kg, power at most 21 W, reliability at least 0.997950372.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>On Board Computer</td><td>Data handling discipline</td><td>not entered</td><td>OBC.CAN_Out (Out), OBC.Power_In (In), OBC.PPS_In (In), OBC.RS422_Out (Out)</td></tr></table></div>
+<h4>Payload Subsystem</h4>
+<p>Acquires RGB imagery of Egyptian farmland at 2.5 m resolution over a 20 km swath.</p>
+<p>Responsible discipline: <b>Payload discipline</b>. Subsystem mass: <b>not entered</b> (0 of 2 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 42 kg, power at most 105 W, reliability at least 0.995904944.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>RGB Camera</td><td>Payload discipline</td><td>not entered</td><td>Camera.Data_Out (Out), Camera.Power_In (In)</td></tr><tr><td>Payload Data Processor</td><td>Payload discipline</td><td>not entered</td><td>Processor.Data_In (In), Processor.LVDS_Out (Out), Processor.RS422_In (In)</td></tr></table></div>
+<h4>Electrical Power Subsystem</h4>
+<p>Generates, stores, conditions and distributes electrical power.</p>
+<p>Responsible discipline: <b>Power discipline</b>. Subsystem mass: <b>not entered</b> (0 of 3 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 49 kg, power at most 28 W, reliability at least 0.993863709.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>Battery Unit</td><td>Power discipline</td><td>not entered</td><td>Battery.Power_Out (Out)</td></tr><tr><td>Power Conditioning and Distribution Unit</td><td>Power discipline</td><td>not entered</td><td>PCDU.Battery_In (In), PCDU.Bus_Out (Out), PCDU.CAN_In (In), PCDU.Solar_In (In)</td></tr><tr><td>Solar Array</td><td>Power discipline</td><td>not entered</td><td>Solar.Power_Out (Out)</td></tr></table></div>
+<h4>Propulsion Subsystem</h4>
+<p>Holds the orbit altitude for five years and performs end-of-life disposal.</p>
+<p>Responsible discipline: <b>Propulsion discipline</b>. Subsystem mass: <b>not entered</b> (0 of 1 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 14 kg, power at most 56 W, reliability at least 0.993354054.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>Propulsion Module</td><td>Propulsion discipline</td><td>not entered</td><td>Propulsion.Power_In (In)</td></tr></table></div>
+<h4>Structure Subsystem</h4>
+<p>Carries the launch loads and provides the mounting for all equipment.</p>
+<p>Responsible discipline: <b>Structures discipline</b>. Subsystem mass: <b>not entered</b> (0 of 1 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 77 kg, power not allocated, reliability at least 0.997950372.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>Primary Structure</td><td>Structures discipline</td><td>not entered</td><td>none</td></tr></table></div>
+<h4>Thermal Control Subsystem</h4>
+<p>Keeps every subsystem within its operating temperature range.</p>
+<p>Responsible discipline: <b>Thermal discipline</b>. Subsystem mass: <b>not entered</b> (0 of 1 parts weighed).</p>
+<p>Allocated by the requirements: mass at most 7 kg, power at most 21 W, reliability at least 0.997438621.</p>
+<div class="tw"><table><tr><th>Part</th><th>Responsible discipline</th><th>Mass</th><th>Ports</th></tr><tr><td>Heaters</td><td>Thermal discipline</td><td>not entered</td><td>Heaters.Power_In (In)</td></tr></table></div>
+<h3>2. Interfaces</h3>
+<div class="tw"><table><tr><th>Interface</th><th>From (port, part, discipline)</th><th>To (port, part, discipline)</th><th>Carries</th><th>Protocol</th><th>Specified by</th><th>Coordination</th></tr><tr><td>Antenna_to_Transceiver</td><td>SAntenna.RF_Out, S-band Antenna, Communications discipline</td><td>Transceiver.RF_In, S-band Transceiver, Communications discipline</td><td>S-band RF</td><td>S-band uplink, 2025 to 2110 MHz</td><td>TTCREQ-7</td><td>Same discipline</td></tr><tr><td>Battery_to_PCDU</td><td>Battery.Power_Out, Battery Unit, Power discipline</td><td>PCDU.Battery_In, Power Conditioning and Distribution Unit, Power discipline</td><td>Battery power</td><td>Battery bus</td><td>none</td><td>Same discipline</td></tr><tr><td>Camera_to_Processor</td><td>Camera.Data_Out, RGB Camera, Payload discipline</td><td>Processor.Data_In, Payload Data Processor, Payload discipline</td><td>Raw image data</td><td>Internal payload link</td><td>none</td><td>Same discipline</td></tr><tr><td>GNSS_to_OBC</td><td>GNSS.PPS_Out, GNSS Receiver, Communications discipline</td><td>OBC.PPS_In, On Board Computer, Data handling discipline</td><td>Time pulse</td><td>RS485 differential, pulse per second</td><td>OBCREQ-14</td><td>Coordinated</td></tr><tr><td>GNSSAntenna_to_Receiver</td><td>GNSSAntenna.RF_Out, GNSS Antenna, Communications discipline</td><td>GNSS.RF_In, GNSS Receiver, Communications discipline</td><td>GNSS signals</td><td>L1, 1575.42 MHz, RHCP</td><td>GNSSREQ-3, GNSSREQ-4, SYSREQ-61</td><td>Same discipline</td></tr><tr><td>OBC_to_DTS</td><td>OBC.RS422_Out, On Board Computer, Data handling discipline</td><td>XTransmitter.RS422_In, X-band Transmitter, Communications discipline</td><td>DTS commands</td><td>RS422</td><td>DTSREQ-10</td><td>Coordinated</td></tr><tr><td>OBC_to_GNSS</td><td>OBC.CAN_Out, On Board Computer, Data handling discipline</td><td>GNSS.CAN_In, GNSS Receiver, Communications discipline</td><td>CAN bus traffic</td><td>CAN, 500 kbps</td><td>GNSSREQ-5, GNSSREQ-6</td><td>Coordinated</td></tr><tr><td>OBC_to_Payload</td><td>OBC.RS422_Out, On Board Computer, Data handling discipline</td><td>Processor.RS422_In, Payload Data Processor, Payload discipline</td><td>Payload commands</td><td>RS422</td><td>PAYREQ-15, SYSREQ-47</td><td>No recorded exchange</td></tr><tr><td>OBC_to_PCDU</td><td>OBC.CAN_Out, On Board Computer, Data handling discipline</td><td>PCDU.CAN_In, Power Conditioning and Distribution Unit, Power discipline</td><td>CAN bus traffic</td><td>CAN, 500 kbps</td><td>OBCREQ-15, PWRREQ-15, PWRREQ-16</td><td>No recorded exchange</td></tr><tr><td>OBC_to_TTC</td><td>OBC.CAN_Out, On Board Computer, Data handling discipline</td><td>Transceiver.CAN_In, S-band Transceiver, Communications discipline</td><td>CAN bus traffic</td><td>CAN, 500 kbps</td><td>SYSREQ-26, SYSREQ-27, TTCREQ-13, TTCREQ-14</td><td>Coordinated</td></tr><tr><td>PCDU_to_Camera</td><td>PCDU.Bus_Out, Power Conditioning and Distribution Unit, Power discipline</td><td>Camera.Power_In, RGB Camera, Payload discipline</td><td>Regulated power</td><td>Regulated bus, at most 105 W</td><td>PWRREQ-4, SYSREQ-3</td><td>No recorded exchange</td></tr><tr><td>PCDU_to_DTS</td><td>PCDU.Bus_Out, Power Conditioning and Distribution Unit, Power discipline</td><td>XTransmitter.Power_In, X-band Transmitter, Communications discipline</td><td>Regulated power</td><td>Unregulated 20 to 36 V (TBR)</td><td>DTSREQ-14</td><td>Coordinated</td></tr><tr><td>PCDU_to_GNSS</td><td>PCDU.Bus_Out, Power Conditioning and Distribution Unit, Power discipline</td><td>GNSS.Power_In, GNSS Receiver, Communications discipline</td><td>Regulated power</td><td>Regulated bus, at most 7 W</td><td>SYSREQ-9</td><td>Coordinated</td></tr><tr><td>PCDU_to_Heaters</td><td>PCDU.Bus_Out, Power Conditioning and Distribution Unit, Power discipline</td><td>Heaters.Power_In, Heaters, Thermal discipline</td><td>Regulated power</td><td>Switched heater lines, at most 21 W</td><td>OBCREQ-11, SYSREQ-11</td><td>Coordinated</td></tr><tr><td>PCDU_to_OBC</td><td>PCDU.Bus_Out, Power Conditioning and Distribution Unit, Power discipline</td><td>OBC.Power_In, On Board Computer, Data handling discipline</td><td>Regulated power</td><td>Regulated bus, at most 21 W, on at separation</td><td>OBCREQ-10, SYSREQ-8</td><td>No recorded exchange</td></tr><tr><td>PCDU_to_Propulsion</td><td>PCDU.Bus_Out, Power Conditioning and Distribution Unit, Power discipline</td><td>Propulsion.Power_In, Propulsion Module, Propulsion discipline</td><td>Regulated power</td><td>Regulated bus, at most 56 W</td><td>PropREQ-2, SYSREQ-10</td><td>No recorded exchange</td></tr><tr><td>PCDU_to_TTC</td><td>PCDU.Bus_Out, Power Conditioning and Distribution Unit, Power discipline</td><td>Transceiver.Power_In, S-band Transceiver, Communications discipline</td><td>Regulated power</td><td>5 V (TBR)</td><td>TTCREQ-19</td><td>Coordinated</td></tr><tr><td>Processor_to_DTS</td><td>Processor.LVDS_Out, Payload Data Processor, Payload discipline</td><td>XTransmitter.LVDS_In, X-band Transmitter, Communications discipline</td><td>Image data</td><td>LVDS</td><td>DTSREQ-4, PAYREQ-16, SYSREQ-48, SYSREQ-62</td><td>Coordinated</td></tr><tr><td>SBand_Downlink</td><td>SAntenna.Downlink_Out, S-band Antenna, Communications discipline</td><td>SGround.Downlink_In, S-band Ground Terminal, GroundStation discipline</td><td>Telemetry</td><td>S-band, CCSDS TM, LHCP</td><td>SYSREQ-49, SYSREQ-51, SYSREQ-63, SYSREQ-65</td><td>Coordinated</td></tr><tr><td>SBand_Uplink</td><td>SGround.Uplink_Out, S-band Ground Terminal, GroundStation discipline</td><td>SAntenna.Uplink_In, S-band Antenna, Communications discipline</td><td>Telecommands</td><td>S-band, CCSDS TC, authenticated and encrypted</td><td>SYSREQ-63, SYSREQ-65, SYSREQ-68, SYSREQ-69</td><td>Coordinated</td></tr><tr><td>Solar_to_PCDU</td><td>Solar.Power_Out, Solar Array, Power discipline</td><td>PCDU.Solar_In, Power Conditioning and Distribution Unit, Power discipline</td><td>Solar power</td><td>Unregulated solar array power</td><td>SYSREQ-2</td><td>Same discipline</td></tr><tr><td>Transceiver_to_Antenna</td><td>Transceiver.RF_Out, S-band Transceiver, Communications discipline</td><td>SAntenna.RF_In, S-band Antenna, Communications discipline</td><td>S-band RF</td><td>S-band downlink, 2200 to 2290 MHz</td><td>TTCREQ-3</td><td>Same discipline</td></tr><tr><td>Transmitter_to_XAntenna</td><td>XTransmitter.RF_Out, X-band Transmitter, Communications discipline</td><td>XAntenna.RF_In, X-band Antenna, Communications discipline</td><td>X-band RF</td><td>X-band, 8025 to 8400 MHz</td><td>DTSREQ-5</td><td>Same discipline</td></tr><tr><td>XBand_Downlink</td><td>XAntenna.Downlink_Out, X-band Antenna, Communications discipline</td><td>XGround.Downlink_In, X-band Ground Terminal, GroundStation discipline</td><td>Payload imagery</td><td>X-band, CCSDS AOS, LHCP, at least 200 Mbps</td><td>DTSREQ-6, SYSREQ-50, SYSREQ-52, SYSREQ-64, SYSREQ-66</td><td>Coordinated</td></tr></table></div>
+<p>"No recorded exchange" means the two disciplines are connected in hardware but no data exchange between their activities is on record yet.</p>
+<h3>3. Open points</h3>
+<p>- Port <b>StarTracker.Attitude_Out</b> (Out) on Star Tracker is not connected.</p>
+<p>- Interface <b>Battery_to_PCDU</b> is not specified by any requirement.</p>
+<p>- Interface <b>Camera_to_Processor</b> is not specified by any requirement.</p>
+<p>- Interface <b>OBC_to_Payload</b>: no recorded exchange.</p>
+<p>- Interface <b>OBC_to_PCDU</b>: no recorded exchange.</p>
+<p>- Interface <b>PCDU_to_Camera</b>: no recorded exchange.</p>
+<p>- Interface <b>PCDU_to_OBC</b>: no recorded exchange.</p>
+<p>- Interface <b>PCDU_to_Propulsion</b>: no recorded exchange.</p></div>
+ <div id="d-rid" hidden></div>
+</section>
+
+<footer>
+ <p>Results saved from release 1.0.0 of the model; nothing you change here is stored. MisrSat Study is a design exercise, not an announced or approved satellite programme.</p>
+ <a href="https://abdallashaker.github.io/Concurrent-Design_O/">Full CDF site (best on a computer)</a><a href="https://github.com/AbdallaShaker/Concurrent-Design_O">Source on GitHub</a>
+ <p>The full site and the source use the study’s working name, PILOT1.</p>
+</footer>
+</main>
+<nav aria-label="Sections">
+ <button data-go="orbit"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(-35 12 12)"/></svg>Orbit</button>
+ <button data-go="impact"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="19" cy="19" r="3"/><path d="M8 11l8-5M8 13l8 5"/></svg>Impact</button>
+ <button data-go="sat"><svg viewBox="0 0 24 24"><path d="M9 8h6v8H9zM1 9h6v6H1zM17 9h6v6h-6zM7 12h2M15 12h2M12 16v4"/></svg>Satellite</button>
+ <button data-go="budget"><svg viewBox="0 0 24 24"><path d="M3 6h14M3 12h18M3 18h9"/></svg>Budgets</button>
+ <button data-go="docs"><svg viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H6zM14 2v5h5M9 12h7M9 16h7"/></svg>Documents</button>
+</nav>
+<script>
+const D={"counts":{"mission":13,"system":70,"subsystem":166,"disciplines":13,"subsystems":12,"parts":19,"interfaces":24,"findings":13},"caps":{"mass":{"limit":350,"margin":0.05,"id":"SYSREQ-13","text":"The satellite shall have a mass of less than 350 kg with margin 5%"},"power":{"limit":350,"margin":0.05,"id":"SYSREQ-2","text":"The satellite shall have a solar power generation system with an average daily power generation of 350 W with margin 5%"}},"subsystems":[{"id":"PayloadSubsystem","name":"Payload Subsystem","about":"Acquires RGB imagery of Egyptian farmland at 2.5 m resolution over a 20 km swath.","owner":"Payload","parts":["RGB Camera","Payload Data Processor"],"mass":42,"power":105,"reqs":32,"links":[{"from":"RGB Camera","to":"Payload Data Processor","protocol":"Internal payload link"},{"from":"Payload Data Processor","to":"X-band Transmitter","protocol":"LVDS"},{"from":"On Board Computer","to":"Payload Data Processor","protocol":"RS422"},{"from":"Power Conditioning and Distribution Unit","to":"RGB Camera","protocol":"Regulated bus, at most 105 W"}]},{"id":"OBDHSubsystem","name":"On Board Computer Subsystem","about":"Runs command and data handling: collects telemetry, sets operating modes and controls the satellite bus.","owner":"Data handling","parts":["On Board Computer"],"mass":14,"power":21,"reqs":24,"links":[{"from":"On Board Computer","to":"Payload Data Processor","protocol":"RS422"},{"from":"On Board Computer","to":"X-band Transmitter","protocol":"RS422"},{"from":"On Board Computer","to":"S-band Transceiver","protocol":"CAN, 500 kbps"},{"from":"On Board Computer","to":"GNSS Receiver","protocol":"CAN, 500 kbps"},{"from":"On Board Computer","to":"Power Conditioning and Distribution Unit","protocol":"CAN, 500 kbps"},{"from":"GNSS Receiver","to":"On Board Computer","protocol":"RS485 differential, pulse per second"},{"from":"Power Conditioning and Distribution Unit","to":"On Board Computer","protocol":"Regulated bus, at most 21 W, on at separation"}]},{"id":"PowerSubsystem","name":"Electrical Power Subsystem","about":"Generates, stores, conditions and distributes electrical power.","owner":"Power","parts":["Battery Unit","Solar Array","Power Conditioning and Distribution Unit"],"mass":49,"power":28,"reqs":11,"links":[{"from":"On Board Computer","to":"Power Conditioning and Distribution Unit","protocol":"CAN, 500 kbps"},{"from":"Solar Array","to":"Power Conditioning and Distribution Unit","protocol":"Unregulated solar array power"},{"from":"Battery Unit","to":"Power Conditioning and Distribution Unit","protocol":"Battery bus"},{"from":"Power Conditioning and Distribution Unit","to":"RGB Camera","protocol":"Regulated bus, at most 105 W"},{"from":"Power Conditioning and Distribution Unit","to":"On Board Computer","protocol":"Regulated bus, at most 21 W, on at separation"},{"from":"Power Conditioning and Distribution Unit","to":"S-band Transceiver","protocol":"5 V (TBR)"},{"from":"Power Conditioning and Distribution Unit","to":"X-band Transmitter","protocol":"Unregulated 20 to 36 V (TBR)"},{"from":"Power Conditioning and Distribution Unit","to":"GNSS Receiver","protocol":"Regulated bus, at most 7 W"},{"from":"Power Conditioning and Distribution Unit","to":"Propulsion Module","protocol":"Regulated bus, at most 56 W"},{"from":"Power Conditioning and Distribution Unit","to":"Heaters","protocol":"Switched heater lines, at most 21 W"}]},{"id":"CommunicationSubsystem","name":"TT&C Subsystem","about":"S-band telemetry, tracking and command link with the ground control station.","owner":"Communications","parts":["S-band Transceiver","S-band Antenna"],"mass":14,"power":28,"reqs":39,"links":[{"from":"On Board Computer","to":"S-band Transceiver","protocol":"CAN, 500 kbps"},{"from":"S-band Transceiver","to":"S-band Antenna","protocol":"S-band downlink, 2200 to 2290 MHz"},{"from":"S-band Antenna","to":"S-band Transceiver","protocol":"S-band uplink, 2025 to 2110 MHz"},{"from":"S-band Antenna","to":"S-band Ground Terminal","protocol":"S-band, CCSDS TM, LHCP"},{"from":"S-band Ground Terminal","to":"S-band Antenna","protocol":"S-band, CCSDS TC, authenticated and encrypted"},{"from":"Power Conditioning and Distribution Unit","to":"S-band Transceiver","protocol":"5 V (TBR)"}]},{"id":"DTSSubsystem","name":"Data Transmission Subsystem (DTS)","about":"X-band downlink of payload imagery to the data reception station.","owner":"Communications","parts":["X-band Transmitter","X-band Antenna"],"mass":21,"power":35,"reqs":29,"links":[{"from":"Payload Data Processor","to":"X-band Transmitter","protocol":"LVDS"},{"from":"On Board Computer","to":"X-band Transmitter","protocol":"RS422"},{"from":"X-band Transmitter","to":"X-band Antenna","protocol":"X-band, 8025 to 8400 MHz"},{"from":"X-band Antenna","to":"X-band Ground Terminal","protocol":"X-band, CCSDS AOS, LHCP, at least 200 Mbps"},{"from":"Power Conditioning and Distribution Unit","to":"X-band Transmitter","protocol":"Unregulated 20 to 36 V (TBR)"}]},{"id":"GNSSSubsystem","name":"GNSS Receiver Subsystem","about":"Determines position, velocity and time from GNSS constellations.","owner":"Communications","parts":["GNSS Receiver","GNSS Antenna"],"mass":7,"power":7,"reqs":27,"links":[{"from":"On Board Computer","to":"GNSS Receiver","protocol":"CAN, 500 kbps"},{"from":"GNSS Receiver","to":"On Board Computer","protocol":"RS485 differential, pulse per second"},{"from":"GNSS Antenna","to":"GNSS Receiver","protocol":"L1, 1575.42 MHz, RHCP"},{"from":"Power Conditioning and Distribution Unit","to":"GNSS Receiver","protocol":"Regulated bus, at most 7 W"}]},{"id":"AOCSSubsystem","name":"Attitude Determination and Control Subsystem (ADCS)","about":"Determines and controls attitude for nadir pointing and roll manoeuvres of up to 5 degrees.","owner":"Attitude control","parts":["Star Tracker","Reaction Wheel"],"mass":70,"power":35,"reqs":9,"links":[]},{"id":"PropulsionSubsystem","name":"Propulsion Subsystem","about":"Holds the orbit altitude for five years and performs end-of-life disposal.","owner":"Propulsion","parts":["Propulsion Module"],"mass":14,"power":56,"reqs":8,"links":[{"from":"Power Conditioning and Distribution Unit","to":"Propulsion Module","protocol":"Regulated bus, at most 56 W"}]},{"id":"ThermalSubsystem","name":"Thermal Control Subsystem","about":"Keeps every subsystem within its operating temperature range.","owner":"Thermal","parts":["Heaters"],"mass":7,"power":21,"reqs":17,"links":[{"from":"Power Conditioning and Distribution Unit","to":"Heaters","protocol":"Switched heater lines, at most 21 W"}]},{"id":"StructureSubsystem","name":"Structure Subsystem","about":"Carries the launch loads and provides the mounting for all equipment.","owner":"Structures","parts":["Primary Structure"],"mass":77,"power":null,"reqs":6,"links":[]},{"id":"MechanismsSubsystem","name":"Mechanisms","about":"Deployment mechanisms of the satellite.","owner":"Structures","parts":["Deployment Mechanism"],"mass":14,"power":null,"reqs":6,"links":[]},{"id":"HarnessSubsystem","name":"Harness","about":"Cabling that connects the satellite's equipment.","owner":"Power","parts":["Cable Harness"],"mass":14,"power":null,"reqs":3,"links":[]}],"activities":[{"id":"SystemsAnalysis","disc":"Systems","needs":["MissionNeeds"],"makes":["MassEnvelope"],"pre":[]},{"id":"OrbitAnalysis","disc":"Orbit","needs":["MissionNeeds"],"makes":["OrbitProfile"],"pre":["SystemsAnalysis"]},{"id":"EnvironmentAnalysis","disc":"Environment","needs":["OrbitProfile"],"makes":["RadiationCase"],"pre":["OrbitAnalysis"]},{"id":"PowerAnalysis","disc":"Power","needs":["OrbitProfile"],"makes":["PowerBudget"],"pre":["ThermalAnalysis"]},{"id":"CommunicationsAnalysis","disc":"Communications","needs":["DataVolume"],"makes":[],"pre":["PayloadAnalysis"]},{"id":"PayloadAnalysis","disc":"Payload","needs":["MissionNeeds"],"makes":["DataVolume"],"pre":["SystemsAnalysis"]},{"id":"GroundStationAnalysis","disc":"GroundStation","needs":["DataVolume"],"makes":["ContactPlan"],"pre":["CommunicationsAnalysis"]},{"id":"StructuresAnalysis","disc":"Structures","needs":["MassEnvelope"],"makes":["Accommodation"],"pre":["SystemsAnalysis"]},{"id":"ThermalAnalysis","disc":"Thermal","needs":["PowerBudget"],"makes":["ThermalCase"],"pre":["PowerAnalysis"]},{"id":"ThermalReviewActivity","disc":"Thermal","needs":["PowerBudget"],"makes":[],"pre":[]},{"id":"AttitudeControlAnalysis","disc":"Attitude control","needs":["OrbitProfile"],"makes":[],"pre":["OrbitAnalysis"]},{"id":"DataHandlingAnalysis","disc":"Data handling","needs":["MissionNeeds"],"makes":["TelemetryVolume"],"pre":["SystemsAnalysis"]},{"id":"PropulsionAnalysis","disc":"Propulsion","needs":["OrbitProfile","MassEnvelope"],"makes":[],"pre":["OrbitAnalysis"]},{"id":"ReliabilityAnalysis","disc":"Reliability","needs":["MissionNeeds"],"makes":["ReliabilityAllocation"],"pre":["SystemsAnalysis"]}],"products":{"MissionNeeds":"MissionNeeds data product","OrbitProfile":"OrbitProfile data product","RadiationCase":"RadiationCase data product","PowerBudget":"PowerBudget data product","DataVolume":"DataVolume data product","ContactPlan":"ContactPlan data product","MassEnvelope":"MassEnvelope data product","ThermalCase":"ThermalCase data product","TelemetryVolume":"TelemetryVolume data product","ReliabilityAllocation":"ReliabilityAllocation data product","Accommodation":"Accommodation data product"},"findings":[{"title":"RID-01 Payload traces shifted by one row","text":"Most Payload sheet traces point one system requirement too early: PAYREQ-5 (RGB bands) cites SYSREQ-35 (imaging preparation), PAYREQ-10 (120 s imaging) cites SYSREQ-36, PAYREQ-11 (600 s warm-up) cites SYSREQ-34, PAYREQ-12 (swath) cites SYSREQ-45, PAYREQ-15 (RS422) cites SYSREQ-46 and PAYREQ-16 (LVDS) cites SYSREQ-47.","fix":"Trace PAYREQ-5 to SYSREQ-36, PAYREQ-10 to SYSREQ-37, PAYREQ-11 to SYSREQ-35, PAYREQ-12 to SYSREQ-46, PAYREQ-15 to SYSREQ-47 and PAYREQ-16 to SYSREQ-48."},{"title":"RID-02 Payload SNR and MTF values swapped","text":"PAYREQ-13 asks for an SNR of 0.15 and PAYREQ-14 for an MTF above 77. The system requirements ask for MTF of at least 0.15 (SYSREQ-39) and SNR of at least 77 per channel (SYSREQ-40 to 42). The two values are swapped, and both traces point at the wrong rows.","fix":"PAYREQ-13: SNR of at least 77 per channel, traced to SYSREQ-40, 41 and 42. PAYREQ-14: MTF of at least 0.15, traced to SYSREQ-39."},{"title":"RID-03 Payload power modes","text":"PAYREQ-3 allows 105 W in standby and PAYREQ-4 34 W in operation. Standby normally draws less than operation, and 0.3 x 105 W is 31.5 W, not 34 W.","fix":"Payload team to confirm which mode gets 105 W and correct the arithmetic."},{"title":"RID-04 Payload reliability and volume traces","text":"PAYREQ-8 (payload lifetime) cites RELREQ-1, which is the ADCS reliability; PAYREQ-6 (focal length for 2.5 m) cites RELREQ-44, which does not exist; PAYREQ-2 (volume, 42 U) cites the mass requirement SYSREQ-14.","fix":"Trace PAYREQ-8 to RELREQ-8 and PAYREQ-6 to SYSREQ-45. Add a system volume requirement for PAYREQ-2 or mark it as a payload-level constraint."},{"title":"RID-05 Mission analysis traces shifted","text":"MAREQ-2 (non-repeating ground track) cites SYSREQ-32 (altitude), MAREQ-3 (ground track inside Egypt's latitudes) cites SYSREQ-37 (imaging duration), MAREQ-4 (local time for 20 to 80 degree sun elevation) cites SYSREQ-43 (radiometric resolution) and MAREQ-5 (altitude) cites SYSREQ-31 (sun-synchronous orbit).","fix":"Trace MAREQ-2 to SYSREQ-33, MAREQ-3 to SYSREQ-38, MAREQ-4 to SYSREQ-44 and MAREQ-5 to SYSREQ-32."},{"title":"RID-06 Communication traces","text":"GNSSREQ-9 (time accuracy) cites SYSREQ-62, the DTS LVDS interface; TTCREQ-16 (S-band antenna) cites SYSREQ-27, the CAN bus speed; ADCSREQ-4 (600 s slew) cites SYSREQ-34, the coverage area.","fix":"Trace GNSSREQ-9 to SYSREQ-57, TTCREQ-16 to SYSREQ-49 and ADCSREQ-4 to SYSREQ-35."},{"title":"RID-07 TT&C justification copied from another mission","text":"The justification of TTCREQ-2 talks about downloading AIS packets to monitor ships. study is an imaging mission and has no AIS payload.","fix":"Rewrite the justification: telemetry reflects the state of the satellite subsystems."},{"title":"RID-08 TT&C transmit power stated twice","text":"TTCREQ-5 and TTCREQ-9 both require at least 37 dBm transmitted power. TTCREQ-9 sits in the uplink group, where a receiver sensitivity would be expected.","fix":"Replace TTCREQ-9 with the uplink receiver sensitivity from the link budget."},{"title":"RID-09 Telemetry bus conflict","text":"OBCREQ-08 sends telemetry to the TT&C over RS485, while TTCREQ-13 and SYSREQ-26 give the TT&C a CAN interface. The model follows the CAN definition.","fix":"OBC and Communications teams to agree on one bus for TT&C telemetry and update the other requirement."},{"title":"RID-10 Structure sheet restates the wrong subsystem","text":"STREQ-7 repeats the TT&C mass (14 kg) but cites SYSREQ-19, which is the DTS mass of 21 kg. STREQ-14 (launcher loads, factor of safety 1.25) cites SYSREQ-69, the uplink encryption requirement.","fix":"STREQ-7: DTS mass of at most 21 kg. STREQ-14: add a system requirement for launcher compatibility and trace to it."},{"title":"RID-11 Thermal and mechanism traces","text":"THEQ-11 (thermal mass) cites SYSREQ-21, the GNSS mass. The mechanism mass (the second MechEQ-1) cites SYSREQ-13, the total satellite mass, instead of the mechanisms allocation.","fix":"Trace THEQ-11 to SYSREQ-23 and the mechanism mass to SYSREQ-24."},{"title":"RID-12 Space environment requirements missing","text":"TTCREQ-26, DTSREQ-19 and GNSSREQ-18 cite SPCREQ-17 for the 563300 rad dose, but the document has no space environment sheet.","fix":"Add the space environment requirements (from the Environment discipline) to the document."},{"title":"RID-13 No data interface for the ADCS","text":"No requirement defines how the ADCS exchanges data with the OBC, although every other subsystem has a bus requirement. The star tracker output is therefore not connected in the model.","fix":"Add an ADCS interface requirement (CAN at 500 kbps, like the other subsystems, unless the ADCS team needs more)."}]};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const C=D.counts,VIEWS=['orbit','impact','sat','budget','docs'];
+let view='orbit';
+function go(v,push=true){if(!VIEWS.includes(v))v='orbit';view=v;for(const x of VIEWS)$('#v-'+x).hidden=x!==v;
+ $$('nav button').forEach(b=>b.dataset.go===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+ if(push)history.replaceState(null,'','#'+v);scrollTo(0,0);if(v==='orbit')size();if(v==='impact')show(change)}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+addEventListener('hashchange',()=>go(location.hash.slice(1),false));
+
+/* ---------- Orbit ---------- */
+const RAD=Math.PI/180,RE=6378.137,MU=398600.4418,J2=1.08262668e-3,WE=7.2921159e-5;
+const LAND=[[[-17,15],[-16,20],[-13,27],[-9.5,30],[-6,35.5],[-2,35.2],[3,36.8],[10,37.3],[11,34],[15,32.4],[19.5,30.4],[20,32.7],[23,32.6],[25,31.6],[29,30.8],[31.1,31.6],[34.2,31.3],[34.9,29.5],[32.6,29.9],[35.5,24],[37.2,21],[38.5,18],[43,12],[44.5,10.5],[51,12],[48,5],[41,-2],[39.5,-7],[40.6,-15],[35,-20],[35,-24],[32.7,-28],[27,-33.8],[20,-34.8],[18,-32],[14.5,-22.5],[11.8,-17],[13.7,-11],[9,-1],[9.5,4],[4,6.4],[-4,5.2],[-8,4.4],[-13,9]],[[34.9,29.5],[34.3,31.3],[35.8,35.5],[36.2,36.7],[31,36.5],[27.3,37],[26.5,39.5],[29,41],[35,42],[41.5,41.5],[37.5,45],[39,47.2],[34,46],[33,45],[30,46],[28,43],[28.5,41.2],[26,40.8],[23.5,40],[24,38],[22.5,36.5],[21,38.5],[19.4,41.5],[15.5,43.6],[13.2,45.5],[12.6,44],[15.5,42],[18.4,40],[16,38],[15.8,40],[12.5,41.8],[10,44.2],[7,43.6],[3.2,42.8],[3,41.5],[0,39],[-2,36.9],[-5.6,36],[-9,37],[-9.3,43],[-1.7,43.4],[-1.2,46],[-4.6,48.4],[1.5,50.2],[4.5,52.5],[8.5,54],[8.2,57],[10.6,57.6],[11,54.2],[19,54.4],[21.3,57],[24,59.2],[29.5,60],[22,60.3],[21.5,63.5],[25,65.6],[19,63],[17.5,60.5],[16.5,56.7],[13,55.5],[11,59],[6,58.3],[5,61.8],[12,66.5],[19,70],[28,71],[40,67.5],[45,68.3],[60,69],[70,73],[90,75.5],[105,77.5],[115,74],[140,72.5],[160,70],[179,69],[179,65],[163,60],[162,55.5],[157,51.5],[155.5,57],[162,61],[150,59.5],[136,54.5],[140.5,51],[135,44],[128,40],[129.3,36],[126.5,34.5],[125,39.5],[118,39],[122,37],[119.5,34.5],[121.8,31],[120,26.5],[114,22.4],[108.5,21.5],[106,18.5],[109,12.5],[105,8.7],[100.7,13],[99.5,9],[104,1.4],[100.5,5.5],[98,11],[97,17],[94,16],[91.5,22.5],[87,21],[82,16.5],[80,13],[79.5,10],[77.5,8],[73,17],[72.5,21],[69,22.3],[66.5,25],[57,26.5],[51,27.8],[48.5,30.2],[50.5,26],[51.5,25],[56.3,26],[59.8,22.4],[55,17],[45,12.8],[42.8,15],[39,21.5]],[[-5.5,50],[1.3,51.2],[0,53.5],[-3,56],[-2,57.6],[-5,58.6],[-5.5,56],[-3,54],[-4.7,52.5]],[[-10,52],[-6.2,52.2],[-6,54.8],[-9.5,54.2]],[[44,-25],[47,-25],[50.3,-15.5],[49.2,-12],[44.3,-17]],[[80,9.7],[81.8,7.5],[80.4,6]],[[130.5,31.3],[135.5,33.6],[140.8,35.8],[141.8,39.5],[145,43.5],[141.7,45.3],[139.8,40],[132.5,35.4]],[[95.5,5.5],[104,-2],[105.7,-6],[102,-4]],[[109,1.5],[117,7],[118,1],[114.5,-4],[110,-2.5]],[[131,-1],[141,-2.6],[150.5,-10.5],[143,-9],[138,-8]],[[113.5,-22],[122,-18],[130,-12],[136.7,-12],[140.5,-17.5],[142.5,-10.8],[146,-19],[153,-26],[150,-37.5],[143.5,-38.7],[136,-35],[131,-31.5],[123,-34],[115,-34.3]],[[-168,66],[-156,71],[-128,70],[-95,72],[-82,68],[-94,59],[-82,52.5],[-78,60],[-64,59],[-56,52],[-65,45],[-70,42],[-76,35.5],[-81,31],[-80.3,25.5],[-84,30],[-94,29.5],[-97.5,25],[-95,18.5],[-88,21.3],[-88,16],[-83.5,15],[-83,9],[-77.5,8.5],[-85,10],[-95,16],[-105.5,20],[-114.5,31],[-110,23],[-117,33],[-124,40],[-124.5,48.3],[-135,58],[-152,59.5],[-164,55]],[[-77.5,8.5],[-72,12],[-60,8.5],[-50,0],[-35,-6],[-39,-14],[-48.5,-27],[-57,-37],[-65,-41],[-68.5,-52],[-74,-51],[-71.5,-30],[-70.3,-18],[-81,-5],[-77.5,3]],[[-55,60],[-43,60],[-20,70],[-18,80],[-35,83.5],[-60,82],[-68,76.5],[-52,69]],[[-180,-78],[-150,-76],[-100,-73],[-62,-64.5],[-58,-75],[-20,-73],[30,-69],[80,-67.5],[130,-66],[170,-72],[180,-78],[180,-90],[0,-90],[-180,-90]]];
+const EGYPT=[[25,31.6],[27.3,31.4],[29,30.8],[30.4,31.5],[31.1,31.6],[32.2,31.3],[34.2,31.3],[34.9,29.5],[34.3,27.8],[33.6,27.9],[32.6,29.9],[33.5,28],[34,26.6],[35.5,24],[36.9,22],[25,22]];
+let h=550,t=0,playing=!matchMedia('(prefers-reduced-motion:reduce)').matches,cam=[32,24],track=[],last=0;
+const SUN=[Math.cos(-8*RAD),0,Math.sin(-8*RAD)],RAAN=157.5*RAD,TH0=-52*RAD; // descending node at 10:30 local time
+function orb(){const a=RE+h,n=Math.sqrt(MU/a**3),i=Math.acos(-1.99106e-7/(1.5*J2*n*(RE/a)**2));return{a,n,i,T:2*Math.PI/n}}
+let O=orb();
+function satAt(t){const u=O.n*t+Math.PI*.5,cu=Math.cos(u),su=Math.sin(u),cO=Math.cos(RAAN),sO=Math.sin(RAAN),ci=Math.cos(O.i),si=Math.sin(O.i);
+ return[cO*cu-sO*su*ci,sO*cu+cO*su*ci,su*si]}
+const theta=t=>TH0+WE*t;
+function sub(p,t){let lo=Math.atan2(p[1],p[0])/RAD-theta(t)/RAD;lo=((lo+540)%360+360)%360-180;return[lo,Math.asin(p[2])/RAD]}
+const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+function inside(p,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const[a,b]=poly[i],[d,e]=poly[j];if((b>p[1])!==(e>p[1])&&p[0]<(d-a)*(p[1]-b)/(e-b)+a)c=!c}return c}
+function state(t){const p=satAt(t),g=sub(p,t),el=Math.asin(dot(p,SUN))/RAD,over=inside(g,EGYPT);return{p,g,el,over,img:over&&el>=20&&el<=80}}
+const cv=$('#globe'),cx=cv.getContext('2d');let W=0,H=0,R=0;
+function size(){const w=cv.parentElement.clientWidth;if(!w)return;W=w;H=Math.min(w*.92,520);const d=Math.min(devicePixelRatio||1,2);cv.width=W*d;cv.height=H*d;cv.style.height=H+'px';cx.setTransform(d,0,0,d,0,0);R=Math.min(W,H)*.41;draw()}
+let L0,F0;const V=p=>{const cl=Math.cos(L0),sl=Math.sin(L0),cf=Math.cos(F0),sf=Math.sin(F0),q=cl*p[0]+sl*p[1];return[-sl*p[0]+cl*p[1],-sf*q+cf*p[2],cf*q+sf*p[2]]};
+const LL=(lo,la)=>{const a=lo*RAD+theta(t),c=Math.cos(la*RAD);return[c*Math.cos(a),c*Math.sin(a),Math.sin(la*RAD)]};
+const X=v=>W/2+v[0]*R,Y=v=>H/2+8-v[1]*R;
+function poly(pts){let any=false;cx.beginPath();pts.forEach(([lo,la],i)=>{let v=V(LL(lo,la));if(v[2]>0)any=true;else{const m=Math.hypot(v[0],v[1])||1;v=[v[0]/m,v[1]/m,0]}i?cx.lineTo(X(v),Y(v)):cx.moveTo(X(v),Y(v))});cx.closePath();return any}
+function path(pts){let pen=false;cx.beginPath();for(const v of pts){const vis=v&&(v[2]>0||Math.hypot(v[0],v[1])>1);if(vis){pen?cx.lineTo(X(v),Y(v)):cx.moveTo(X(v),Y(v));pen=true}else pen=false}cx.stroke()}
+function draw(){if(!W)return;const s=state(t),Yc=H/2+8;L0=cam[0]*RAD+theta(t);F0=cam[1]*RAD;
+ cx.clearRect(0,0,W,H);
+ const k=1+h/RE;let ring=[];for(let i=0;i<=180;i++){const p=satAt(t+O.T*i/180);ring.push(V(p.map(x=>x*k)))}
+ const g=cx.createRadialGradient(W/2,Yc,R*.96,W/2,Yc,R*1.12);g.addColorStop(0,'#7fb8be66');g.addColorStop(1,'#7fb8be00');cx.fillStyle=g;cx.beginPath();cx.arc(W/2,Yc,R*1.12,0,7);cx.fill();
+ cx.fillStyle='#0b5a66';cx.beginPath();cx.arc(W/2,Yc,R,0,7);cx.fill();
+ cx.save();cx.clip();
+ cx.strokeStyle='#ffffff14';cx.lineWidth=1;
+ for(let lo=-180;lo<180;lo+=30){const p=[];for(let la=-90;la<=90;la+=6)p.push(V(LL(lo,la)));path(p)}
+ for(let la=-60;la<=60;la+=30){const p=[];for(let lo=-180;lo<=180;lo+=6)p.push(V(LL(lo,la)));path(p)}
+ cx.fillStyle='#c9d8d6';for(const q of LAND)if(poly(q))cx.fill();
+ if(poly(EGYPT)){cx.fillStyle=s.img?'#ffb36b':'#d9731e';cx.fill()}
+ const v=V(SUN),ph=Math.atan2(v[1],v[0]);cx.save();cx.translate(W/2,Yc);cx.rotate(-ph);cx.fillStyle='#0d1626b0';cx.beginPath();cx.arc(0,0,R+1,Math.PI/2,Math.PI*1.5);cx.ellipse(0,0,Math.abs(v[2])*R,R+1,0,Math.PI*1.5,Math.PI/2,v[2]>0);cx.fill();cx.restore();
+ cx.lineWidth=1.6;let seg=[],img=null;const flush=()=>{if(seg.length>1){cx.strokeStyle=img?'#ffb36b':'#9fd0d5aa';cx.lineWidth=img?5:1.6;path(seg)}};
+ for(const q of track){if(!q){flush();seg=[];continue}const p=V(LL(q[0],q[1]));const on=p[2]>0?p:null;if(q[2]!==img&&seg.length){seg.push(on);flush();seg=[]}img=q[2];seg.push(on)}flush();
+ cx.restore();
+ cx.strokeStyle='#ffb36bbb';cx.lineWidth=1.5;path(ring);
+ const q=V(s.p.map(x=>x*k)),vis=q[2]>0||Math.hypot(q[0],q[1])>1;
+ if(vis){const f=V(s.p);if(f[2]>0){cx.strokeStyle=s.img?'#ffb36b':'#ffffff66';cx.lineWidth=s.img?3:1;cx.beginPath();cx.moveTo(X(q),Y(q));cx.lineTo(X(f),Y(f));cx.stroke()}
+  cx.save();cx.translate(X(q),Y(q));cx.fillStyle='#7fd6ff';cx.fillRect(-15,-3.5,10,7);cx.fillRect(5,-3.5,10,7);cx.fillStyle='#fff';cx.fillRect(-4,-6,8,12);cx.restore()}
+ $('#h1').innerHTML=s.img?'<span class="on">Imaging Egypt</span>':s.over?'Over Egypt, too dark to image':s.el>0?'In daylight':'On the night side';
+ $('#h2').textContent=`${Math.abs(s.g[1]).toFixed(0)}°${s.g[1]<0?'S':'N'} ${Math.abs(s.g[0]).toFixed(0)}°${s.g[0]<0?'W':'E'} · speed ×${rate(s.g)}`}
+const rate=g=>g[0]>14&&g[0]<46&&g[1]>8&&g[1]<46?60:600;
+function adv(dt){const n=Math.max(1,Math.ceil(dt/20));for(let i=0;i<n;i++){t+=dt/n;const s=state(t);const p=track[track.length-1];if(!p||Math.abs(p[1]-s.g[1])>.6||p[2]!==s.img)track.push([s.g[0],s.g[1],s.img])}if(track.length>640)track.splice(0,track.length-640)}
+function tick(now){const dt=Math.min((now-last)/1000,.05);last=now;if(playing&&view==='orbit'&&W){adv(dt*rate(state(t).g));draw()}requestAnimationFrame(tick)}
+$('#jump').onclick=()=>{let x=t+400;for(let i=0;i<60000&&!state(x).img;i++)x+=15;track=[];t=x-170;cam=[32,24];if(!playing){adv(200);draw()}};
+const setPlay=p=>{playing=p;$('#play').textContent=p?'Pause':'Play'};$('#play').onclick=()=>setPlay(!playing);setPlay(playing);
+let drag=null;cv.onpointerdown=e=>{drag=[e.clientX,e.clientY,...cam];cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!drag)return;cam=[drag[2]-(e.clientX-drag[0])/R/RAD*.8,Math.max(-80,Math.min(80,drag[3]+(e.clientY-drag[1])/R/RAD*.8))];draw()};cv.onpointerup=cv.onpointercancel=()=>drag=null;
+const fillOf=(el)=>el.style.setProperty('--p',(el.value-el.min)/(el.max-el.min)*100+'%');
+function alt(){const el=$('#alt');h=+el.value;fillOf(el);O=orb();track=[];$('#altv').textContent=h+' km';
+ const gsd=2.5*h/550,sw=20*h/550,ok1=gsd<=2.5001,ok2=sw>=19.999,ecl=Math.asin(RE/O.a)/Math.PI*O.T/60;
+ const m=(ok,txt,req)=>`<span class="${ok?'ok':'no'}">${ok?'✓':'✕'} ${txt}</span><br><small style="font-weight:400;color:var(--mute)">${req}</small>`;
+ $('#facts').innerHTML=[['Smallest detail',m(ok1,gsd.toFixed(2)+' m','requirement: 2.5 m')],['Image width',m(ok2,sw.toFixed(1)+' km','requirement: 20 km')],['One orbit',(O.T/60).toFixed(1)+' min'],['Orbits per day',(86400/O.T).toFixed(1)],['Longest time in shadow',ecl.toFixed(0)+' min per orbit'],['Inclination to stay Sun-synchronous',(O.i/RAD).toFixed(1)+'°']].map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');draw()}
+$('#alt').oninput=alt;
+
+/* ---------- Impact: same logic as the release query q3-impact ---------- */
+const nice={GroundStation:'Ground station'},dn=d=>nice[d]||d;
+const CH=[['OrbitProfile','The orbit'],['DataVolume','Image data volume'],['PowerBudget','The power budget'],['MassEnvelope','The mass limit'],['MissionNeeds','The mission needs']];
+const ORDER=['Propulsion','Orbit','Attitude control','Environment','Power','Systems','Structures','Thermal','Payload','Reliability','Data handling','Communications','GroundStation'];
+let change='OrbitProfile',timers=[];
+function reach(p){const lvl=new Map(),from=new Map();for(const a of D.activities)if(a.needs.includes(p))lvl.set(a.id,1);
+ for(let g=1,add=true;add;g++){add=false;for(const a of D.activities)if(!lvl.has(a.id)){const x=a.pre.find(q=>lvl.get(q)===g);if(x){lvl.set(a.id,g+1);from.set(a.id,x);add=true}}}return{lvl,from}}
+const act=id=>D.activities.find(a=>a.id===id);
+$('#changes').innerHTML=CH.map(([k,n])=>`<button class="chip" data-c="${k}">${n}</button>`).join('');
+$('#grid').innerHTML='<svg aria-hidden="true"><defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#0e7c86"/></marker></defs><g></g></svg>'+ORDER.map(d=>`<div class="tile" data-t="${d}"><span>${dn(d)}</span><small></small></div>`).join('');
+$$('[data-c]').forEach(b=>b.onclick=()=>show(b.dataset.c));
+const join=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+function show(p){change=p;timers.forEach(clearTimeout);timers=[];$$('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===p));
+ const{lvl,from}=reach(p),src=D.activities.find(a=>a.makes.includes(p))?.disc||null,dl=new Map(),df=new Map();
+ for(const[id,l]of lvl){const d=act(id).disc;if(!dl.has(d)||dl.get(d)>l){dl.set(d,l);df.set(d,from.has(id)?act(from.get(id)).disc:src)}}
+ const tiles=Object.fromEntries($$('.tile').map(e=>[e.dataset.t,e])),G=$('#grid svg g');G.innerHTML='';
+ $$('.tile').forEach(e=>{e.className='tile';e.lastChild.textContent=''});if(src){tiles[src].classList.add('src');tiles[src].lastChild.textContent='changed'}
+ const ctr=e=>{const box=$('#grid').getBoundingClientRect(),r=e.getBoundingClientRect();return[r.left-box.left+r.width/2,r.top-box.top+r.height/2,r.width/2,r.height/2]};
+ const line=(a,b)=>{const[p1,q1,w1,h1]=ctr(a),[p2,q2,w2,h2]=ctr(b),dx=p2-p1,dy=q2-q1,cut=(w,hh)=>Math.min(w/Math.abs(dx||1e-9),hh/Math.abs(dy||1e-9)),s=cut(w1+2,h1+2),e=1-cut(w2+5,h2+5);if(e<=s)return;G.insertAdjacentHTML('beforeend',`<line x1="${p1+dx*s}" y1="${q1+dy*s}" x2="${p1+dx*e}" y2="${q1+dy*e}" stroke="#0e7c86" stroke-width="2" marker-end="url(#ar)"/>`)};
+ const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ for(const[d,l]of dl){const run=()=>{const e=tiles[d];if(d!==src){e.classList.add(l===1?'d1':'d2');e.lastChild.textContent=l===1?'direct':'then'}else e.lastChild.textContent='changed, and affected';if(df.get(d)&&df.get(d)!==d)line(tiles[df.get(d)],e)};still?run():timers.push(setTimeout(run,350+(l-1)*750))}
+ const one=[...dl].filter(x=>x[1]===1).map(x=>dn(x[0])),two=[...dl].filter(x=>x[1]>1).map(x=>dn(x[0]));
+ const loop=dl.has('Power')&&dl.has('Thermal');
+ $('#reachtext').innerHTML=`<b>${dl.size} of 13 disciplines</b> ${dl.size===1?'is':'are'} affected. ${join(one)} ${one.length>1?'use':'uses'} it directly.${two.length?` ${join(two)} ${two.length>1?'follow':'follows'}.`:''}${loop?'<br><br>Power and Thermal each wait for the other, so they have to be solved together.':''}`}
+
+/* ---------- Satellite ---------- */
+$('#satlead').textContent=`${C.subsystems} subsystems, ${C.parts} parts and ${C.interfaces} interfaces, linked to ${C.mission+C.system+C.subsystem} requirements. Tap a part.`;
+$('#satstage').innerHTML=`<svg id="satsvg" viewBox="0 0 380 270" role="img" aria-label="Simplified drawing of the satellite">
+<g stroke-width="1.4" stroke-linejoin="round" font-family="inherit">
+<g data-s="PowerSubsystem" fill="#1b4f86" stroke="#6fb4e8"><path d="M10 92h108v66H10z"/><path d="M262 92h108v66H262z"/><path d="M37 92v66M64 92v66M91 92v66M289 92v66M316 92v66M343 92v66M10 125h108M262 125h108" fill="none"/></g>
+<g data-s="MechanismsSubsystem" fill="#8b9cb0" stroke="#dfe7ef"><path d="M118 117h22v16h-22zM240 117h22v16h-22z"/><circle cx="129" cy="125" r="4" fill="#071426"/><circle cx="251" cy="125" r="4" fill="#071426"/></g>
+<g data-s="StructureSubsystem" fill="#24405f" stroke="#b9cadb"><path d="M140 70h100v130H140z"/><path d="M140 70l18-16h100l-18 16z" fill="#35587d"/><path d="M240 70l18-16v130l-18 16z" fill="#1b3350"/></g>
+<g data-s="HarnessSubsystem" fill="none" stroke="#f08c5a" stroke-width="3"><path d="M190 112v18M168 142h-12v36h20M212 142h16v36h-10"/></g>
+<g data-s="OBDHSubsystem" fill="#2f8f72" stroke="#a6ecd3"><rect x="166" y="130" width="48" height="26" rx="2"/><path d="M173 137h20M173 143h30M173 149h14" fill="none"/></g>
+<g data-s="AOCSSubsystem" fill="#6a5aa8" stroke="#cfc4ff"><circle cx="190" cy="98" r="14"/><circle cx="190" cy="98" r="4" fill="#cfc4ff"/><path d="M150 54l-9-19 14-6 9 19z"/><ellipse cx="148" cy="32" rx="7.5" ry="4" transform="rotate(-24 148 32)" fill="#071426"/></g>
+<g data-s="ThermalSubsystem" fill="#c9d6e2" stroke="#fff"><path d="M244 84l10-9v58l-10 9z"/><path d="M244 96l10-9M244 108l10-9M244 120l10-9" stroke="#7d91a6" fill="none"/></g>
+<g data-s="PayloadSubsystem" fill="#3c4650" stroke="#e8eef5"><path d="M168 200h44l6 36h-56z"/><ellipse cx="190" cy="236" rx="28" ry="8" fill="#0b1118"/><ellipse cx="190" cy="236" rx="17" ry="4.6" fill="#2f6f9e"/><rect x="176" y="168" width="42" height="24" rx="2" fill="#4a5866"/></g>
+<g data-s="DTSSubsystem" fill="#d9b25c" stroke="#fff0c9"><path d="M226 200v12"/><path d="M214 212q12 16 24 0z"/><path d="M226 216v9"/></g>
+<g data-s="CommunicationSubsystem" fill="#d97b6c" stroke="#ffd5cd"><path d="M152 200v10"/><path d="M145 210h14l-3 13h-8z"/></g>
+<g data-s="GNSSSubsystem" fill="#4fb6c9" stroke="#d6f6fc"><path d="M206 62v-13" /><ellipse cx="206" cy="46" rx="14" ry="5"/></g>
+<g data-s="PropulsionSubsystem" fill="#a4714a" stroke="#f3d2b5"><path d="M240 62h12l6-20h-24z" transform="translate(-14 -6)"/></g>
+</g></svg>`;
+const SHORT={PayloadSubsystem:'Camera payload',OBDHSubsystem:'On-board computer',PowerSubsystem:'Power',CommunicationSubsystem:'Command link',DTSSubsystem:'Image downlink',GNSSSubsystem:'Navigation',AOCSSubsystem:'Attitude control',PropulsionSubsystem:'Propulsion',ThermalSubsystem:'Thermal',StructureSubsystem:'Structure',MechanismsSubsystem:'Mechanisms',HarnessSubsystem:'Harness'};
+$('#subs').innerHTML=D.subsystems.map(s=>`<button class="chip" data-p="${s.id}">${SHORT[s.id]}</button>`).join('');
+function pick(id){const s=D.subsystems.find(x=>x.id===id);$('#satsvg').classList.add('sel');$$('#satsvg [data-s]').forEach(e=>e.classList.toggle('on',e.dataset.s===id));$$('[data-p]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===id));
+ $('#info').innerHTML=`<h3>${esc(s.name)}</h3><p>${esc(s.about)}</p><dl class="facts"><dt>Owner</dt><dd>${esc(dn(s.owner))}</dd><dt>Mass allowed</dt><dd>${s.mass} kg</dd><dt>Power allowed</dt><dd>${s.power?s.power+' W':'not allocated'}</dd><dt>Requirements</dt><dd>${s.reqs}</dd><dt>Parts</dt><dd>${s.parts.map(esc).join('<br>')}</dd></dl>${s.links.length?`<details style="border:0"><summary>${s.links.length} interface${s.links.length>1?'s':''}</summary><ul>${s.links.map(l=>`<li>${esc(l.from)} → ${esc(l.to)}<small>${esc(l.protocol)}</small></li>`).join('')}</ul></details>`:'<p style="margin-top:12px">No interface recorded for these parts.'+(id==='AOCSSubsystem'?' The review flagged this one: the source requirements never define it (RID-13).':'')+'</p>'}`}
+$$('#satsvg [data-s]').forEach(e=>e.onclick=()=>pick(e.dataset.s));$$('[data-p]').forEach(b=>b.onclick=()=>pick(b.dataset.p));pick('PayloadSubsystem');
+
+/* ---------- Budgets ---------- */
+let kind='mass';const U={mass:'kg',power:'W'};
+function buds(){const s=D.subsystems.filter(x=>x[kind]).sort((a,b)=>b[kind]-a[kind]);
+ $('#buds').innerHTML=s.map(x=>`<div class="bud"><label for="b-${x.id}">${SHORT[x.id]}</label><output></output><input type="range" id="b-${x.id}" min="0" max="110" step="1" value="${x[kind]}"></div>`).join('');
+ $$('#buds input').forEach(i=>i.oninput=sum);sum()}
+function sum(){let n=0;$$('#buds input').forEach(i=>{fillOf(i);i.previousElementSibling.textContent=i.value+' '+U[kind];n+=+i.value});
+ const c=D.caps[kind],use=c.limit*(1-c.margin),d=n-use,u=U[kind];
+ $('#tot').textContent=n+' '+u;$('#lim').textContent=`of ${c.limit} ${u}`;$('#fill').style.width=Math.min(100,n/c.limit*100)+'%';$('#mark').style.left=use/c.limit*100+'%';$('#markt').style.left=use/c.limit*100+'%';$('#markt').textContent=`${use} ${u} after the 5% margin`;
+ const s=$('#stat');s.className='status '+(d<=0?'ok':'no');s.textContent=n>c.limit?`✕ ${+(n-c.limit).toFixed(1)} ${u} over the limit itself`:d>0?`✕ Under the limit, but ${+d.toFixed(1)} ${u} into the margin`:`✓ Margin kept, with ${+(-d).toFixed(1)} ${u} to spare`}
+$$('[data-k]').forEach(b=>b.onclick=()=>{kind=b.dataset.k;$$('[data-k]').forEach(x=>x.setAttribute('aria-pressed',x===b));buds()});$('#reset').onclick=buds;buds();
+
+/* ---------- Documents ---------- */
+$('#doclead').textContent=`Nobody typed this interface document: a generator wrote it from the model. The ${C.findings} findings are problems our review recorded in the source requirements.`;
+$('#d-rid').innerHTML=D.findings.map(f=>`<details><summary>${esc(f.title)}</summary><p>${esc(f.text)}</p><p><b>Proposed:</b> ${esc(f.fix)}</p></details>`).join('');
+$$('[data-d]').forEach(b=>b.onclick=()=>{$$('[data-d]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#d-icd').hidden=b.dataset.d!=='icd';$('#d-rid').hidden=b.dataset.d==='icd'});
+
+addEventListener('resize',()=>{size();if(view==='impact')show(change)});
+for(;!state(t).img;)t+=15;t-=330;alt();go(location.hash.slice(1)||'orbit',false);size();requestAnimationFrame(tick);
+</script>
+</body>
+</html>
