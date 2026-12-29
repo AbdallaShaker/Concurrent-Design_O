@@ -140,6 +140,7 @@ h3.sec{font-family:var(--head);font-size:22px;line-height:1.25;margin:30px 0 4px
 .cmp h4{margin:0 0 6px;font-size:16.5px}
 .cmp p{font-size:15px;color:var(--mute)}.cmp p+p{margin-top:6px;color:var(--ink)}
 .cmp p b{color:var(--ink)}.cmp p+p b{color:var(--teal)}
+.banner{margin-top:14px;border-radius:8px;padding:10px 14px;font-weight:600;background:#edf4e9;color:#2f5a1a}.banner.test{background:#fdf1e7;color:#8a4510}
 .gates{display:grid;gap:10px;margin:16px 0 0;padding:0;list-style:none}
 .gates li{border:1px solid var(--line);border-radius:10px;padding:11px 14px;display:grid;grid-template-columns:30px 1fr auto;gap:2px 10px;align-items:center;background:#fff}
 .gates li>i{width:26px;height:26px;border-radius:50%;background:#d9dee5;display:grid;place-items:center;font-style:normal;font-weight:700;color:#4a5568;font-size:14px}
@@ -247,11 +248,13 @@ nav{grid-template-columns:repeat(7,1fr)}nav button{font-size:11.5px}
 </section>
 
 <section id="v-verify" hidden>
- <h2>A faulty baseline does not get released</h2>
- <p class="lead">We put three faults into the model on purpose. Pick one and see which check stopped it.</p>
- <div class="chips" id="faults" style="margin:0 0 4px"></div>
+ <h2>Every release passes three checks</h2>
+ <p class="lead">The released model passed all of them. To prove the checks work, we also put three faults into test copies on purpose. Pick one and see where it was stopped.</p>
+ <div class="chips" style="margin:0"><button class="chip" data-f="3">Released model</button></div>
+ <p class="note" style="margin:14px 0 0">Test faults, added on purpose:</p>
+ <div class="chips" id="faults" style="margin:6px 0 4px"></div>
  <div class="split">
-  <div><ul class="gates" id="gates"></ul><div class="msg" id="msg" aria-live="polite"></div></div>
+  <div><p class="banner" id="banner"></p><ul class="gates" id="gates"></ul><div class="msg" id="msg" aria-live="polite"></div></div>
   <div id="src-verify"></div>
  </div>
  <p class="note">A replay of the recorded results from GitHub on 13 December 2026. The checks do not run in your browser. They test how the study is described, not whether the satellite would perform in orbit.</p>
@@ -370,7 +373,7 @@ const C=D.counts,VIEWS=['model','orbit','impact','sat','budget','verify','docs']
 let view='model';
 function go(v,push=true){if(!VIEWS.includes(v))v='model';view=v;for(const x of VIEWS)$('#v-'+x).hidden=x!==v;
  $$('nav button').forEach(b=>b.dataset.go===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
- if(push)history.replaceState(null,'','#'+v);scrollTo(0,0);if(v==='orbit')size();if(v==='impact')show(change);if(v==='model')lay();if(v==='verify')fault(0)}
+ if(push)history.replaceState(null,'','#'+v);scrollTo(0,0);if(v==='orbit')size();if(v==='impact')show(change);if(v==='model')lay();if(v==='verify')fault(3)}
 $$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
 addEventListener('hashchange',()=>go(location.hash.slice(1),false));
 
@@ -426,14 +429,14 @@ const base=N[0].x.split('\n').filter(l=>!/provenance|sourceId/.test(l));
 const FT=[{t:'Unknown activity',g:0,run:'49101856829',code:base.map(l=>l.replace('act:ReliabilityAnalysis','act:MissingWeek8Activity')),bad:['MissingWeek8'],msg:"Could not resolve reference to NamedInstance named 'act:MissingWeek8Activity'.",why:'The requirement pointed to an activity nobody had defined.'},
 {t:'No responsible team',g:1,run:'49101992542',code:base.map(l=>l.includes('cdf:allocatedTo')?'    // allocation to a discipline removed':l),bad:['removed'],msg:'BR1: Allocate each mission requirement to at least one responsible discipline.',why:'Every reference was valid, but a requirement had lost its owner. A project rule caught it.'},
 {t:'Contradicting priority',g:2,run:'49104291758',code:base.flatMap(l=>l.includes('base:priority')?['    base:priority "Low"',l]:[l]),bad:['base:priority'],why:'One requirement was given two priorities, Low and High. The vocabulary allows only one, so the reasoner rejected the model.'},
-{t:'Released baseline',g:9,run:'49104940641',code:base,bad:['\0'],why:'With the faults removed, all three checks passed and version 1.0.0 was released.'}];
-$('#faults').innerHTML=FT.map((f,i)=>`<button class="chip" data-f="${i}">${f.t}</button>`).join('');let vt=[];
+{t:'Released baseline',g:9,run:'49104940641',code:base,bad:['\0'],why:'All three checks passed, so version 1.0.0 was released.'}];
+$('#faults').innerHTML=FT.slice(0,3).map((f,i)=>`<button class="chip" data-f="${i}">${f.t}</button>`).join('');let vt=[];
 function fault(i){const f=FT[i];vt.forEach(clearTimeout);vt=[];$$('[data-f]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.f===i));
- $('#gates').innerHTML=GT.map(([a,b],j)=>`<li><i>${j+1}</i><b>${a}</b><em></em><small>${b}</small></li>`).join('');$('#msg').innerHTML='';
+ $('#gates').innerHTML=GT.map(([a,b],j)=>`<li><i>${j+1}</i><b>${a}</b><em></em><small>${b}</small></li>`).join('');$('#msg').innerHTML='';$('#banner').className='banner'+(i===3?'':' test');$('#banner').textContent=i===3?'Released model, version 1.0.0':'Test copy with a deliberate fault. The released model does not contain it.';
  srcBox('verify',{file:MR,line:N[0].l,code:f.code.join('\n'),bad:f.bad,cap:i===3?'The requirement as released.':'The fault we introduced is highlighted. The link opens the released version.'});
  const el=[...$('#gates').children],still=matchMedia('(prefers-reduced-motion:reduce)').matches,at=(ms,fn)=>still?fn():vt.push(setTimeout(fn,ms)),set=(j,c,s,t)=>{el[j].className=c;el[j].children[0].textContent=s;el[j].children[2].textContent=t};
- const end=Math.min(f.g,3);for(let j=0;j<=end;j++){at(j*650,()=>set(j,'run',j+1,'Checking'));at(j*650+550,()=>f.g===j?set(j,'fail','✕','Stopped'):set(j,'pass','✓',j===3?'Released':'Passed'))}
- at(end*650+600,()=>{for(let j=end+1;j<4;j++)set(j,'skip','–','Not reached');$('#msg').innerHTML=(f.why)+(f.msg?`<code>${esc(f.msg)}</code>`:' ')+`<a style="color:var(--teal)" href="${RUN+f.run}">Open the recorded run on GitHub</a>`})}
+ const end=Math.min(f.g,3);for(let j=0;j<=end;j++){at(j*650,()=>set(j,'run',j+1,'Checking'));at(j*650+550,()=>f.g===j?set(j,'fail','✕','Fault caught'):set(j,'pass','✓',j===3?'Released':'Passed'))}
+ at(end*650+600,()=>{for(let j=end+1;j<4;j++)set(j,'skip','–','Not reached');$('#msg').innerHTML=(i===3?'':'<b>The check worked.</b> ')+(f.why)+(f.msg?`<code>${esc(f.msg)}</code>`:' ')+`<a style="color:var(--teal)" href="${RUN+f.run}">Open the recorded run on GitHub</a>`})}
 $$('[data-f]').forEach(b=>b.onclick=()=>fault(+b.dataset.f));
 
 /* ---------- Orbit ---------- */
