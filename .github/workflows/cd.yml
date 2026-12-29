@@ -55,6 +55,11 @@ jobs:
       - name: Rendering
         run: oml render
 
+      - name: Adding the demo page
+        run: |
+          mkdir -p build/web/demo
+          cp demo/index.html build/web/demo/index.html
+
       - name: Stopping server
         run: oml stop
 
